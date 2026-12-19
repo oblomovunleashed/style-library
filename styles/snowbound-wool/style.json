@@ -1,0 +1,94 @@
+{
+  "id": "snowbound-wool",
+  "name": "Snowbound Wool",
+  "version": "v001",
+  "family": "High-key coastal 3D with knitted detail",
+  "tagline": "A raised eyebrow and a red woollen cuff carry the whole joke through a whiteout.",
+  "tags": [
+    "Christmas",
+    "digital",
+    "3D animation",
+    "family film",
+    "snow",
+    "winter",
+    "high key",
+    "muted",
+    "knitwear",
+    "matte",
+    "whiteout",
+    "coastal",
+    "overcast",
+    "witty",
+    "subtle acting",
+    "restrained comedy",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Oyster",
+      "hex": "#F2F0EA"
+    },
+    {
+      "name": "Drift",
+      "hex": "#D0D0CE"
+    },
+    {
+      "name": "Sea glass",
+      "hex": "#ABC6C1"
+    },
+    {
+      "name": "Cranberry",
+      "hex": "#AA3141"
+    },
+    {
+      "name": "Fir",
+      "hex": "#245248"
+    },
+    {
+      "name": "Clay",
+      "hex": "#D98770"
+    }
+  ],
+  "look": {
+    "line": "Keep the main contour smooth and matte. Pick out short ribs in a knitted edge and a few soft clumps of snow caught between them.",
+    "shape": "Balance a long, simple oval against a thick band or folded hem. Use sculpted locks of hair and soft cheeks. Give the eyelids a clear straight edge that can tilt a few degrees.",
+    "colour": "Let pale grey, oyster and sea glass take up most of the picture. Put a patch of cranberry or dark fir at the heart of a gesture. Use soft light that leaves detail in the whitest areas.",
+    "space": "Let the horizon disappear into pale weather. Hold two figures on slightly different planes with a clean opening between them. Use a dark vertical edge to frame an entrance or exit."
+  },
+  "motion": {
+    "performance": "Have one figure lean forward to ask a question. Give the answering figure a small sideways glance and lower one eyelid. Then slip the whole figure briskly behind an edge.",
+    "camera": "Keep the view at the height of the faces. Show both sides of the exchange across the same sliver of empty space. Hold the frame after one figure leaves.",
+    "timing": "Leave time for a look to register, answer with one quick movement and give the empty space a small beat of its own."
+  },
+  "avoid": [
+    "Hard midday shadows",
+    "Deep black skies that swallow the silhouettes",
+    "Every surface covered in the same fibres",
+    "A camera that follows the departing figure"
+  ],
+  "test": "Can you read the answer from a tiny shift of the eyelids, then still feel the joke after the figure leaves?",
+  "suitable": "Dry family comedy, snow days, quiet coastal adventures and exchanges where a glance is funnier than a line.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret in a red knitted collar looks down at a tiny red paper boat between snow-covered rocks."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat strides through fog, a long green scarf flying towards a wreath on the streetlamp behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A silver-haired drummer in a cranberry sweater raises her mallet and glances sideways as the band turns along the snowy waterfront."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Three figures in red wool hats look up from their little boat as a pale grey whale emerges from the mist."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands in cranberry cuffs patterned with snowflakes tear a steaming round loaf against a snowy window."
+    }
+  }
+}

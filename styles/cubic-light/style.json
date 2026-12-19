@@ -1,0 +1,91 @@
+{
+  "id": "cubic-light",
+  "name": "Cubic Light",
+  "version": "v001",
+  "family": "Voxel animation",
+  "tagline": "Tiny staircases catch the last light on every diagonal.",
+  "tags": [
+    "voxel",
+    "3D",
+    "perspective",
+    "grid",
+    "cubes",
+    "simulation",
+    "scale",
+    "kinetic",
+    "atmospheric",
+    "sunbeams",
+    "soft shadows",
+    "fragments",
+    "physical",
+    "action"
+  ],
+  "palette": [
+    {
+      "name": "Verdigris",
+      "hex": "#345650"
+    },
+    {
+      "name": "Lichen",
+      "hex": "#88854C"
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#A94A2E"
+    },
+    {
+      "name": "Sunbeam",
+      "hex": "#FFDC9D"
+    },
+    {
+      "name": "Mist",
+      "hex": "#F7EFE1"
+    },
+    {
+      "name": "Asphalt",
+      "hex": "#272D36"
+    }
+  ],
+  "look": {
+    "line": "Let the tiny flat planes on the lit side do the drawing. Lay a soft shadow in each recess. A long diagonal should resolve into a flight of steps as the camera approaches.",
+    "shape": "Carve a solid mass on a fine three-dimensional grid. Repeat one unit from the smallest chip to the highest ridge. Group the units into larger masses that keep the pose readable in the distance.",
+    "colour": "Light the upper planes with a broad honey glow and let muted olive and slate settle below. Allow a burst of light to reach the underside of an adjacent shape.",
+    "space": "Stand close to a corner so two differently lit faces meet in view. Let low sun and airborne haze soften the far edges of the grid. Keep the point of contact sharply in focus."
+  },
+  "motion": {
+    "performance": "Give the leading mass one continuous path. At impact, break off clusters around the point of contact. The heaviest pieces tumble as blocks while finer chips separate and bounce away.",
+    "camera": "Follow the movement at the height of the nearest ledge. Hold the horizon when a piece breaks away so the eye can read the fall against a fixed edge.",
+    "timing": "Hold the intact shape for a breath. On impact expose a fresh surface almost immediately, then let the fragments settle in order of size."
+  },
+  "avoid": [
+    "Painted square texture on round solids",
+    "Shiny interlocking toy parts",
+    "Identical focus across every distance",
+    "Equal speeds for fragments of every size"
+  ],
+  "test": "As the light catches the broken edge, do the moving fragments still look cut from the same solid?",
+  "suitable": "Physical comedy, intricate escapes, miniature landscapes and stories about building or breaking things.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a stepped neck watches a red paper boat in a golden canal. Tiny cubes shape the rushes and the distant trees."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman carved from small cubes turns towards a lamp while hurrying along a wet street. Tiny square splashes fly from her boot beneath her yellow coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A band of blocky figures turns downhill along a street built from small cubes."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A block-built whale breaks through stepped waves above a little boat tracing a white curve."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Sunlight picks out the tiny cubes that form the hands, the torn loaf and even the crumbs falling between its halves."
+    }
+  }
+}

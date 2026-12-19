@@ -1,0 +1,91 @@
+{
+  "id": "violet-glass",
+  "name": "Violet Glass",
+  "version": "v001",
+  "family": "Layered Afrofuturist live action",
+  "tagline": "A near reflection washes over one eye. The face waits for the colour to move on.",
+  "tags": [
+    "Africa",
+    "African",
+    "Rwanda",
+    "Rwandan",
+    "live action",
+    "science fiction",
+    "Afrofuturism",
+    "music",
+    "cinematography",
+    "reflections",
+    "violet",
+    "handmade",
+    "surreal",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Night sky",
+      "hex": "#0D0D1C"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#22245E"
+    },
+    {
+      "name": "Ultramarine",
+      "hex": "#353EC3"
+    },
+    {
+      "name": "Orchid",
+      "hex": "#A23FAD"
+    },
+    {
+      "name": "Periwinkle",
+      "hex": "#A9BAFF"
+    },
+    {
+      "name": "Copper",
+      "hex": "#B6603A"
+    }
+  ],
+  "look": {
+    "line": "Focus through a scratched transparent surface with one firm diagonal edge. Keep wire, chipped foil or a hand-made join visible at one margin. Let a soft reflected streak pass over it.",
+    "shape": "Set a still solid form behind a translucent second shape. Keep a small break in the overlap for a point of attention to show through.",
+    "colour": "Start with blackened blue. Put violet and milky periwinkle in the near reflection. Let a dry copper glint touch the far contour.",
+    "space": "Stack three planes close to the lens. Make the nearest only half legible and leave the distant plane dark except for one bright block."
+  },
+  "motion": {
+    "performance": "Keep the gaze steady. Let the nearer form lift across it, spread and pause before it covers the last clear detail. Move the light independently.",
+    "camera": "Stay very close. Shift sideways only far enough for the diagonal reflection to slide across one feature while the far mass barely moves.",
+    "timing": "Introduce the colour change just before the gesture and hold the overlap a moment beyond it."
+  },
+  "avoid": [
+    "Digital menus and floating symbols",
+    "Perfectly spotless reflective surfaces",
+    "Equally saturated light on every plane",
+    "Fast travelling shots that dissolve the overlap"
+  ],
+  "test": "Do the reflection, the near movement and the look behind them each resolve at a different instant?",
+  "suitable": "An encounter across a barrier, a speculative musical interlude or a message received in secret.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Violet light reflected in sloping glass crosses an egret and a red paper boat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "In a wet street a woman turns towards the lamp through a purple reflection."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The drummer and a loop of brass appear beyond a streak of lavender on glass."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises beside the copper glint of a lantern under a violet reflection."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A purple reflection overlaps the steam as a baker opens a loaf behind glass."
+    }
+  }
+}

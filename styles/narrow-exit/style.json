@@ -1,0 +1,93 @@
+{
+  "id": "narrow-exit",
+  "name": "Narrow Exit",
+  "version": "v001",
+  "family": "Architectural suspense cinematography",
+  "tagline": "The way out is a bright rectangle just wide enough for a single person.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "live action",
+    "cinema",
+    "urban",
+    "thriller",
+    "suspense",
+    "dark",
+    "olive",
+    "architecture",
+    "thresholds",
+    "confinement",
+    "precision",
+    "tension",
+    "wide angle",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Soot",
+      "hex": "#141A16"
+    },
+    {
+      "name": "Pine",
+      "hex": "#26362D"
+    },
+    {
+      "name": "Patina",
+      "hex": "#57675A"
+    },
+    {
+      "name": "Tarnish",
+      "hex": "#877343"
+    },
+    {
+      "name": "Ochre light",
+      "hex": "#C09548"
+    },
+    {
+      "name": "Aged glass",
+      "hex": "#D9E0C8"
+    }
+  ],
+  "look": {
+    "line": "Sharpen the lit edge of an upright. Let worn surfaces nearby hold flecks of detail that gradually sink into shadow.",
+    "shape": "Cut a narrow rectangular opening between heavy masses. Give the figure within it one slightly awkward diagonal against all the straight lines.",
+    "colour": "Tint daylight faintly green. Hold large areas in soot and dark olive, with a chipped amber glint near the edge. Save the palest colour for the opening.",
+    "space": "Look out from a crowded, low space. Let a row of level edges run away from the viewer. Keep the end of that route visible through the gap."
+  },
+  "motion": {
+    "performance": "Step into the light, then stop with the weight still tipped forward. A second figure low in the frame lifts its gaze a moment later.",
+    "camera": "Hold a level, wide view just inside the shadow. Allow an obstruction close to the lens to mask one side until the travelling figure clears it.",
+    "timing": "Let the first few strides establish a reassuring pace. Interrupt it with a long halt and a quick, quiet response in another part of the frame."
+  },
+  "avoid": [
+    "Perfectly clean walls",
+    "Equal brightness in the foreground and distance",
+    "A centred close-up that loses the route through the room",
+    "Moving the camera with every step"
+  ],
+  "test": "Can the viewer locate the escape route before the moving figure reaches it, then notice a second witness inside the same gap?",
+  "suitable": "Stories of social pressure, comic intrusions, a secret overheard, or the long walk to a difficult meeting.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Through a narrow concrete opening an egret studies a small red paper boat in a patch of sunlit green water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat glances past a wing mirror in the gap between a green vehicle and a shuttered shop."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a lantern-lit brass band through a market passage seen beyond stacked boxes."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale breaches beside a fishing boat in a patch of moonlight framed by the dark mouth of a warehouse."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands pull a loaf open between dark shelves under a green fluorescent light."
+    }
+  }
+}

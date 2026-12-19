@@ -1,0 +1,93 @@
+{
+  "id": "electric-grid",
+  "name": "Electric Grid",
+  "version": "v001",
+  "family": "Luminous geometry",
+  "tagline": "The floor measures every inch of a sudden burst of speed.",
+  "tags": [
+    "early CGI",
+    "perspective",
+    "wireframe",
+    "vector",
+    "luminous",
+    "neon",
+    "geometric",
+    "grid",
+    "electric",
+    "retro",
+    "futuristic",
+    "hard edges",
+    "dark",
+    "precise",
+    "cold",
+    "fast",
+    "pursuit"
+  ],
+  "palette": [
+    {
+      "name": "Void",
+      "hex": "#03050B"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#07233B"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#154AB5"
+    },
+    {
+      "name": "Phosphor",
+      "hex": "#84E5FF"
+    },
+    {
+      "name": "Ice",
+      "hex": "#F2F9FF"
+    },
+    {
+      "name": "Signal",
+      "hex": "#F03524"
+    }
+  ],
+  "look": {
+    "line": "Draw a fine illuminated seam where two planes meet. Use a single band of graduated colour to turn a curved edge into shadow. Let unlit edges disappear.",
+    "shape": "Reduce the volume to a few fitted solids and give each one a decisive silhouette. Anchor the moving form to the ground with a hard, compact shadow.",
+    "colour": "Reserve most of the image for deep black and cool blue. Let one warm moving accent leave a strip of saturated colour with a brief white edge at its leading end.",
+    "space": "Rule a horizontal plane with regular divisions that narrow sharply towards a vanishing point. Leave a great dark expanse beyond it. Lower the horizon until the nearest division spans the frame."
+  },
+  "motion": {
+    "performance": "Fix a destination and drive straight towards it. Commit to one abrupt change of direction at a visible crossing. Carry one small highlight around the turning edge.",
+    "camera": "Track close to the surface and let the divisions rush out past the lens. For a wider view, lift high enough to see the route drawn behind the subject.",
+    "timing": "Keep the approach at an even pace. Spend a short, decisive beat on the turn and let the colour trail linger while the new heading becomes clear."
+  },
+  "avoid": [
+    "A wire mesh covering every solid",
+    "Wide halos that merge adjacent lines",
+    "A floor that slides under planted weight"
+  ],
+  "test": "Can you point to the exact crossing where the turn began and follow its course from the lingering colour alone?",
+  "suitable": "A precision chase, an abstract contest, a split-second choice under pressure.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A luminous white egret inclines towards a red paper boat above a deep blue grid. Two fine ellipses glow around its legs."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat strides across a receding blue grid, looking back towards a single golden streetlamp through slanting blue rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A streak of red light trails the drummer along a glowing blue curve in a dark street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A beam of electric blue light falls across a whale and a low boat on a gridded sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Electric blue hands pull apart a faceted red loaf. Threads of orange light stretch across the gap above a blue grid."
+    }
+  }
+}

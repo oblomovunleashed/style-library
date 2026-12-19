@@ -1,0 +1,91 @@
+{
+  "id": "ring-by-ring",
+  "name": "Ring by Ring",
+  "version": "v001",
+  "family": "Fuse bead stop motion",
+  "tagline": "A row of hollow rings shifts one place and a whole expression changes.",
+  "tags": [
+    "beads",
+    "fuse beads",
+    "tube beads",
+    "pegboard",
+    "plastic",
+    "rings",
+    "stop motion",
+    "pixel",
+    "retro",
+    "tabletop",
+    "handmade",
+    "playful",
+    "stepped",
+    "bright"
+  ],
+  "palette": [
+    {
+      "name": "Blackberry",
+      "hex": "#221321"
+    },
+    {
+      "name": "Ice",
+      "hex": "#8ACBDD"
+    },
+    {
+      "name": "Crimson",
+      "hex": "#AB1645"
+    },
+    {
+      "name": "Clementine",
+      "hex": "#EF8530"
+    },
+    {
+      "name": "Primrose",
+      "hex": "#FFCF67"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#FBE5D4"
+    }
+  ],
+  "look": {
+    "line": "Step the edge one bead at a time. Leave the dark centre of each ring visible and catch a tiny glint on the near rim.",
+    "shape": "Assemble a few tightly packed clusters on a square grid. Keep features as small as one or two rings. Give moving parts their own seams.",
+    "colour": "Against very dark matt backing, choose two light colours and one vivid midtone per cluster. Use adjacent rows of contrasting beads for shading.",
+    "space": "Face the board squarely. Break long bands into sections, with tiny changes of angle at the joins. Leave the dark support bare between moving pieces."
+  },
+  "motion": {
+    "performance": "Move the whole cluster for travel. When it turns, replace it with a new arrangement that changes the silhouette. Lift one or two outlying beads for a flicker or a blink.",
+    "camera": "Lock square to the backing. Keep two widely spaced stationary pieces visible so the viewer can follow even a one-bead shift.",
+    "timing": "Alternate a few even steps with a short hold. Change from a long shape to its end view on a single beat and let it travel again."
+  },
+  "avoid": [
+    "Solid square pixels",
+    "Seamless computer gradients",
+    "All beads moving at once",
+    "A crowded backing that hides the centre holes"
+  ],
+  "test": "Can one or two beads change the pose while the neighbouring rings and their shadows stay sharply in place?",
+  "suitable": "Small comic chases, physical puzzles, playful instructions and graphic stories carried by a handful of moving parts.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A stepped white egret and a red paper boat made of hollow beads hover above short blue rows of reflections."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A figure in a yellow coat turns towards the streetlamp. Individual bead holes remain visible in her cheek and hair."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Hollow beads in turquoise, red and cream form a street band, its drum and the crowd."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Rows of plum, blue and cream beads curve around a whale’s jaw and flipper. A tiny orange fishing boat and a round moon glow against a black beaded sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Rows of hollow beads form two hands, a golden loaf and three white curls of steam against a dark background."
+    }
+  }
+}

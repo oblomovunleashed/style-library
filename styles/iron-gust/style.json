@@ -1,0 +1,91 @@
+{
+  "id": "iron-gust",
+  "name": "Iron Gust",
+  "version": "v001",
+  "family": "Windblown black-and-white action",
+  "tagline": "A row of bodies leans as one, then a shoulder breaks the rhythm.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "live action",
+    "cinematography",
+    "black and white",
+    "action",
+    "monochrome",
+    "ensemble",
+    "contrast",
+    "wind",
+    "grain",
+    "movement",
+    "physical",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Pitch",
+      "hex": "#131416"
+    },
+    {
+      "name": "Flint",
+      "hex": "#313235"
+    },
+    {
+      "name": "Slate",
+      "hex": "#5A5A5B"
+    },
+    {
+      "name": "Nickel",
+      "hex": "#8C8D89"
+    },
+    {
+      "name": "Smoke",
+      "hex": "#BFC0BE"
+    },
+    {
+      "name": "Silver",
+      "hex": "#E9EAE6"
+    }
+  ],
+  "look": {
+    "line": "Keep the grain of skin, ground and fabric present even in the middle greys. Let fast movement drag one edge into a streak against the sharpest part of the face.",
+    "shape": "Group several sloping backs or edges into one wedge. Break its slope with a strong turn that exposes a lit cheek or surface.",
+    "colour": "Work in silver greys. Let hard side light separate faces from the deepest mass. A single faint tint can identify an essential detail when the story needs colour.",
+    "space": "Use a compressed view along a moving rank. Choose a lower angle for a single figure so the gesture reads against a simple pale ground."
+  },
+  "motion": {
+    "performance": "Tip the group forward together. One figure drives a shoulder up, swings an arm across and finishes looking sharply to the side. Loose ends follow through the stop.",
+    "camera": "Hold across the ranks. Go low for the break in the line and leave room for the sweep to finish without trying to follow its tip.",
+    "timing": "Give the first lean a long intake of breath. Release the sweep in a fraction of that time, then hold the exposed expression."
+  },
+  "avoid": [
+    "An evenly lit crowd",
+    "A centred hero with no opposing force",
+    "Frozen droplets everywhere",
+    "Thin grey shadows that flatten the ranks"
+  ],
+  "test": "Can you see the instant a single movement breaks out of a group even with faces reduced to patches of light?",
+  "suitable": "Collective effort, a sudden reversal of fortune, outdoor adventures and physical humour.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret stretches towards a dark red paper boat as silver spray and bending reeds catch a gust of wind."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a muted yellow raincoat twists round beneath a streetlamp as a group runs along an embankment."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A grinning drummer throws his arm up as a crowd leans from a stone wall, light glinting off a tuba."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises diagonally in a shower of silver spray beside a fishing boat under a full moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Flour flies up between two rough hands as the soft centre of a loaf tears in the light."
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "cathedral-grove",
+  "name": "Cathedral Grove",
+  "version": "v001",
+  "family": "Flat cel figures against painted woodland",
+  "tagline": "A single sweep of cloth crosses a forest painted down to the last blade of grass.",
+  "tags": [
+    "forest",
+    "cel",
+    "fairytale",
+    "gouache",
+    "tapestry",
+    "medieval",
+    "woodland",
+    "vertical",
+    "layered",
+    "botanical",
+    "formal",
+    "costume",
+    "graceful",
+    "dance"
+  ],
+  "palette": [
+    {
+      "name": "Juniper",
+      "hex": "#203934"
+    },
+    {
+      "name": "Bilberry",
+      "hex": "#28253C"
+    },
+    {
+      "name": "Old moss",
+      "hex": "#8C924F"
+    },
+    {
+      "name": "Silver fir",
+      "hex": "#9FABA0"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#A88A99"
+    },
+    {
+      "name": "Wine",
+      "hex": "#B43124"
+    }
+  ],
+  "look": {
+    "line": "Paint the setting with a fine pointed brush. Alternate long parallel marks with repeated fans of tiny curved strokes. Give the moving contours a narrow line of a slightly darker local colour.",
+    "shape": "Group tall uprights in irregular pairs. Fit a low bank of miniature shapes between them. Design the moving form in one or two generous arcs that sweep across the verticals.",
+    "colour": "Build the dark foreground from blue greens and violets and move towards silver grey behind. Keep the principal silhouette in a few broad uninterrupted colours.",
+    "space": "Lay out the ground as an open horizontal strip between intensely worked layers. Let pale verticals show through gaps in the middle layer. Preserve the needle tips of distant shapes."
+  },
+  "motion": {
+    "performance": "Set the turn in motion at the waist. Extend the arm to draw a wide circle and let the soft outer contour swing beyond the body before it settles.",
+    "camera": "Observe the sweep from the side. Track only as the performer leaves the gap, keeping the horizontal strip level and the nearest uprights sliding past.",
+    "timing": "Prepare with a small dip, take a long even beat to travel and spend a second shorter beat on the recovery of the trailing curve."
+  },
+  "avoid": [
+    "Soft focus over the distant brushwork",
+    "Heavy black contour around everything",
+    "Crowding the open strip with ornament",
+    "Texturing the moving shape as densely as the setting"
+  ],
+  "test": "Does the sweep remain obvious at a distance while a closer look still reveals several layers of precise brushwork?",
+  "suitable": "Graceful dances, ceremonial walks and formal landscapes where a single gesture can fill the stage.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An elegant white egret bends to a small red boat on a forest pool among rows of fine painted leaves and grasses."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A yellow coat swings wide as a woman turns back to a glowing lamp on a tree-lined street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A curving forest path carries a crisply drawn band between slender vertical trunks."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A plume catches moonlight as the back of a whale clears a long painted horizon beside a boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Simply outlined hands in mauve sleeves split a steaming loaf in a sunlit clearing lined with finely painted trees."
+    }
+  }
+}

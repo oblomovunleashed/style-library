@@ -1,0 +1,93 @@
+{
+  "id": "summer-vault",
+  "name": "Summer Vault",
+  "version": "v001",
+  "family": "Athletic 3D character animation on location",
+  "tagline": "An ungainly leap hangs in hot light just long enough for the audience to see the effort.",
+  "tags": [
+    "China",
+    "Chinese",
+    "3D animation",
+    "digital",
+    "character acting",
+    "athletics",
+    "physical comedy",
+    "summer",
+    "market",
+    "heat",
+    "street",
+    "sun",
+    "low angle",
+    "motion blur",
+    "action",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Fig",
+      "hex": "#40283B"
+    },
+    {
+      "name": "Plum shadow",
+      "hex": "#745365"
+    },
+    {
+      "name": "Tile",
+      "hex": "#A54E3D"
+    },
+    {
+      "name": "Canvas",
+      "hex": "#B4845E"
+    },
+    {
+      "name": "Honey",
+      "hex": "#E6B460"
+    },
+    {
+      "name": "Sun",
+      "hex": "#FFF1D3"
+    }
+  ],
+  "look": {
+    "line": "Keep chipped surfaces and worn edges in the setting. Use clearer planes and just a few expressive contours for the moving figure. Let a thin gold light catch a bent joint.",
+    "shape": "Contrast wiry and compact builds. Stretch the leading limbs in different directions until there is daylight between them. Keep one shoulder noticeably higher than the other.",
+    "colour": "Hold tawny light against dense plum shade. Reserve creamy highlights for the brightest openings and let a little of the ground colour bounce into the face.",
+    "space": "Set one large near shape at the edge as a witness. Look up towards a complete, smaller gesture in the middle distance. Let a few sloping lines beyond exaggerate the height."
+  },
+  "motion": {
+    "performance": "Compress low and throw the limbs apart. At the furthest reach keep the arms extended while one foot starts to drop. Pull the body together for a scrambling landing.",
+    "camera": "Start near knee height, just to one side of the nearest figure. Follow the lift with a small tilt. Move in fast as the distance closes.",
+    "timing": "Keep the preparation short, stretch the airborne pose, then rush into a much closer view. Leave a beat for someone nearby to react."
+  },
+  "avoid": [
+    "Every build the same",
+    "A spotless plastic environment",
+    "Continuous slow motion",
+    "Losing the leading limb against the background"
+  ],
+  "test": "Does a single suspended pose tell you how hard the figure tried and where it is about to land?",
+  "suitable": "Underdog stories, athletic dares, awkward first attempts and neighbourhood adventures.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A wide-eyed white egret balances on one foot to reach a red paper boat on a canal beneath a sunlit market."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "From just above the paving, a traveller in a yellow coat appears to leap past the camera as she glances over her shoulder."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer in a frayed shirt raises his mallet beneath onlookers leaning out into a lamplit alley."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Two figures lean over the side of a little fishing boat as a giant whale rises into a shower of copper spray."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "The baker lifts one half of a loaf high into the sunshine, scattering crumbs in the air above a worn wooden counter."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "type-in-flight",
+  "name": "Type in Flight",
+  "version": "v001",
+  "family": "Kinetic typography",
+  "tagline": "The letters leave the line, find their places and start to breathe.",
+  "tags": [
+    "kinetic typography",
+    "letters",
+    "type",
+    "serif",
+    "punctuation",
+    "wordplay",
+    "assembly",
+    "graphic",
+    "spare",
+    "witty",
+    "playful",
+    "minimalist",
+    "transformations"
+  ],
+  "palette": [
+    {
+      "name": "Carbon",
+      "hex": "#191C1E"
+    },
+    {
+      "name": "Page",
+      "hex": "#FFFAEF"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#AB5933"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#E2A22B"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#014440"
+    },
+    {
+      "name": "Signal",
+      "hex": "#E82619"
+    }
+  ],
+  "look": {
+    "line": "Make every stroke belong to a letter. Preserve the difference between the thin and thick strokes and keep the serifs intact at the joints.",
+    "shape": "Start with a single large curve or stem. Turn smaller capitals, lowercase forms and punctuation into working parts. Repeat a single letter along a rhythmically changing angle.",
+    "colour": "Use one ink for the principal structure, leaving holes in the letters open to the ground. Reserve a change of ink for the part that comes to life.",
+    "space": "Give a single arrangement the space of an entire page. A punctuation mark can suggest the surroundings. Keep tiny gaps between neighbouring strokes where one shape needs to turn."
+  },
+  "motion": {
+    "performance": "Detach a letter, turn it and enlarge it into position. Let the next letters overlap it like joints. Give the last mark to arrive an independent flick.",
+    "camera": "Hold square to the page. Grow a letter inside the fixed frame to change scale. Leave room in the direction in which it unfolds.",
+    "timing": "Allow a beat for reading, then separate the letters at once. Assemble the larger forms first, bring the repeats in quick succession and hold the finished pose."
+  },
+  "avoid": [
+    "Tiny text used as a surface texture",
+    "An outline drawn around the assembled letters",
+    "Competing type families",
+    "Filling the holes that make letters legible"
+  ],
+  "test": "Can a viewer recognise the whole silhouette at a glance and find the individual letters a moment later?",
+  "suitable": "Visual riddles, playful credits, poetry, language learning and transformations.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret built from white serif letters on dark teal looks down at a red paper boat made of an A and two Vs. Turquoise tildes mark the water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman glances back at a streetlamp built from letters. A large yellow A forms her swinging raincoat, with commas in her hair and gold dashes reflected on the street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Letters R and K form three marching players. A red O serves as the drum and a copper S and V make a horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A sideways D forms a whale with a J for a flipper and three commas for spray. A tiny U-shaped boat floats on rows of letters under a golden O moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Curved serif letters form two cupped hands and the halves of a loaf. Golden S shapes rise from the bread like steam."
+    }
+  }
+}

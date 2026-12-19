@@ -1,0 +1,90 @@
+{
+  "id": "ashes-and-frost",
+  "name": "Ashes and Frost",
+  "version": "v001",
+  "family": "Winter period drama",
+  "tagline": "A tiny movement across a vast pale field feels like a decision.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "photorealistic",
+    "frost",
+    "period",
+    "winter",
+    "historic",
+    "muted",
+    "stillness",
+    "tension",
+    "snowfall",
+    "breath",
+    "distance"
+  ],
+  "palette": [
+    {
+      "name": "Rime",
+      "hex": "#E3EFF1"
+    },
+    {
+      "name": "Sky",
+      "hex": "#BBD2DC"
+    },
+    {
+      "name": "Flint",
+      "hex": "#82959B"
+    },
+    {
+      "name": "Timber",
+      "hex": "#423E37"
+    },
+    {
+      "name": "Coal",
+      "hex": "#202627"
+    },
+    {
+      "name": "Madder",
+      "hex": "#923B31"
+    }
+  ],
+  "look": {
+    "line": "Keep a sliver of frost sharp against dark cloth or rough timber. Let the further edges dissolve into the light.",
+    "shape": "Cut across an empty field with one blunt diagonal near the lens. Place a small upright figure in the gap beyond it.",
+    "colour": "Drain warmth from the surroundings until a slight flush or thread of rust is enough to signal life. Keep some blue in the palest areas.",
+    "space": "Leave the far distance almost blank. Alternate an obstructed long view with a close profile against the same wash of light."
+  },
+  "motion": {
+    "performance": "Keep the shoulders still through a searching glance. Raise one hand into the open space, then take a single careful step across a fixed line.",
+    "camera": "Hold close on the eyes before going wide. Stay behind the near obstruction and allow the figure to cross without recentering.",
+    "timing": "Wait through the hesitation. Give the first step more time than those that follow and keep a little wind moving after the stop."
+  },
+  "avoid": [
+    "Blue skin",
+    "An even mist over every plane",
+    "Bright ornaments scattered throughout",
+    "A tracking move that erases the distance"
+  ],
+  "test": "Is the decision to step forward visible in both the close glance and the distant silhouette?",
+  "suitable": "Reconciliation, unlikely friendships and moments of courage in open winter landscapes.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends from an icy jetty towards a red paper boat. A pale steeple rises through snow across the water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in ochre oilskin looks back towards a lamp trimmed with a fir branch on a frostbound quay."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A bearded drummer raises a mallet above a weathered bass drum as snow settles on his wool coat and the brass behind him."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises through grey spray under a veiled moon. A tiny skiff carrying a fir tree has one warm light on board."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in dark woollen cuffs pull a steaming loaf apart beside a frost-covered window."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "printed-motion",
+  "name": "Printed Motion",
+  "version": "v001",
+  "family": "Comic print",
+  "tagline": "A crisp pose hangs in the air as the printed world rushes past.",
+  "tags": [
+    "comic",
+    "graphic novel",
+    "pop art",
+    "halftone",
+    "print",
+    "ink",
+    "hatching",
+    "neon",
+    "colour separation",
+    "perspective",
+    "dynamic",
+    "urban",
+    "speed",
+    "impact",
+    "action",
+    "bold",
+    "hybrid"
+  ],
+  "palette": [
+    {
+      "name": "Newsprint",
+      "hex": "#FFF3E6"
+    },
+    {
+      "name": "Key ink",
+      "hex": "#10112A"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#303798"
+    },
+    {
+      "name": "Process cyan",
+      "hex": "#25C4F5"
+    },
+    {
+      "name": "Hot pink",
+      "hex": "#F34294"
+    },
+    {
+      "name": "Scarlet",
+      "hex": "#EB2B35"
+    }
+  ],
+  "look": {
+    "line": "Ink the few seams and creases that explain the pose. Shade broad planes with dot screens and turning edges with short parallel strokes. Leave the smallest expressive marks clean.",
+    "shape": "Make the action read as one bold silhouette. Foreshorten the nearest form and open gaps around the joints so a change of direction reads even at a distance.",
+    "colour": "Balance a cool field against a hot patch of light. Slip the cyan and magenta edges slightly apart in the distance. Align the inks precisely where the action lands.",
+    "space": "Use a steep angle and a repeating grid to show distance. Place the darkest shape across a bright, quiet patch so it survives a sudden change in scale."
+  },
+  "motion": {
+    "performance": "Gather the body into a compact pose, open the limbs to their widest reach and tuck one side in to start the turn. Let the moving shadow describe the distance to the nearest surface.",
+    "camera": "Move past a repeated foreground pattern and widen rapidly until the subject reads in silhouette. Keep its trajectory clear as perspective changes.",
+    "timing": "Hold the clearest pose briefly while the surroundings continue to move. Carry the turn through a few widely spaced poses and give the landing a sharp stop."
+  },
+  "avoid": [
+    "A uniform dot screen across every surface",
+    "Colour fringing on the point of contact",
+    "Long motion blur that swallows the pose"
+  ],
+  "test": "As the view widens, can you see the exact moment the body opens and changes direction against the moving pattern?",
+  "suitable": "A leap of confidence, a kinetic chase, a sudden change of scale.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret swoops down towards a red paper boat at a steep angle, with frozen white spray and a harbour of pink and cyan halftone lights."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A close glance above a yellow collar fills a tilted frame of cyan, hot pink and yellow halftone dots."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Pink and blue print dots cover a drummer charging past a crowd on a tilted street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale’s eye fills the lower right of a tilted comic print. A tiny boat floats above the whale in a strip of cyan moonlight among halftone waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two inked hands pull a loaf apart on a steep diagonal. A burst of crumbs catches the light against the blue halftone ceiling of a bakery."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "chisel-light",
+  "name": "Chisel Light",
+  "version": "v001",
+  "family": "Carved timber puppetry",
+  "tagline": "A knot in the grain travels with a cheek as a wooden face turns towards the light.",
+  "tags": [
+    "wood",
+    "timber",
+    "carved",
+    "puppetry",
+    "whittled",
+    "joints",
+    "stop motion",
+    "fairytale",
+    "miniature",
+    "layered",
+    "chisel",
+    "amber",
+    "moody",
+    "sculptural",
+    "atmospheric",
+    "close-up"
+  ],
+  "palette": [
+    {
+      "name": "Walnut",
+      "hex": "#35221D"
+    },
+    {
+      "name": "Beech",
+      "hex": "#CD8F50"
+    },
+    {
+      "name": "Ash",
+      "hex": "#ECD9B7"
+    },
+    {
+      "name": "Brass",
+      "hex": "#D89A32"
+    },
+    {
+      "name": "Blue shadow",
+      "hex": "#1E405D"
+    },
+    {
+      "name": "Smoke",
+      "hex": "#15222E"
+    }
+  ],
+  "look": {
+    "line": "Run the grain along the length of each carved part. Let it curl around knots. Show the facets left by a blade, especially where a small plane catches a strip of light.",
+    "shape": "Carve a few broad, uneven planes into the face. Keep the grain continuous across an expression. Interrupt the long limbs with round wooden joints and tiny pins.",
+    "colour": "Use a narrow amber light to skim the ridges of the timber against a deep blue fill. Rub colour away at a few raised edges to expose the lighter wood beneath.",
+    "space": "Place one blurred shape near the lens, the expressive plane just behind it and a softly lit set in the distance. Leave space for a moving part to clear the foreground."
+  },
+  "motion": {
+    "performance": "Start with a change of gaze. Turn the head on a narrow pivot before the shoulders follow. Keep each block rigid and let the angle between two parts carry the strain.",
+    "camera": "Look along the plane of a gesture. Let a foreground object pass close enough to mask it briefly while focus remains on the reaction just beyond.",
+    "timing": "Hold the initial glance long enough to read the expression. Give the turn a small hesitation at its limit. Finish the movement in the lower joint."
+  },
+  "avoid": [
+    "A wood texture that slides across the face",
+    "Equally sharp planes throughout",
+    "Rubbery limbs",
+    "A glossy plastic finish"
+  ],
+  "test": "Do the grain and highlights make the turn easier to follow while each carved piece stays solid?",
+  "suitable": "Intimate fables, old workshops, tender confrontations and close performances built around a glance.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A whitewashed wooden egret with a jointed neck bends towards a red paper boat on a still woodland pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A carved woman in a yellow raincoat clutches her collar and looks back at the lamplight on wet paving. A knot marks her wooden cheek."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A carved figure swings a mallet high as two wooden musicians round a cobbled corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Light glances off a carved whale’s cheek above the wooden waves near a boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Carved fingers grasp a loaf with dark knots of wood in its crust. Fine pale shavings bridge the tear."
+    }
+  }
+}

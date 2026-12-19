@@ -1,0 +1,93 @@
+{
+  "id": "wax-interval",
+  "name": "Wax Interval",
+  "version": "v001",
+  "family": "Hand-stamped batik animation",
+  "tagline": "A pale mark repeats across dark cotton until a gap in the row lets one shape move.",
+  "tags": [
+    "Africa",
+    "African",
+    "Ghana",
+    "Accra",
+    "Ghanaian",
+    "textile",
+    "batik",
+    "wax resist",
+    "fabric",
+    "animation",
+    "pattern",
+    "print",
+    "hand stamped",
+    "rhythmic",
+    "burgundy",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Dye bath",
+      "hex": "#230F22"
+    },
+    {
+      "name": "Mulberry",
+      "hex": "#492032"
+    },
+    {
+      "name": "Rosewood",
+      "hex": "#86444D"
+    },
+    {
+      "name": "Hibiscus",
+      "hex": "#D63B46"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#E2AD49"
+    },
+    {
+      "name": "Washed cotton",
+      "hex": "#F5E4D7"
+    }
+  ],
+  "look": {
+    "line": "Let translucent dye find the fibres around a reserved mark. Leave a few pinholes in its broadest part and a fine fracture where the ground shows through.",
+    "shape": "Cut the main form into one broad silhouette and a small detached return. Stamp the return in staggered ranks with the occasional uneven gap.",
+    "colour": "Use a deep aubergine bath. Reserve much of the light cotton for the leading form and overdye a few impressions in hibiscus or yellow.",
+    "space": "Lay everything on a single plane. Make distance through the size and frequency of the repeating mark. Leave a large interval clear around the action."
+  },
+  "motion": {
+    "performance": "Give the lead shape a brief downward press. As it lifts, let a second mark appear one place ahead, retaining a weaker first impression.",
+    "camera": "Hold a perpendicular view and allow a shallow crease to travel across a row, taking the pattern with it.",
+    "timing": "Establish two equal intervals. Leave the third space empty for a beat before it fills."
+  },
+  "avoid": [
+    "Perfect copies on a machine grid",
+    "Deep perspective and cast shadows",
+    "A decorative pattern laid over realistic objects",
+    "Complex emblems"
+  ],
+  "test": "Can a viewer anticipate the next impression and notice when it arrives one beat late?",
+  "suitable": "A counting rhyme, a journey told in footsteps, a pattern broken by a new arrival.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An ivory batik egret dips towards a red paper boat between rows of pale ripples on plum cotton."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A yellow raincoat interrupts staggered marks of rain as a woman turns to a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Pale faces and a curving tuba follow the drummer across a deep wine ground."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A broad patterned whale rises beside a pinprick of lantern light under a pale moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Batik hands separate a speckled loaf beneath curls of undyed cotton."
+    }
+  }
+}

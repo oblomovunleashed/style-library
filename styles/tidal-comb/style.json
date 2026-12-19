@@ -1,0 +1,91 @@
+{
+  "id": "tidal-comb",
+  "name": "Tidal Comb",
+  "version": "v001",
+  "family": "Combed ebru marbling",
+  "tagline": "One pass of a comb pulls broad scallops into a field of fine, sharp points.",
+  "tags": [
+    "ebru",
+    "marbling",
+    "Turkish",
+    "ink",
+    "pigment",
+    "water",
+    "combed",
+    "chevrons",
+    "scallops",
+    "flow",
+    "feathered",
+    "pattern",
+    "decorative",
+    "paper"
+  ],
+  "palette": [
+    {
+      "name": "Brick",
+      "hex": "#A94C35"
+    },
+    {
+      "name": "Blush",
+      "hex": "#E2AAA2"
+    },
+    {
+      "name": "Slip",
+      "hex": "#F6EFE3"
+    },
+    {
+      "name": "Marine",
+      "hex": "#1A213E"
+    },
+    {
+      "name": "Blue grey",
+      "hex": "#7797BD"
+    },
+    {
+      "name": "Ink",
+      "hex": "#241820"
+    }
+  ],
+  "look": {
+    "line": "Draw with the boundary between two floating pigments. Drag each boundary to a point and pull back to leave a slender filament nested inside the next band.",
+    "shape": "Alternate soft scallops with long chevrons. Keep a few pools of uninterrupted pigment for the largest silhouettes. Bend the surrounding lines around these islands.",
+    "colour": "Float pale cream and shell pink beside broad brick-red bands. Insert hairlines of blue and near-black to hold the folds apart. Preserve distinct colours even in the finest tips.",
+    "space": "Keep all the pigment in one shallow plane. Widen the gap between bands near the focus, then crowd their feathered ends towards one side of the picture."
+  },
+  "motion": {
+    "performance": "Send one pull across the field. Sharpen the leading scallops first, letting each finer band stretch immediately behind. Reverse the pull near the edge to return the points to curves.",
+    "camera": "Frame the surface from above. Keep both the untouched area and the advancing change in view so the direction of the stroke stays clear.",
+    "timing": "Sweep at an even pace. Pause when only a narrow strip remains untouched, then bring the return stroke back a little more slowly."
+  },
+  "avoid": [
+    "Colours blending to grey",
+    "Identical printed repeats",
+    "A character pasted over an unmoving pattern",
+    "A ripple that leaves all neighbouring bands unchanged"
+  ],
+  "test": "Does a single pull change the silhouette and every fine line beside it while keeping the colours separate?",
+  "suitable": "Processions, flowing cloth, waterborne stories and changes of shape that travel across the entire picture.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a combed marbled wing leans towards a red boat among blue scallops."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Currents of marbled pigment stream out from a traveller’s hair and yellow coat as she looks back at the lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The musicians and their instruments swirl into curls of red and blue marbling."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Bands of coral, cream and navy pigment curl around a dark whale. A fishing boat crosses the zigzag reflection of the moon in the marbled sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Marbled bands of cream, brick red and blue curl around two hands. Scalloped folds of colour follow the cracked crust of the loaf."
+    }
+  }
+}

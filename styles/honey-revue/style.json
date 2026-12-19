@@ -1,0 +1,92 @@
+{
+  "id": "honey-revue",
+  "name": "Honey Revue",
+  "version": "v001",
+  "family": "Diffused disco music video",
+  "tagline": "A small gold reflection holds the centre while colour, shoulders and smiles swing past it.",
+  "tags": [
+    "Africa",
+    "African",
+    "Kenya",
+    "Kenyan",
+    "Nigeria",
+    "Nigerian",
+    "live action",
+    "music video",
+    "disco",
+    "retro",
+    "1970s",
+    "diffusion",
+    "gold",
+    "performance",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Wine velvet",
+      "hex": "#4A1919"
+    },
+    {
+      "name": "Oxblood",
+      "hex": "#812A20"
+    },
+    {
+      "name": "Honey",
+      "hex": "#D49934"
+    },
+    {
+      "name": "Lamé",
+      "hex": "#FFE89C"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#E89575"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#93ADBD"
+    }
+  ],
+  "look": {
+    "line": "Feather the edges of the brightest lights into the surrounding air. Keep a little hard chrome detail at the heart of the brightest flare, with fine fabric grain on either side.",
+    "shape": "Place a slim bright upright close to a broad curved volume. Let a second, softer curve enter at the edge for just a moment.",
+    "colour": "Make a dense red backing and pour honey light in from the front. Give one large form a pastel colour and let a few specks of gold break across it.",
+    "space": "Work close to the front of a shallow playing space. Use an out-of-focus foreground pass to measure the distance to the lead and leave the backdrop soft."
+  },
+  "motion": {
+    "performance": "Rock the shoulders from side to side around a fixed point. On the high side, let a second movement cut briefly in front and move clear as the lead settles.",
+    "camera": "Meet the gesture almost head on. Allow a small lateral sway but keep one bright reflection near the centre as a reference.",
+    "timing": "Give the first sway a whole beat. Slip the interruption into the second half of the next beat. Hold briefly on the returning smile."
+  },
+  "avoid": [
+    "Cold modern white light",
+    "Starbursts on every highlight",
+    "An empty, uniformly misty image",
+    "Rigidly symmetrical choreography"
+  ],
+  "test": "Does the glint stay easy to follow as a second figure sweeps through the light?",
+  "suitable": "A joyous entrance, a romantic performance or an everyday task treated as a musical number.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret leans towards a red paper boat as amber light blooms over a shallow pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat turns by a warm flare of streetlight against deep red."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Pastel suits, golden brass and a raised mallet glow through a haze of stage light."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Lantern light unfurls on the water near an immense whale against a wine-coloured sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A halo of soft light forms in the steam above two hands sharing a warm loaf."
+    }
+  }
+}

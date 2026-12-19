@@ -1,0 +1,92 @@
+{
+  "id": "leaf-shadow",
+  "name": "Leaf Shadow",
+  "version": "v001",
+  "family": "Painted landscapes with simple cel figures",
+  "tagline": "Count the brushstrokes at the edge, then see how little drawing it takes to bring the centre to life.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "animation",
+    "anime",
+    "hand drawn",
+    "2D",
+    "gouache",
+    "pastoral",
+    "summer",
+    "nature",
+    "cel",
+    "wonder",
+    "soft",
+    "playful",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Canopy",
+      "hex": "#103F3E"
+    },
+    {
+      "name": "Fern",
+      "hex": "#4C8252"
+    },
+    {
+      "name": "Shoot",
+      "hex": "#A8C677"
+    },
+    {
+      "name": "Dove",
+      "hex": "#78858E"
+    },
+    {
+      "name": "Custard",
+      "hex": "#EBDDBA"
+    },
+    {
+      "name": "Guava",
+      "hex": "#DA7278"
+    }
+  ],
+  "look": {
+    "line": "Brush many layers of short opaque strokes into the setting. Use a single fine contour for the subject, broken into tiny points where an edge is soft.",
+    "shape": "Give the central figure one long rounded curve with room for a much smaller shape to register against it. Let one barely raised brow or outstretched foot change its balance.",
+    "colour": "Pool dark blue-green and leaf green in the margins. Use warm cream, one cooler shadow and a speck of pink or yellow near the action.",
+    "space": "Let the textured foreground shelter an opening. Put the simplest surface in the middle and leave its width visible even when the action is close."
+  },
+  "motion": {
+    "performance": "Shift weight cautiously towards the curved surface. Press, feel a slight give, then let a light loose edge lift and settle. Keep the two points of contact easy to follow.",
+    "camera": "Hold a wide view through the surrounding detail. Come close enough to show how the pressure changes the small shape without revealing the whole larger form.",
+    "timing": "Allow a long moment to take in the scale, a quick wobble and a slower return to balance."
+  },
+  "avoid": [
+    "Airbrushed anatomy",
+    "Detail spread evenly across every surface",
+    "Glitter replacing small shifts of weight",
+    "A rigid contact between two soft shapes"
+  ],
+  "test": "Can one small change in a loose edge suggest movement against a great still curve?",
+  "suitable": "Summer exploration, discovering an unlikely friend and stories that make the ordinary world feel enormous.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret and a blue dragonfly lean towards a red paper boat in a spot of sun between ferns and wild strawberries."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A smiling woman in a yellow raincoat glances over her shopping bag towards a streetlamp and a sunset over distant hills."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in an apron raises a mallet below green leaves while a brass band follows under glowing lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A broad grey whale surfaces beside a tiny fishing boat in a wooded bay with lights on a distant hillside."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands break open a steamy loaf on a checked cloth beside a slice of pear and an open window."
+    }
+  }
+}

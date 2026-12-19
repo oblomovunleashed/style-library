@@ -1,0 +1,92 @@
+{
+  "id": "rough-cut",
+  "name": "Rough Cut",
+  "version": "v001",
+  "family": "Expressionist linocut",
+  "tagline": "One deep cut turns a face towards the light. The short marks around it begin to stir.",
+  "tags": [
+    "linocut",
+    "woodcut",
+    "relief print",
+    "carved",
+    "ink",
+    "expressionist",
+    "graphic",
+    "angular",
+    "rough",
+    "dark",
+    "tactile",
+    "anxious",
+    "folktale",
+    "high contrast",
+    "hatching",
+    "dramatic"
+  ],
+  "palette": [
+    {
+      "name": "Lampblack",
+      "hex": "#101719"
+    },
+    {
+      "name": "Bog",
+      "hex": "#535638"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#715137"
+    },
+    {
+      "name": "Buff",
+      "hex": "#EAD3AB"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#D9A127"
+    },
+    {
+      "name": "Cinnabar",
+      "hex": "#C13922"
+    }
+  ],
+  "look": {
+    "line": "Start with a heavy patch of ink. Carve light into it in groups of short, blunt cuts. Change the angle of the marks wherever the surface turns, leaving islands of solid black between them.",
+    "shape": "Build volume out of flat facets with steep joins. Give the most expressive feature a large simple shape, then cut a second, smaller angle into one side to suggest tension.",
+    "colour": "Let warm paper supply the highlights. Print the largest shadows in blue-black and use earth colours for the middle values. Concentrate a single stronger ink at the centre of the action.",
+    "space": "Push the nearest form close enough to break the frame. Place a quieter passage behind its most active edge. Use long distant cuts to lead the eye back to the short, dense marks up front."
+  },
+  "motion": {
+    "performance": "Anchor the figure where it bears weight. Change a single joint and redraw the cuts across it to describe the turn. Keep a few surrounding marks fixed so the shift in angle reads clearly.",
+    "camera": "Brace the frame through the smallest movement. Move closer when the direction of the carved marks is needed to read the expression.",
+    "timing": "Hold the mass steady long enough to study its surface. Let a quick contraction upset the pattern, then return to stillness with one edge left at a new angle."
+  },
+  "avoid": [
+    "A uniform scratch texture laid over the picture",
+    "Soft modelling that fills the carved slivers of light",
+    "Making every fixed mark jitter during a held pose"
+  ],
+  "test": "When the form turns, do the cuts on it turn too while the marks behind it stay in place?",
+  "suitable": "A disquieting fable, a moment of recognition or a portrait in which the slightest hesitation matters.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret bows over a tiny red paper boat on black water. Angular cuts pick out its feathers and the green reeds behind its head."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman grips her yellow collar and glances back at a glowing streetlamp. Slashes of rain cut across a row of dark leaning houses."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Ragged amber marks cut into black around the drummer’s raised arm and the flared horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Blunt cream cuts in black ink trace the folds of a humpback’s throat. Across the dark waves a fishing boat glows beneath a roughly carved moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Bold, angled cuts of orange and ochre describe the hands and crust of a loaf. A pale ribbon of steam curls against solid black ink."
+    }
+  }
+}

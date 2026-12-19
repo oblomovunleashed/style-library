@@ -1,0 +1,90 @@
+{
+  "id": "paper-spring",
+  "name": "Paper Spring",
+  "version": "v001",
+  "family": "Coiled paper filigree",
+  "tagline": "One pinch turns a ring of paper into a point, with a tiny spiral still turning inside.",
+  "tags": [
+    "quilling",
+    "paper",
+    "filigree",
+    "spirals",
+    "coils",
+    "relief",
+    "teardrops",
+    "craft",
+    "delicate",
+    "soft shadows",
+    "miniature",
+    "stop motion",
+    "airy"
+  ],
+  "palette": [
+    {
+      "name": "Shell",
+      "hex": "#EAC9C3"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#FCF8F0"
+    },
+    {
+      "name": "Jade",
+      "hex": "#298F8D"
+    },
+    {
+      "name": "Pine",
+      "hex": "#184449"
+    },
+    {
+      "name": "Blush",
+      "hex": "#E08491"
+    },
+    {
+      "name": "Butter",
+      "hex": "#EFC473"
+    }
+  ],
+  "look": {
+    "line": "Stand thin paper strips on edge so each bright hairline has a coloured wall beneath it. Follow the curl all the way to its tight centre.",
+    "shape": "Pinch a loose coil at one end. Group the pointed ends at a joint and let the rounded ends flare out. Carry a single long strip between groups to give the eye a rest.",
+    "colour": "Let the side of each strip tint the pale card beneath. Put closely related hues in neighbouring coils and leave a few shadowed gaps where the strips touch.",
+    "space": "Look down at a shallow angle, just far enough off the vertical to see into one side of each curl. Light from one side so a lifted strip casts a longer shadow."
+  },
+  "motion": {
+    "performance": "Hold the pointed end of a coil in place and let the round end lift first. Open the interior spiral a little as it reaches, then nestle it against the next loop.",
+    "camera": "Keep the angle just low enough for a rising curl to reveal its outer wall. Follow its shadow across the ground with a small shift of focus.",
+    "timing": "Let the lift take most of the beat. Drop the point into place briskly, then give the inner spiral one small settling movement."
+  },
+  "avoid": [
+    "Flat printed spirals",
+    "Thick solid ropes",
+    "Every coil wound equally tight",
+    "Shadows that stay fixed when a strip lifts"
+  ],
+  "test": "Can you see the shadow open beneath a raised strip and the interior coil tighten as it settles?",
+  "suitable": "Delicate discoveries, celebrations, intricate natural histories and stories built around the placement of one precious object.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret built from paper scrolls leans towards a red paper boat between curled strips of pale jade water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with coiled dark paper hair looks back towards a lamp above the long curves of her yellow paper coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Quilled paper forms a spiralling white drumhead, a curled gold horn and a billowing teal coat."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Coiled strips of teal and pale paper sweep from the whale’s brow towards a little boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Pink paper coils shape the baker's hands around a quilled golden loaf. Cream strips curl into steam against dark green."
+    }
+  }
+}

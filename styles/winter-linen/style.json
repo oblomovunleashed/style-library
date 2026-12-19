@@ -1,0 +1,93 @@
+{
+  "id": "winter-linen",
+  "name": "Winter Linen",
+  "version": "v001",
+  "family": "Soft winter location photography",
+  "tagline": "A flash of blue wool points the way across a landscape of cream, charcoal and frost.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "cinematography",
+    "English countryside",
+    "soft light",
+    "natural light",
+    "cream",
+    "wool",
+    "frost",
+    "romance",
+    "overcast",
+    "cottage",
+    "warm",
+    "quiet comedy",
+    "snow",
+    "photorealistic"
+  ],
+  "palette": [
+    {
+      "name": "Oat",
+      "hex": "#D9CBB8"
+    },
+    {
+      "name": "Milk",
+      "hex": "#F6F1E6"
+    },
+    {
+      "name": "Ash bark",
+      "hex": "#75675B"
+    },
+    {
+      "name": "Ink",
+      "hex": "#2E3133"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#5285A4"
+    },
+    {
+      "name": "Wicker",
+      "hex": "#AB8358"
+    }
+  ],
+  "look": {
+    "line": "Light the scene with a broad cool source above and pale reflected light from below. Keep the texture of knit, chalk and weathered bark where they meet the brightest areas.",
+    "shape": "Group slightly rumpled, soft outlines beside one dark, upright shape. Let a loose trailing piece make the effort of movement visible.",
+    "colour": "Build nearly all the frame from oat, ivory and softened charcoal. Choose a single clear patch of blue to guide the eye. Keep the pale ground just warm enough to distinguish it from the sky.",
+    "space": "Look between two uneven verticals into a gently flattened landscape. Leave a patch of open ground beside the group, with fine detail visible in the distance."
+  },
+  "motion": {
+    "performance": "Plant the weight. Point firmly into the empty space and let another gaze follow. Draw the arm back as the second figure shifts a load and sets off with a short, effortful step.",
+    "camera": "Hold the group between the uprights until the direction is clear. Go closer to catch the unexpected sway of something carried or worn.",
+    "timing": "Give the invitation a beat, allow a little hesitation, then let the first few steps fall slightly out of rhythm."
+  },
+  "avoid": [
+    "Pure white ground with no detail",
+    "An even orange wash",
+    "Polished surfaces throughout",
+    "Perfectly effortless movement"
+  ],
+  "test": "Does a small change of balance carry the eye from the quiet wide view into the closer movement?",
+  "suitable": "Country escapes, gentle physical comedy and the uncertain first steps towards a welcome.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret leans towards a red paper boat below a snowy stone bridge hung with greenery in a cottage village."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat turns on a lane of wet flagstones, her blue scarf streaming out behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in a cream cardigan leads a village band past onlookers carrying warm lanterns on a snowy lane."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Pale cliffs and a lit cottage overlook a surfacing whale and a tiny boat carrying a lantern and a Christmas fir."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in cream wool sleeves open a steaming loaf on blue-striped linen beside dried orange and fir."
+    }
+  }
+}

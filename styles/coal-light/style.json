@@ -1,0 +1,89 @@
+{
+  "id": "coal-light",
+  "name": "Coal Light",
+  "version": "v001",
+  "family": "Low-key negative",
+  "tagline": "A single gold edge tells you how close something is in the dark.",
+  "tags": [
+    "Jordan",
+    "Middle Eastern",
+    "Middle East",
+    "Live action",
+    "Jordanian",
+    "film grain",
+    "available light",
+    "amber",
+    "low key",
+    "intimate",
+    "suspense",
+    "photography",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Night",
+      "hex": "#0E0908"
+    },
+    {
+      "name": "Bark",
+      "hex": "#241308"
+    },
+    {
+      "name": "Leather",
+      "hex": "#4D2B12"
+    },
+    {
+      "name": "Copper",
+      "hex": "#915324"
+    },
+    {
+      "name": "Flame",
+      "hex": "#D6933A"
+    },
+    {
+      "name": "Glint",
+      "hex": "#FFE4A0"
+    }
+  ],
+  "look": {
+    "line": "Let the lit side end sharply on one rough edge. Lose the opposite contour completely.",
+    "shape": "Turn a volume away from the single practical source. Illuminate only the ridge that explains its weight.",
+    "colour": "Expose for a small amber highlight. Give the darker tones a trace of brown and let two thirds of the frame fall away.",
+    "space": "Place a cropped near plane a hand’s reach from the lens. One much smaller glint across black is enough to place the distance."
+  },
+  "motion": {
+    "performance": "Hold most of the body still. Let a loose particle, a shifting grip or the wet glint in an eye carry the change.",
+    "camera": "Look across the light at subject height. Creep in only until the edge resolves into texture.",
+    "timing": "Establish the dark before the first movement and keep rolling as the last small reflection dies."
+  },
+  "avoid": [
+    "Blue fill",
+    "A separate rim around every form",
+    "Raising shadows until the whole setting reads"
+  ],
+  "test": "Does one moving fleck tell us both the direction and the distance of the source?",
+  "suitable": "Suspense in a confined place, an encounter by firelight or a slow reveal.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Amber grazes an egret’s bill above a red folded boat against almost pure black."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Rain glitters between a running woman and the far glow of a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A rough drum skin and a curved brass bell emerge from deep shadow."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A line of amber light catches the enormous brow of a whale beside a lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Light grazes the broken crumb and two knuckles while steam disappears in darkness."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "rainlit-canopy",
+  "name": "Rainlit Canopy",
+  "version": "v001",
+  "family": "Layered atmospheric anime",
+  "tagline": "A quiet expression stays sharp between a soft foreground and thousands of points of light.",
+  "tags": [
+    "anime",
+    "summer",
+    "rain",
+    "luminous",
+    "backlight",
+    "foliage",
+    "soft focus",
+    "cinematic",
+    "quiet",
+    "reflective",
+    "weather",
+    "environment",
+    "green"
+  ],
+  "palette": [
+    {
+      "name": "Leaf",
+      "hex": "#BDDB97"
+    },
+    {
+      "name": "Jade",
+      "hex": "#53836F"
+    },
+    {
+      "name": "Deep canopy",
+      "hex": "#203F40"
+    },
+    {
+      "name": "Rain",
+      "hex": "#AEC9D3"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#657990"
+    },
+    {
+      "name": "Sunbreak",
+      "hex": "#FFF1BF"
+    }
+  ],
+  "look": {
+    "line": "Use a hairline of local colour around the subject and only one or two steps of shading. Reserve the most intricate brushwork for the environment and reflected highlights.",
+    "shape": "Keep the face anatomically restrained and the large masses of clothing simple. Draw the smallest detail at one rim where the light comes through.",
+    "colour": "Let cool green bounce into the shaded planes. Pick out a bright, thin edge on the side facing the sky. Concentrate near-white flecks well behind the eyes.",
+    "space": "Place a soft obstruction close to the lens. Separate the face from several layers of finely painted air, keeping one clean dark patch behind the profile."
+  },
+  "motion": {
+    "performance": "Let the gaze leave the other person before the head moves. Hold the body almost still while small changes of light or weather keep the place alive.",
+    "camera": "Trade the soft foreground between two facing views. Step out to a wide composition where the surroundings dwarf both speakers, preserving their positions.",
+    "timing": "Hold one reply a beat longer than expected. Give a tiny shift in light time to register before the next change of focus."
+  },
+  "avoid": [
+    "Identical focus at every depth",
+    "A bright outline around the whole body",
+    "Dazzle across a face",
+    "Continuous camera drift"
+  ],
+  "test": "Can the setting keep moving while a nearly still expression remains the first thing you read?",
+  "suitable": "A hesitant conversation, a summer recollection or an encounter where the setting carries the feeling.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Through dripping leaves, the white profile of an egret meets the point of a red paper boat on a rain-dappled green pond."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a bright yellow raincoat turns towards a lamp on a tree-lined street at blue dusk. Water glints at the ends of her ponytail."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Two musicians exchange a glance under strings of lanterns on a wet, leafy street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Rain threads through a break in the clouds behind a humpback. A fisher watches from a lantern-lit boat across a deep green swell."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Warm light catches the strands of bread between two hands. Rain drips from green leaves just outside the bakery window."
+    }
+  }
+}

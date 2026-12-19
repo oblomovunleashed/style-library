@@ -1,0 +1,89 @@
+{
+  "id": "apricot-salt",
+  "name": "Apricot Salt",
+  "version": "v001",
+  "family": "Sun-worn gouache",
+  "tagline": "A wedge of sunlight slides across a cheek and leaves a little warmth behind.",
+  "tags": [
+    "Iran",
+    "Middle Eastern",
+    "Middle East",
+    "Painterly",
+    "Iranian",
+    "gouache",
+    "painted animation",
+    "flat",
+    "dry brush",
+    "tenderness",
+    "sun",
+    "negative space",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Custard",
+      "hex": "#FFE8AE"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#F5BB79"
+    },
+    {
+      "name": "Persimmon",
+      "hex": "#C96138"
+    },
+    {
+      "name": "Clay",
+      "hex": "#99472E"
+    },
+    {
+      "name": "Burnt sugar",
+      "hex": "#602E22"
+    },
+    {
+      "name": "Plum",
+      "hex": "#441F2C"
+    }
+  ],
+  "look": {
+    "line": "Bring matte shapes together edge to edge. Break just the far side of the silhouette with a few dry bristles.",
+    "shape": "Soften the corners of a box. Give the face one bean-shaped eye and a flush of colour. Leave the torso as a single mass.",
+    "colour": "Arrange three neighbouring earth pigments around a pale buttery opening. Carry a diagonal shadow across several planes as one colour step.",
+    "space": "Give the smallest expression room by leaving a broad field quiet. Collect scuffs in the corners of the ground."
+  },
+  "motion": {
+    "performance": "Turn the head in two drawings. Let the eye clear the edge of shade before the weight of the body follows.",
+    "camera": "Stay square to the largest painted plane. Cut closer along the edge between light and dark.",
+    "timing": "Hold the warm side for a beat, cross the divide quickly and stretch the arrival in shadow."
+  },
+  "avoid": [
+    "Hard enclosing outlines",
+    "Soft gradient modelling",
+    "Filling open areas with equal detail"
+  ],
+  "test": "Does the smallest mark still register when it moves from shade to light?",
+  "suitable": "An ordinary farewell, the recollection of a hot afternoon or a quiet reconciliation.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An ivory egret watches a folded red boat beside a crouching figure at the edge of a triangular shadow."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A yellow coat swings out against a burnt-orange wall and a dark doorway."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer crosses a slant of lantern light before a line of brass players."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A russet whale fills a plum-coloured harbour beside a small fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Warm blocks of painted fingers separate two halves of a loaf beneath a cream curl of steam."
+    }
+  }
+}

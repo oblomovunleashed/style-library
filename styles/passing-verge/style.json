@@ -1,0 +1,89 @@
+{
+  "id": "passing-verge",
+  "name": "Passing Verge",
+  "version": "v001",
+  "family": "Lateral location photography",
+  "tagline": "The background slides past. A single glance stays sharp.",
+  "tags": [
+    "Saudi Arabia",
+    "Middle Eastern",
+    "Middle East",
+    "Live action",
+    "Saudi",
+    "location",
+    "natural light",
+    "tracking shot",
+    "social realism",
+    "muted",
+    "observational",
+    "everyday",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Plaster",
+      "hex": "#CEBEA4"
+    },
+    {
+      "name": "Dust",
+      "hex": "#A89C89"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#E1DDD0"
+    },
+    {
+      "name": "Olive",
+      "hex": "#686A45"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#3E4530"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#A498A0"
+    }
+  ],
+  "look": {
+    "line": "Keep worn edges in focus near the gesture and smear a close upright across just one margin.",
+    "shape": "Set one compact silhouette against long low steps of wall or ground. Leave the surface irregular and lived in.",
+    "colour": "Bleach plaster towards buff and keep olive in the middle tones. Let one stronger colour sit where the action is.",
+    "space": "Place an obstruction near the lens, a clear moving subject in the middle distance and a long unbroken strip of background."
+  },
+  "motion": {
+    "performance": "Follow a steady crossing. Change the direction of the eyes for a moment without breaking the stride.",
+    "camera": "Pan parallel at the speed of the subject. Let a nearby vertical enter and clear the frame while the distant strip barely shifts.",
+    "timing": "Give the viewer one clean look, a brief obstruction and a second look after it clears."
+  },
+  "avoid": [
+    "A static blur over the entire frame",
+    "Heroic low angles",
+    "Heavy split toning"
+  ],
+  "test": "If you watch the near edge alone, can you feel the speed while the middle remains readable?",
+  "suitable": "An errand, a first independent journey or a fleeting sight across town.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A blurred upright borders a white egret peering towards a small red boat on a quiet pond."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat glances back beside worn plaster and a pale green door."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A neighbourhood band passes seated onlookers behind the blur of a tree."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark whale surfaces beside a green fishing boat beyond a blurred post."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A soft olive edge passes two sharp hands parting a loaf in diffuse light."
+    }
+  }
+}

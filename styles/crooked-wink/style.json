@@ -1,0 +1,94 @@
+{
+  "id": "crooked-wink",
+  "name": "Crooked Wink",
+  "version": "v001",
+  "family": "Satirical cel cartoon",
+  "tagline": "A profile turns from an accusation to a question with one flick of an eyebrow.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Cuba",
+    "Cuban",
+    "Spain",
+    "Germany",
+    "Caribbean",
+    "animation",
+    "2D animation",
+    "cel",
+    "cartoon",
+    "comedy",
+    "caricature",
+    "1980s",
+    "vintage",
+    "deadpan",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Key ink",
+      "hex": "#18191B"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#21417E"
+    },
+    {
+      "name": "Jade",
+      "hex": "#4A8B73"
+    },
+    {
+      "name": "Toast",
+      "hex": "#A7714D"
+    },
+    {
+      "name": "Papaya",
+      "hex": "#E67A4B"
+    },
+    {
+      "name": "Custard",
+      "hex": "#EFE1AF"
+    }
+  ],
+  "look": {
+    "line": "Ink a loose contour of fairly even weight. Thicken just one expressive mark. Keep the colour inside completely flat and let the painted background have the softer edge.",
+    "shape": "Run a very long taper into an oversized bump. Draw the tiniest possible eyes on a big head and hang narrow limbs from a low centre of gravity.",
+    "colour": "Cut warm cream and papaya out against a broad field of cobalt or dull jade. Save solid black for a few large shapes that can be read from across the room.",
+    "space": "Push two contrary profiles close together and leave a slim strip of quiet colour between them. Keep the rest of the action in one shallow plane."
+  },
+  "motion": {
+    "performance": "Hold the pose from the shoulders down. Move only the mouth and then let a listener tip the entire head back, with one brow changing angle.",
+    "camera": "Give the profiles a square, eye-level view. Keep the gap visible between the two silhouettes for the whole exchange.",
+    "timing": "Use a quick change of expression followed by a pause just a little too long for comfort. Let the reply interrupt the pause."
+  },
+  "avoid": [
+    "Fussy stipple on every surface",
+    "Soft modelling of the foreground shapes",
+    "Identical proportions for each member of a pair",
+    "Telegraphing a gag with a sudden zoom"
+  ],
+  "test": "With the dialogue muted, can a viewer tell who has just been caught out from the angle of a single line?",
+  "suitable": "Workplace farce, crooked schemes, rivalries and ensemble comedy.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A cartoon egret arches one black eyebrow at a tiny red paper boat floating in circles on flat blue water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a billowing yellow coat clutches a folded umbrella and looks back at a lamp beside green shutters."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A lanky drummer takes an enormous stride beneath a curling horn as two onlookers exchange a glance under lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A jade whale raises one heavy black eyebrow at a startled fisherman below a smiling crescent moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two cartoon hands with thin wrists pull a loaf into pointed halves, with steam curling against the blue kitchen wall."
+    }
+  }
+}

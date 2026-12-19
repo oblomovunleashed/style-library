@@ -1,0 +1,91 @@
+{
+  "id": "terminal-tide",
+  "name": "Terminal Tide",
+  "version": "v001",
+  "family": "Monospaced ASCII animation",
+  "tagline": "A whole figure can turn inside a page of symbols without a single row moving.",
+  "tags": [
+    "ASCII",
+    "raster",
+    "terminal",
+    "monospace",
+    "punctuation",
+    "text art",
+    "grid",
+    "typography",
+    "digital",
+    "high contrast",
+    "silhouette",
+    "inversion",
+    "retro",
+    "computer"
+  ],
+  "palette": [
+    {
+      "name": "Screen black",
+      "hex": "#030A0C"
+    },
+    {
+      "name": "Dim teal",
+      "hex": "#103438"
+    },
+    {
+      "name": "Sea glass",
+      "hex": "#277376"
+    },
+    {
+      "name": "Aquamarine",
+      "hex": "#67BEBC"
+    },
+    {
+      "name": "Ice",
+      "hex": "#AFF0EB"
+    },
+    {
+      "name": "Phosphor white",
+      "hex": "#EEFFFA"
+    }
+  ],
+  "look": {
+    "line": "Fix every mark to a cell of the same size. Step from a full, dense glyph through a cross to a fine dot at an edge. Leave enough black between marks for individual rows to remain visible.",
+    "shape": "Draw the gesture first as a broad silhouette. Cut in the smallest possible gaps for a joint or an expression, then translate each change of density into a choice of character.",
+    "colour": "Use a dark field and one cool luminous ink. Change brightness by varying the amount of ink inside each cell. For an inversion, turn the background into a dense field and leave the figure empty.",
+    "space": "Preserve one continuous screen grid through every depth. Leave a quiet area beside the silhouette for the next shape to enter. Overlap subjects by interrupting rows cleanly."
+  },
+  "motion": {
+    "performance": "Lead with one protruding part of the silhouette. Advance its tip one cell at a time, then replace a broader swathe of symbols as the rest of the form catches up.",
+    "camera": "Keep the grid still. To move closer, rebuild the image with a larger share of the available cells, keeping the symbols at their original size.",
+    "timing": "Hold a legible shape for a beat, make a fast change and let the next pose settle. Reverse the light and dark fields once at a decisive change of direction."
+  },
+  "avoid": [
+    "Characters sliding between cells",
+    "Smooth filled contours",
+    "Words used as labels",
+    "A second grid following the subject"
+  ],
+  "test": "Can the silhouette move convincingly while every row and column stays in exactly the same place?",
+  "suitable": "Early computing, graphic music sequences, signal transmissions and stories told through changing silhouettes.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A pale egret made of luminous symbols lowers its bill towards a small red boat on rows of dark water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Pale blue symbols form a woman looking back through rain at a bright streetlamp. Dense yellow marks shape her coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Rows of glowing punctuation trace a drum and brass instruments against a dark background."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Rows of teal keyboard characters form a rising humpback and a tiny fishing boat. Pale symbols trace the moon and its reflection on the black sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Rows of glowing turquoise symbols form hands and a torn loaf against black. A sparse trail of marks curls upwards like steam."
+    }
+  }
+}

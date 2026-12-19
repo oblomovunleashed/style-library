@@ -1,0 +1,91 @@
+{
+  "id": "phosphor-watch",
+  "name": "Phosphor Watch",
+  "version": "v001",
+  "family": "Green night vision",
+  "tagline": "A face disappears in a burst of white while the forest stays a grainy green.",
+  "tags": [
+    "night vision",
+    "phosphor",
+    "green",
+    "nocturnal",
+    "low light",
+    "optical",
+    "grain",
+    "monochrome",
+    "observation",
+    "wildlife",
+    "glow",
+    "documentary",
+    "silhouette",
+    "vignette"
+  ],
+  "palette": [
+    {
+      "name": "Black olive",
+      "hex": "#031807"
+    },
+    {
+      "name": "Pine",
+      "hex": "#12402A"
+    },
+    {
+      "name": "Fern",
+      "hex": "#306E37"
+    },
+    {
+      "name": "Phosphor",
+      "hex": "#84C66E"
+    },
+    {
+      "name": "Lime haze",
+      "hex": "#CEFFAA"
+    },
+    {
+      "name": "White flare",
+      "hex": "#F6FFF1"
+    }
+  ],
+  "look": {
+    "line": "Break a soft edge into fine restless flecks of light. Bleach the centre of a bright reflection and let a little of its green halo spill across the neighbouring dark.",
+    "shape": "Keep the proportions ordinary. Plan a recognisable profile and one clear gap between limbs so that the action survives a momentary loss of detail.",
+    "colour": "Build a green scale from near black to pale lime. Push the strongest return to white even if a small feature disappears. Keep the surrounding field several steps darker.",
+    "space": "Set a dark obstruction close to the lens. Place a few fixed, easily counted verticals beyond the action. Let both sides of the image fall away into murk."
+  },
+  "motion": {
+    "performance": "Turn the brightest surface towards the viewer as a hand comes up. Finish the gesture in silhouette where the glare can no longer hide it.",
+    "camera": "Observe from behind cover. Follow a little late with one small correction, keeping a dark landmark in view to show how far the subject moved.",
+    "timing": "Make a brief white flash interrupt a slow approach. Let the glow die away while the outline holds still and the fine speckle continues."
+  },
+  "avoid": [
+    "Even green tint over natural colour",
+    "Smooth airbrushed midtones",
+    "Solid white subjects throughout",
+    "Viewfinder graphics"
+  ],
+  "test": "Can the viewer follow the movement through the brightest instant using only the dark gaps around it?",
+  "suitable": "Night walks, field observations, sudden discoveries and scenes in which a watcher tries to stay hidden.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret shimmers pale green in the darkness as its bill nears a small red paper boat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat looks back towards a glowing streetlamp in a grainy green night scene."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A bass drum glows green beneath an overexposed string of lights in a night-vision street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Seen past a wet railing in green night vision, a fishing boat and a humpback face each other across a bright stripe of moonlight."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Seen in grainy green night vision, two hands tear open a loaf. The strands between the halves glow almost white."
+    }
+  }
+}

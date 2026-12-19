@@ -1,0 +1,92 @@
+{
+  "id": "blue-pulse",
+  "name": "Blue Pulse",
+  "version": "v001",
+  "family": "Underexposed twilight drama",
+  "tagline": "It takes a moment to find the face in the blue. By then the mouth has begun to smile.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "live action",
+    "cinema",
+    "blue hour",
+    "twilight",
+    "low key",
+    "underexposed",
+    "mystery",
+    "stillness",
+    "longing",
+    "bare light",
+    "quiet",
+    "reflective",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Pitch",
+      "hex": "#060B11"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#102431"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#172B54"
+    },
+    {
+      "name": "Bruise",
+      "hex": "#38364E"
+    },
+    {
+      "name": "Fading violet",
+      "hex": "#636380"
+    },
+    {
+      "name": "Last light",
+      "hex": "#B18F83"
+    }
+  ],
+  "look": {
+    "line": "Find just enough light along one cheekbone or other small plane to show its angle. Lose part of the outer edge completely in the dark.",
+    "shape": "Keep the main mass low and quiet with one small asymmetry near its centre. Separate a pale shape from a dark body just enough to see the contact between them.",
+    "colour": "Set the light for the last blue of the sky. Let skin and pale fabric take on that blue. A muted trace of plum or burnt peach at a distance can suggest the warmth that has gone.",
+    "space": "Let depth run away into near-black. Place the faintest second silhouette in a reflective surface, a little out of alignment with the main one."
+  },
+  "motion": {
+    "performance": "Leave the body resting against something solid. Keep one point of contact fixed as the eyes go sideways, the lids fall briefly and one corner of the mouth rises.",
+    "camera": "Stay at seated eye level through a whole reaction. Keep the answering figure at the same height when changing viewpoint. Let the reflection hold a trace of where the other person is.",
+    "timing": "Allow the eye time to adjust before the first movement. Put a short blink inside a much longer pause, then stretch the smallest smile across the silence."
+  },
+  "avoid": [
+    "Bright studio fill",
+    "Black shadows with no separation at the point of contact",
+    "Large neon signs",
+    "Overstated smiles"
+  ],
+  "test": "Does a tiny change of expression become legible while the body and its shadow seem perfectly still?",
+  "suitable": "Unanswered questions, reluctant confessions, eerie calm and the evening after a life-changing event.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret bends towards a dark red paper boat, both faintly reflected in the last blue light."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a dark yellow raincoat glances over her shoulder beside her faint reflection in a window."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer raises his mallet beside a riverside wall of dark glass. The band emerges from blue dusk."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale’s eye hangs just above two figures and a small lantern on a boat beneath a thin crescent moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A torn loaf catches the last blue of the evening and leaves a faint reflection on a dark counter."
+    }
+  }
+}

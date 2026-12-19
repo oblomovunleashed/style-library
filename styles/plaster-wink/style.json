@@ -1,0 +1,89 @@
+{
+  "id": "plaster-wink",
+  "name": "Plaster Wink",
+  "version": "v001",
+  "family": "Sculpted puppet noir",
+  "tagline": "A painted pupil swings sideways. A heavy plaster head slowly catches up.",
+  "tags": [
+    "Palestine",
+    "Middle Eastern",
+    "Middle East",
+    "Handmade",
+    "Palestinian",
+    "Palestinian Canadian",
+    "stop motion",
+    "puppet",
+    "plaster",
+    "miniature",
+    "satire",
+    "black and white",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Chalk",
+      "hex": "#DDDAD2"
+    },
+    {
+      "name": "Flint",
+      "hex": "#93918E"
+    },
+    {
+      "name": "Ash",
+      "hex": "#595754"
+    },
+    {
+      "name": "Pitch",
+      "hex": "#171614"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#AA893D"
+    },
+    {
+      "name": "Wine",
+      "hex": "#7A2626"
+    }
+  ],
+  "look": {
+    "line": "Build uneven rims around wide eyes with a daub of black paint. Leave gritty edges on every carved shape.",
+    "shape": "Enlarge the brow and knuckles. Cut deep sockets into a solid lopsided volume.",
+    "colour": "Rake a hard white source over pale, pitted plaster. Use soot in crevices and allow a single muted pigment on a cue.",
+    "space": "Let an out-of-focus pale object cut into one side of the shot. Block small dark figures against a sharply textured wall."
+  },
+  "motion": {
+    "performance": "Shift a pupil in one step. Tip the heavy head in two more and let the shoulders take the weight.",
+    "camera": "Peer between fixed shapes. Change from a group to a tight grip on the same axis.",
+    "timing": "Give the audience time to spot the look. Delay the big movement just long enough for a second thought."
+  },
+  "avoid": [
+    "Glossy skin",
+    "Polished symmetry",
+    "Constant bobbing"
+  ],
+  "test": "Can the eyes deliver the joke with the head locked?",
+  "suitable": "A dry political fable, a nervous witness or a comedy of people trying to stay inconspicuous.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A plaster egret and a wide-eyed watcher study a small red paper boat between stones."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A yellow-coated puppet looks back over one shoulder on a steep wet lane."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A raised mallet and a sea of painted eyes fill a narrow stone street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A craggy white whale looks sidelong at a miniature fisherman beneath the moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Rough sculpted fingers prise a dark loaf apart to expose a warm centre."
+    }
+  }
+}

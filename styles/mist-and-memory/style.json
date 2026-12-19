@@ -1,0 +1,92 @@
+{
+  "id": "mist-and-memory",
+  "name": "Mist & Memory",
+  "version": "v001",
+  "family": "Layered cut paper",
+  "tagline": "A shape approaches through the haze. One sharp detail gives it away.",
+  "tags": [
+    "fog",
+    "mist",
+    "multiplane",
+    "cutouts",
+    "atmospheric",
+    "uncanny",
+    "dream",
+    "mysterious",
+    "tactile",
+    "hushed",
+    "gouache",
+    "dark",
+    "slow",
+    "suspense",
+    "soft focus",
+    "depth"
+  ],
+  "palette": [
+    {
+      "name": "Pearl",
+      "hex": "#D8E6D8"
+    },
+    {
+      "name": "Lichen",
+      "hex": "#A5B6A1"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#768981"
+    },
+    {
+      "name": "Deep moss",
+      "hex": "#43534C"
+    },
+    {
+      "name": "Soot",
+      "hex": "#1B231F"
+    },
+    {
+      "name": "Oxide red",
+      "hex": "#992E2D"
+    }
+  ],
+  "look": {
+    "line": "Build edges out of close, fibrous marks and rubbed pigment. Let a milky veil swallow whole sections of contour. Reserve the finest scratched lines for one plane.",
+    "shape": "Establish a recognisable mass before revealing any detail. Give one small feature a clear profile so the viewer can identify the form even when half of it is hidden.",
+    "colour": "Backlight layers of pewter, moss and pearl. Keep the range close in the distance. Put the darkest value near the lens and give a single warm detail room to glow.",
+    "space": "Stage a dark, soft foreground, a narrow strip of crisp detail and a luminous, nearly empty depth. Let the same form pass through two degrees of visibility."
+  },
+  "motion": {
+    "performance": "Test the unknown with a small movement. Stop as something larger passes behind. Let the head turn a fraction before the rest of the body follows.",
+    "camera": "Hold on an apparently empty patch. As a form resolves, let the nearest layer slip across faster than the distant one. Preserve a fixed landmark.",
+    "timing": "Give the eye time to imagine a shape. Reveal one edge quickly and let the rest arrive late. Linger on the empty space after it disappears."
+  },
+  "avoid": [
+    "Uniform blur across every plane",
+    "Bright outlines around hidden forms",
+    "Constant drifting fog that obscures the reveal"
+  ],
+  "test": "Can you sense something approaching before you identify it, then point to the one edge that made it recognisable?",
+  "suitable": "Half-remembered places, strange encounters, suspense and uncertain points of view.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A pale egret emerges through green-grey mist and dark reeds to touch a deep red paper boat on glassy water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A watchful eye and ochre collar emerge through layers of gauzy mist behind an iron railing."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Silhouettes of spectators peer into the mist as a drummer passes a lit window."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale’s great dark eye looms through pale layers of fog above a tiny orange light."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands and bread emerge from overlapping layers of misty green paper. Backlit fibres stretch between the pieces of crust."
+    }
+  }
+}

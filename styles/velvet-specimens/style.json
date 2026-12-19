@@ -1,0 +1,89 @@
+{
+  "id": "velvet-specimens",
+  "name": "Velvet Specimens",
+  "version": "v001",
+  "family": "Tinted natural history cutouts",
+  "tagline": "Softly shaded forms lie in wait until one delicate joint snaps shut.",
+  "tags": [
+    "specimen",
+    "surreal",
+    "engraving",
+    "pencil",
+    "stippling",
+    "science fiction",
+    "alien",
+    "botanical",
+    "oddity",
+    "cutout",
+    "disturbing",
+    "scientific illustration"
+  ],
+  "palette": [
+    {
+      "name": "Parchment",
+      "hex": "#E2DDC9"
+    },
+    {
+      "name": "Bloom",
+      "hex": "#AF8399"
+    },
+    {
+      "name": "Shell",
+      "hex": "#CBA663"
+    },
+    {
+      "name": "Flint",
+      "hex": "#667592"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#6F9281"
+    },
+    {
+      "name": "Soot",
+      "hex": "#352D36"
+    }
+  ],
+  "look": {
+    "line": "Use the very finest hatching on the shaded side. Build volume from the density of marks, then end it abruptly at a clean cut edge.",
+    "shape": "Give an invented object the anatomy of a specimen. Decide how it feeds, folds or senses pressure and draw that mechanism with particular care.",
+    "colour": "Float dusty mineral hues over a pale warm ground. Let one small, fleshy patch carry more saturation than the rest.",
+    "space": "Keep the horizon almost empty. Enlarge one unfamiliar growth until its joint is big enough for a viewer to study without a close-up."
+  },
+  "motion": {
+    "performance": "Hold a rigid centre steady while one appendage bends across another. Show the tip passing on the far side before it closes in front.",
+    "camera": "Keep the whole mechanism in profile and hold the frame. Let a passing figure briefly establish its size.",
+    "timing": "Allow an uncomfortably long inspection. Spring the mechanism in a short arc with a faint trailing curve, then let it go still."
+  },
+  "avoid": [
+    "Glossy plastic",
+    "A crowded jungle of details",
+    "Many unrelated monsters",
+    "A camera that warns us of the movement"
+  ],
+  "test": "Does a single movement explain the function of a previously mysterious form?",
+  "suitable": "Speculative biology, a strange encounter or a quiet film with an undercurrent of menace.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret watches a red paper boat in a silver pool. Fluted green growths with beads hanging from their rims crowd the far bank."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman runs in a billowing yellow coat past an amber flower lamp on a mauve street. Her gaze turns back towards its hanging petals."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A toothy botanical specimen opens towards a band coming through an archway."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Delicately hatched shell-like growths line a whale’s jaw as it raises a long flipper. A small fishing boat rides in pale green waves beneath a parchment-coloured moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Finely hatched fingers open a loaf sprouting fluted pink growths. Pale fibres and seedlike forms lie just below the crust."
+    }
+  }
+}

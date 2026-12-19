@@ -1,0 +1,94 @@
+{
+  "id": "brick-ballet",
+  "name": "Brick Ballet",
+  "version": "v001",
+  "family": "Modular brick animation",
+  "tagline": "Hard plastic pieces pivot on tiny joints and click into bold, readable poses.",
+  "tags": [
+    "brickfilm",
+    "plastic",
+    "construction toys",
+    "interlocking bricks",
+    "miniature",
+    "stop motion",
+    "replacement",
+    "modular",
+    "tabletop",
+    "articulated",
+    "rigid",
+    "geometric",
+    "glossy",
+    "tactile",
+    "action",
+    "comedy",
+    "stepped"
+  ],
+  "palette": [
+    {
+      "name": "Porcelain",
+      "hex": "#F7F0D8"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#0B394E"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#168CA6"
+    },
+    {
+      "name": "Coal",
+      "hex": "#15232B"
+    },
+    {
+      "name": "Sunflower",
+      "hex": "#F1AE27"
+    },
+    {
+      "name": "Signal red",
+      "hex": "#E92B22"
+    }
+  ],
+  "look": {
+    "line": "Keep narrow shadows between pieces and small glints along bevels. Leave a few blank studs exposed where the light can describe their spacing.",
+    "shape": "Build a silhouette in courses of visible blocks. Step the curves with wedges. Give every moving part a clear pivot and leave enough space for its swing.",
+    "colour": "Cast each piece in a single colour. Alternate the shine of opaque plastic with transparent inserts. Rake warm light across the edges against a deep blue fill.",
+    "space": "Carry a grid of joins from the foreground to the distance. Break it with a strong diagonal pose. Leave the far pieces just soft enough to suggest a larger world."
+  },
+  "motion": {
+    "performance": "Plant one piece firmly and pivot the rest around it. Swap rigid parts for each change of expression. Build a splash or a cloud out of small detachable pieces.",
+    "camera": "Set the lens close to the surface and let rows of connectors draw the eye into depth. Cut to a tight reaction under the same side light.",
+    "timing": "Try two angular poses for the approach and one sharp change at contact. Freeze the main shape while two or three small pieces land in succession."
+  },
+  "avoid": [
+    "Visible branding or familiar toy characters",
+    "Flexible plastic limbs",
+    "Melting joins between poses",
+    "Smooth liquid or smoke in a world built of pieces"
+  ],
+  "test": "Can you locate the pivot and see which piece carries the weight after the pose changes?",
+  "suitable": "Kinetic comedy, ingenious chase scenes, assembly stories and playful explanations of machines.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret built from white plastic bricks bends its hinged neck to investigate a red paper boat on a lagoon of translucent blue tiles."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman made of interlocking bricks looks back as she runs past a lamp in a yellow coat. Clear plastic blocks fly up from her boot."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A little brick band marches through an arch, caught between two spectators in the foreground."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A brick whale with a golden eye rises from a sea of tiny blue studs, dwarfing a fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Jointed white plastic hands split a loaf of golden toy bricks. Clear pieces form the steam and the strands of bread."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "crooked-europe",
+  "name": "Crooked Europe",
+  "version": "v001",
+  "family": "Ink caricature",
+  "tagline": "A heavy shape balances on a hairline. One late wobble lands the joke.",
+  "tags": [
+    "ink",
+    "caricature",
+    "eccentric",
+    "dry humour",
+    "comic",
+    "comedy",
+    "physical",
+    "satire",
+    "ochre",
+    "sepia",
+    "vintage",
+    "architectural",
+    "detailed",
+    "elastic",
+    "hand-drawn",
+    "city",
+    "European"
+  ],
+  "palette": [
+    {
+      "name": "Old lace",
+      "hex": "#ECDAB3"
+    },
+    {
+      "name": "Tarnished brass",
+      "hex": "#CBA05C"
+    },
+    {
+      "name": "Olive drab",
+      "hex": "#858151"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#547168"
+    },
+    {
+      "name": "Russet",
+      "hex": "#AC422F"
+    },
+    {
+      "name": "Walnut ink",
+      "hex": "#33251E"
+    }
+  ],
+  "look": {
+    "line": "Trace a figure in one wiry brown outline. Spare the moving surfaces and spend the fine pen strokes on scratches, fittings and seams in the surroundings.",
+    "shape": "Give the bulk to one part of the body and taper its supports almost to threads. Push one bend beyond plausibility while the face stays quite composed.",
+    "colour": "Work in smoke, old gold and faded olive. Bring one warm colour to full strength close to the action and repeat a little of it in the distance.",
+    "space": "Pinch the perspective so that repeated shapes crowd together as they recede. Echo a bodily curve in the setting. Keep a plain patch behind the most expressive joint."
+  },
+  "motion": {
+    "performance": "Plant the supports, then swing the heavy part through a long bend. Let the smallest loose part swing once more as the rest of the pose goes rigid.",
+    "camera": "Show the moving figure and the obstacle in the same frame. Hold a strong angle through the payoff so the viewer can judge just how far the body has bent.",
+    "timing": "Give a mundane task a regular pulse. Stretch the hardest effort over an extra beat, snap into the result and leave a dry pause for the reaction."
+  },
+  "avoid": [
+    "Equal exaggeration in every feature",
+    "Busy hatching over the moving joints",
+    "A camera that bounces with the joke"
+  ],
+  "test": "With the face covered, can you tell which part bears the weight and see the instant the effort turns funny?",
+  "suitable": "A proud entrance, an absurd daily ritual or a silent struggle with an awkward object.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret on spindly legs bows a comically long neck down to a red paper boat. Tall ochre houses lean over a narrow canal."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A long-nosed woman glances back at a crooked lamp. Her billowing yellow cape balances on two spindly legs in enormous brown shoes."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A high-stepping drummer with tiny pointed shoes leads a brass band past a balcony."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Long ink lines shade a looming whale above the lantern at the end of a wooden boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Long bony fingers wrap around the warm crust in a sepia pen drawing. Rows of loaves recede along a high shelf."
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "jelly-orchard",
+  "name": "Jelly Orchard",
+  "version": "v001",
+  "family": "Translucent jelly animation",
+  "tagline": "A clear rounded shell rocks on one corner and the colour pools along its lower edge.",
+  "tags": [
+    "jelly",
+    "translucent",
+    "gummy",
+    "candy",
+    "resin",
+    "soft body",
+    "3D",
+    "refraction",
+    "glossy",
+    "saturated",
+    "toy",
+    "pastel",
+    "rounded",
+    "wobble",
+    "light"
+  ],
+  "palette": [
+    {
+      "name": "Blackcurrant",
+      "hex": "#682054"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#EA1542"
+    },
+    {
+      "name": "Rose ice",
+      "hex": "#FFA5C2"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#FFD82B"
+    },
+    {
+      "name": "Lime",
+      "hex": "#B4E835"
+    },
+    {
+      "name": "Soda blue",
+      "hex": "#299DE8"
+    }
+  ],
+  "look": {
+    "line": "Turn each edge into a thick clear rim. Run a small white reflection around its curve and leave a few trapped specks just beneath the surface.",
+    "shape": "Round the corners of simple volumes. Set small, denser shapes inside the clear body where a detail needs to stay readable. Flatten the surface slightly wherever it bears weight.",
+    "colour": "Keep the tinted skin transparent enough to see the depth of the form. Concentrate colour where two thicknesses overlap. Throw a narrow patch of coloured light onto a neighbour.",
+    "space": "Give the subject a pale setting with one firm contact plane. Allow a background edge to bend as it passes behind a transparent part, then straighten as it emerges."
+  },
+  "motion": {
+    "performance": "Land on one edge and let the soft mass tip over it. Flatten the contact area and let the opposite side bulge. Keep the inner detail intact as the outer shape recovers.",
+    "camera": "Look across the point of contact from a low, fixed position. Keep a straight line in the distance to reveal the changing distortion through the moving body.",
+    "timing": "Follow the initial impact with a large tilt, one smaller return and a last tremor in the highlights. Wait for the contact patch to settle before the next impact."
+  },
+  "avoid": [
+    "Hard razor edges",
+    "Opaque painted plastic",
+    "Highlights glued to the surface",
+    "Endless bouncing at the same amplitude"
+  ],
+  "test": "Can a viewer see both the clear thickness of the skin and the weight pressing it against another form?",
+  "suitable": "Comic collisions, playful transformations, miniature confectionery worlds and bright physical comedy.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A translucent white jelly egret bends above a cherry-red folded boat on bright blue ripples. Lime-green reeds shine behind it."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with dark plum curls and a translucent lemon-yellow raincoat hurries past an amber streetlamp on a glossy pink street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Translucent fruit-coloured musicians and a glowing red drum bounce beneath pink and yellow lights."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Light passes through a translucent magenta whale and breaks into rainbow colours along its chin."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Clear pink jelly fingers pull open a golden jelly loaf. Tiny bubbles catch the light inside the torn edges."
+    }
+  }
+}

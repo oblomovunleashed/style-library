@@ -1,0 +1,91 @@
+{
+  "id": "silver-squall",
+  "name": "Silver Squall",
+  "version": "v001",
+  "family": "Monochrome landscape realism",
+  "tagline": "A dark figure stretches into a silver field and a fringe of movement catches up.",
+  "tags": [
+    "India",
+    "Indian",
+    "West Bengal",
+    "Bengali",
+    "live action",
+    "cinematography",
+    "black and white",
+    "monochrome",
+    "1950s",
+    "realism",
+    "rural",
+    "monsoon",
+    "grain",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Coal",
+      "hex": "#121212"
+    },
+    {
+      "name": "Loam",
+      "hex": "#333333"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#575757"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#828282"
+    },
+    {
+      "name": "Fog",
+      "hex": "#B5B5B5"
+    },
+    {
+      "name": "Silver",
+      "hex": "#E6E6E6"
+    }
+  ],
+  "look": {
+    "line": "Keep fine grain visible even over the brightest area. Against a broad silver plane let a dark contour break into tiny irregular strands.",
+    "shape": "Find the gesture in a recognisable, unposed human outline. Leave room for a trailing edge to pull away from the main mass.",
+    "colour": "Work entirely in greys. Translate each strong colour into a distinct value. Keep the brightest wet glints a little below paper white and plenty of detail between grey and black.",
+    "space": "Place one clear action just off centre between a bright open area and a darker patch of dense natural texture. Find the same contrast in a close view."
+  },
+  "motion": {
+    "performance": "Let the chest take a breath and the head tip back. Loose strands fall into place while the arms are still rising. Allow the environment to keep moving after the body stops.",
+    "camera": "Observe from a fixed distance first. Come close enough to see the instant of touch, staying on the same side of the light.",
+    "timing": "Give the initiating motion a short impulse. Let the next gesture overlap the recovery and hold the final contact long enough for a small detail to register."
+  },
+  "avoid": [
+    "Spot colour",
+    "Pure white clipping across a broad surface",
+    "Fashion lighting",
+    "Every loose edge arriving at the same time"
+  ],
+  "test": "Against a plain grey patch, can the viewer pick out the delay between the body moving and the last loose strand coming to rest?",
+  "suitable": "A small discovery in the countryside, an intimate family portrait, a sudden change in weather.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "In a monochrome rain shower, a white egret stretches out from tangled roots to inspect a dark folded paper boat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a glistening pale raincoat turns towards a lamp on a narrow lane of wet leaves."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer and brass players round a lantern-lit village corner in silvery rain."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark whale surfaces beside a fishing boat under a pale moon beyond a fringe of wet grass in black and white."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Silver daylight catches the steam and strands of crumb between two dark hands breaking a loaf at a window."
+    }
+  }
+}

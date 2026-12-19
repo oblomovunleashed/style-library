@@ -1,0 +1,93 @@
+{
+  "id": "silver-bells",
+  "name": "Silver Bells",
+  "version": "v001",
+  "family": "Silver gelatin street scenes",
+  "tagline": "A dark figure takes off across the snow. Its shadow gets there first.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "cinematography",
+    "monochrome",
+    "black and white",
+    "vintage",
+    "silver",
+    "1940s",
+    "selective colour",
+    "deep focus",
+    "snow",
+    "joy",
+    "running",
+    "side light",
+    "nostalgia",
+    "photorealistic"
+  ],
+  "palette": [
+    {
+      "name": "Night coat",
+      "hex": "#151519"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#38393E"
+    },
+    {
+      "name": "Weathered tin",
+      "hex": "#686B70"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#AAADB0"
+    },
+    {
+      "name": "Snowlight",
+      "hex": "#F1F1EE"
+    },
+    {
+      "name": "Optional carmine",
+      "hex": "#BC3535"
+    }
+  ],
+  "look": {
+    "line": "Use a hard light from behind and to one side. Let it pick out the finest flying particles and one thin edge of a dark silhouette. Leave detail in the middle greys.",
+    "shape": "Set one broad mass of near black against an open field of pale grey. Throw a long, sharp shadow diagonally out in front of the action.",
+    "colour": "Work in black and white. Save the brightest whites for a few tiny practical lights and the peaks of a broken surface. If a colour cue is essential, hand-tint one object very lightly.",
+    "space": "Place something low across the near plane at a slant. Hold enough depth of field to see a second, smaller action across the open space beyond it."
+  },
+  "motion": {
+    "performance": "Fold the body forward for a moment, then open both arms wide. Let the next step carry the weight past the point of balance so the following strides have to catch it.",
+    "camera": "Begin with a steady medium view. Open to a wider angle for the run, then pan with the body as a fixed obstacle slips past in the opposite direction.",
+    "timing": "Make the first unfurling quick. Leave an instant of suspension, then let several uninterrupted strides build momentum."
+  },
+  "avoid": [
+    "Flat grey shadows",
+    "An evenly lit background",
+    "A restless handheld camera",
+    "Multiple coloured accents"
+  ],
+  "test": "Can you follow the shift from a closed posture to an open one in the shadow alone?",
+  "suitable": "Homecomings, a burst of relief after a long wait and winter stories that need a whole street to come alive.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a tiny red paper boat beneath a string of lights and bells by a snowy pier in black and white."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a hand-tinted pale yellow raincoat glances back across a wet street beneath Christmas bells and falling snow."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a marching band past lanterns and a wreath on a snowy street. Long shadows cut across their path."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A backlit whale rises above a wreath-trimmed boat with one red lantern in the moonlit snow."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two floury hands break a steaming loaf beside a silver bell and three red holly berries."
+    }
+  }
+}

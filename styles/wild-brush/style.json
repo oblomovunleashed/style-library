@@ -1,0 +1,92 @@
+{
+  "id": "wild-brush",
+  "name": "Wild Brush",
+  "version": "v001",
+  "family": "Charcoal & wash",
+  "tagline": "The eye holds steady while the rest of the drawing flies apart.",
+  "tags": [
+    "expressive",
+    "brushwork",
+    "dry brush",
+    "charcoal",
+    "watercolour",
+    "ink",
+    "sketch",
+    "gesture",
+    "fast",
+    "pursuit",
+    "urgent",
+    "raw",
+    "unrestrained",
+    "motion",
+    "emotional",
+    "hand-drawn"
+  ],
+  "palette": [
+    {
+      "name": "Warm paper",
+      "hex": "#F8F1E8"
+    },
+    {
+      "name": "Celadon",
+      "hex": "#C5D3C4"
+    },
+    {
+      "name": "Thistle",
+      "hex": "#C9B6C7"
+    },
+    {
+      "name": "Ash",
+      "hex": "#948985"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#292627"
+    },
+    {
+      "name": "Cinnabar",
+      "hex": "#CC3423"
+    }
+  ],
+  "look": {
+    "line": "Keep a sharp, weighted line along the leading edge. Drag a nearly dry brush through the trailing edge, letting the bristles split into separate tracks.",
+    "shape": "Choose one small, exact feature to hold the likeness. At peak effort, stretch the largest flexible shape along the force of the action. Keep the supporting joints clear.",
+    "colour": "Leave most of the paper light. Let pale washes slip a little beyond their outlines. Give one concentrated colour to the thing pulling the gaze forward.",
+    "space": "Set a few firm verticals or a horizon against a strong diagonal. Keep the space ahead of the action clear and let detail break up behind it."
+  },
+  "motion": {
+    "performance": "Start with a compression. Drive the head and chest forward together. Let loose forms lag, whip past and then fold back into the resting shape.",
+    "camera": "Track the point of intent. Let a nearby edge pass quickly across the frame to show speed. Stop the camera while the last loose marks catch up.",
+    "timing": "Wind up slowly, then cross the longest distance in the shortest beat. At the peak, reduce the drawing to a few strokes. Restore the contour on the landing."
+  },
+  "avoid": [
+    "Evenly frayed outlines at rest",
+    "A blur over the entire image",
+    "Repeated anatomy hidden in the trailing marks"
+  ],
+  "test": "At full speed, can you follow the point of intent through the loosest drawing and see exactly where the weight lands?",
+  "suitable": "A dash for safety, a sudden refusal, a burst of joy.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret lunges towards a red paper boat. Its wing dissolves into broken charcoal strokes and pale lilac washes."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Wind breaks a frightened woman’s hair into charcoal marks and the edges of her yellow coat disappear into white paper."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Bristly black strokes and loose turquoise wash pull the drummer into a long stride."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A charcoal whale rises diagonally from a pale green wash of waves. Bristle marks trail from its flipper as a little fishing boat sits under a hazy moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Loose charcoal strokes flare out from two sleeves as the hands tear a loaf on a diagonal. A wash of pale light catches the steam."
+    }
+  }
+}

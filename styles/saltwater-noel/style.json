@@ -1,0 +1,91 @@
+{
+  "id": "saltwater-noel",
+  "name": "Saltwater Noël",
+  "version": "v001",
+  "family": "Coastal time-lapse photography",
+  "tagline": "The horizon stays level as a whole summer afternoon rushes past.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "photorealistic",
+    "australian",
+    "summer",
+    "coast",
+    "sun",
+    "beach",
+    "sea",
+    "airy",
+    "time-lapse",
+    "heat",
+    "holiday",
+    "sunshine"
+  ],
+  "palette": [
+    {
+      "name": "Surf",
+      "hex": "#F4F4E9"
+    },
+    {
+      "name": "Sand",
+      "hex": "#EBCB94"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#32BABC"
+    },
+    {
+      "name": "Sky",
+      "hex": "#4F96D9"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#1D4775"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#E84238"
+    }
+  ],
+  "look": {
+    "line": "Separate the crisp edge of a resting object from the short translucent traces left by fast passers-by. Keep distant edges clean in the salt light.",
+    "shape": "Stack broad bands of different widths. Give one small irregular shape enough space to interrupt two of the bands at once.",
+    "colour": "Use sun-bleached neutrals and a generous run of turquoise into cobalt. Reserve a little vermilion for the closest thing that stays put.",
+    "space": "Place the lens just above a textured surface. Let a distant level line divide the frame unevenly, with most of the picture given to sky or water."
+  },
+  "motion": {
+    "performance": "Give the lead one deliberate movement while the surrounding traffic passes in quick bursts. Let a recurring natural motion briefly hide each trace.",
+    "camera": "Lock the camera low for a full passage. Move to a higher fixed vantage only when the pattern is clear from below.",
+    "timing": "Compress several waves of activity around a held pose. Return to natural speed for one change of expression or touch."
+  },
+  "avoid": [
+    "Tropical orange colour cast",
+    "Every person blurred",
+    "A wandering horizon",
+    "Speed changes on every beat"
+  ],
+  "test": "Can you point to one still detail while two different speeds of movement pass it?",
+  "suitable": "An outdoor December celebration, a long wait by the sea or a reunion in a crowd.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret dips towards a red paper boat in a rock pool, with parasols and breaking waves across the beach."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat turns with a smile on a seaside promenade beneath a Christmas star and a peach sky."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in a red stocking cap leads a brass band past the palms on a warm coastal evening."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale lifts its head out of turquoise water beside a tiny boat with a scarlet bow and a glowing lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Sunlit hands tear a warm loaf over red and white picnic stripes against a blue summer sea."
+    }
+  }
+}

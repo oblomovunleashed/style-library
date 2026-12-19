@@ -1,0 +1,93 @@
+{
+  "id": "strange-botany",
+  "name": "Strange Botany",
+  "version": "v001",
+  "family": "Botanical line drawing",
+  "tagline": "An unfamiliar world grows from a handful of shapes repeated at every stage of life.",
+  "tags": [
+    "sci-fi",
+    "ecology",
+    "botanical",
+    "organic",
+    "alien",
+    "speculative",
+    "panorama",
+    "delicate",
+    "pastel",
+    "naturalist",
+    "uncanny",
+    "curious",
+    "landscape",
+    "wide",
+    "slow",
+    "fine line",
+    "hand-drawn"
+  ],
+  "palette": [
+    {
+      "name": "Porcelain",
+      "hex": "#F3EEE3"
+    },
+    {
+      "name": "Pollen",
+      "hex": "#EDC079"
+    },
+    {
+      "name": "Coral clay",
+      "hex": "#D9897F"
+    },
+    {
+      "name": "Celadon",
+      "hex": "#AFD9CE"
+    },
+    {
+      "name": "Bluebell",
+      "hex": "#8B89AB"
+    },
+    {
+      "name": "Plum ink",
+      "hex": "#43384C"
+    }
+  ],
+  "look": {
+    "line": "Trace the outside edge with a nearly weightless pen. Add close seams, pits and hairline ridges where growth or use might leave a mark. Fade the line across receding planes.",
+    "shape": "Invent one unfamiliar structure with a plausible way of folding or opening. Repeat young, mature and spent versions in unequal clusters. Give the visitor familiar proportions for scale.",
+    "colour": "Pair a warm mineral ground with a cool, pale upper field. Reverse those colours on a few delicate forms and let one slightly stronger note catch the eye.",
+    "space": "Put a giant cropped growth close to the viewer and its smallest relatives at the horizon. Open a quiet passage through the middle so the eye can travel from one scale to the other."
+  },
+  "motion": {
+    "performance": "Hold most of the world still. Let a nearby form open a little, close sharply and open again. Give the observer one precise change of gaze before any larger weight shift.",
+    "camera": "Rise slowly over a foreground obstruction to reveal the extent of the colony. Settle the camera well before the first small change so the audience can find it.",
+    "timing": "Allow a long survey, a blink of activity and a suspended pause. Repeat a smaller movement farther away with a slight delay."
+  },
+  "avoid": [
+    "Unrelated curiosities at every edge",
+    "An equally dark contour on every plane",
+    "Constant swaying across the entire field"
+  ],
+  "test": "Can you spot the small response and recognise its distant echo without a change of focus?",
+  "suitable": "First encounters, patient science fiction and a familiar place that starts to behave like a living thing.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret approaches a red paper boat on celadon water. Giant lavender fans and golden bladders on pink stems line the banks."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat looks back while running past a curved lamp on a wet bridge. Huge lavender fans shelter small domed buildings."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A tiny band walks towards a great pink flower rising above a peach-coloured landscape."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Finely drawn seedpods open around a view of a fishing boat and a pale humpback. Delicate veins repeat across petals and the whale’s moonlit throat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Finely drawn fingers open a loaf between fan-shaped leaves, suspended seedpods and a fluted pink flower."
+    }
+  }
+}

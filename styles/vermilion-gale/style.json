@@ -1,0 +1,93 @@
+{
+  "id": "vermilion-gale",
+  "name": "Vermilion Gale",
+  "version": "v001",
+  "family": "Live-action colour and wind choreography",
+  "tagline": "A single hue fills the world and one gust reveals its depth.",
+  "tags": [
+    "China",
+    "Chinese",
+    "live action",
+    "cinematography",
+    "wuxia",
+    "epic",
+    "slow motion",
+    "wind",
+    "monochromatic",
+    "red",
+    "saturated",
+    "choreography",
+    "scale",
+    "lyrical",
+    "fabric",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Oxide",
+      "hex": "#591B1C"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#BA2D26"
+    },
+    {
+      "name": "Persimmon",
+      "hex": "#E45135"
+    },
+    {
+      "name": "Flame",
+      "hex": "#F48456"
+    },
+    {
+      "name": "Bark",
+      "hex": "#644F45"
+    },
+    {
+      "name": "Pale sky",
+      "hex": "#E7EBEE"
+    }
+  ],
+  "look": {
+    "line": "Resolve the subject’s edge cleanly against a slightly lighter shade of the same colour. Keep a few close fragments soft and let smaller ones register sharply farther back.",
+    "shape": "Compose one grounded vertical, a broad, flexible shape low beside it and many much smaller irregular shapes in the air. Let the broad shape swell out like a sail.",
+    "colour": "Build a world in related reds, from dry brown through intense vermilion to persimmon. Keep a few greys, natural skin tones and a sliver of pale sky to reveal the colour by contrast.",
+    "space": "Work wide. Place moving fragments in front of and behind the figure, with a quiet gap round the face. Keep enough fixed detail in the distance to measure the gust."
+  },
+  "motion": {
+    "performance": "Hold the head and chest almost motionless. Let a gust take the loose material at the side. It opens, pulls taut and falls while the smallest fragments continue past.",
+    "camera": "Watch from a steady side view. Leave much more space on the side where the loose material will spread. Keep the camera still until the gust has gone.",
+    "timing": "Begin with a few scattered movements, gather them into one long swell and release the smaller pieces at uneven intervals."
+  },
+  "avoid": [
+    "A uniform red filter",
+    "Synchronous motion in every layer",
+    "Tracking every passing speck",
+    "Blowing detail across the eyes"
+  ],
+  "test": "Can a viewer tell which way the air is moving and how far it reaches while the main figure hardly stirs?",
+  "suitable": "An irreversible choice, poised action, dance on location and an emotional change carried by the weather.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret reaches for a red paper boat as a gust sweeps through a bank of scarlet marsh grass."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in an ochre-yellow coat looks over her shoulder as great lengths of scarlet cloth billow along the waterfront."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The drummer raises his mallet beneath swathes of red fabric and a flurry of bright confetti."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale breaks the red surface under a crimson moon as a single sail billows from the little fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A pair of hands breaks a loaf against rippling red cloth as crumbs and steam blow sideways."
+    }
+  }
+}

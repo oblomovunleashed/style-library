@@ -1,0 +1,91 @@
+{
+  "id": "pencil-reality",
+  "name": "Pencil Reality",
+  "version": "v001",
+  "family": "Graphite & live action",
+  "tagline": "One unbroken gesture carries a drawing into the real world.",
+  "tags": [
+    "graphite",
+    "pencil",
+    "hand-drawn",
+    "hatching",
+    "monochrome",
+    "rotoscope",
+    "rotoscoping",
+    "live action",
+    "mixed media",
+    "realism",
+    "expressive",
+    "romance",
+    "music video",
+    "restless",
+    "1980s"
+  ],
+  "palette": [
+    {
+      "name": "Blue paper",
+      "hex": "#DEE5F2"
+    },
+    {
+      "name": "Dust",
+      "hex": "#ABBBD0"
+    },
+    {
+      "name": "Steel",
+      "hex": "#77879F"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#38465D"
+    },
+    {
+      "name": "Soft black",
+      "hex": "#161C29"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#D03533"
+    }
+  ],
+  "look": {
+    "line": "Draw contours in short runs with a sharpened pencil. Press hardest at overlaps and contacts. Pack diagonal hatching into the deepest shadows and let the light side disappear into paper.",
+    "shape": "Preserve natural proportions and the small asymmetries of a moving body. Pick two landmarks on the same form that can be traced through both treatments.",
+    "colour": "Tint the paper a cool blue grey. Allow a small area of photographic colour to retain warm highlights and a full range of shadow values.",
+    "space": "Use sparse perspective lines to establish depth. Choose one hard boundary between the two treatments. Keep scale, lighting direction and perspective continuous across it."
+  },
+  "motion": {
+    "performance": "Start a familiar movement with a small shift of weight. Carry the leading joint across the boundary first. Keep its path intact while the rest of the pose follows.",
+    "camera": "Establish the boundary in a steady view. If the camera follows the action, keep a fixed landmark in sight long enough to show exactly where the texture changes.",
+    "timing": "Give the movement the uneven rhythm of a real performance. Redraw the hatch marks lightly from pose to pose. Cross the boundary in mid-action and allow the motion to finish on the other side."
+  },
+  "avoid": [
+    "A uniform pencil filter",
+    "A jump in scale at the crossing",
+    "A dissolve that obscures the point of contact"
+  ],
+  "test": "Can you follow a single joint through the change of medium without seeing a pause or a jump in its path?",
+  "suitable": "A daydream turning physical, a musical pursuit, a boundary between two worlds.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Across a diagonal seam, a hatched graphite egret becomes a photographic white head and golden bill above a red paper boat on sunlit water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A sharp diagonal seam crosses a woman’s cheek. The blue graphite drawing becomes a wet face and a yellow collar in photographic colour."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A pencil-drawn band passes into a photograph of a lantern-lit building and drum."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "The waterline divides a graphite whale and moon from a photographic sea. A fisher sits by a lantern in a wooden boat at the left."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A diagonal seam turns a pencilled left hand and scored loaf into a photograph of glistening strands of bread and a floury right hand."
+    }
+  }
+}

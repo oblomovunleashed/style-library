@@ -1,0 +1,92 @@
+{
+  "id": "black-and-bone",
+  "name": "Black and Bone",
+  "version": "v002",
+  "family": "Ink and charcoal",
+  "tagline": "One eyebrow moves in an island of white. The entire room seems to hold its breath.",
+  "tags": [
+    "ink",
+    "black and white",
+    "charcoal",
+    "brush",
+    "graphic novel",
+    "expression",
+    "human",
+    "memoir",
+    "dramatic",
+    "spare",
+    "negative space",
+    "high contrast",
+    "gesture",
+    "silhouette",
+    "intimate",
+    "monochrome"
+  ],
+  "palette": [
+    {
+      "name": "India ink",
+      "hex": "#090807"
+    },
+    {
+      "name": "Coal",
+      "hex": "#2B292A"
+    },
+    {
+      "name": "Ash",
+      "hex": "#686666"
+    },
+    {
+      "name": "Bone",
+      "hex": "#FAF3E9"
+    },
+    {
+      "name": "Flame",
+      "hex": "#D82727"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#FFC21C"
+    }
+  ],
+  "look": {
+    "line": "Describe the silhouette with a single loaded brush curve. Add one or two tapered cuts inside it. A dot and one angled brow can carry the whole expression.",
+    "shape": "Join the darks into one unbroken mass. Cut the principal gesture out in clean bone white. Give a huge form the same few marks as a small one. In close-up describe contact by the narrow gap between two shapes.",
+    "colour": "Keep every foreground shape flat black or bone white. Reserve grey for one soft patch of rubbed charcoal in the distance. Use a single isolated flat accent of vermilion or marigold to locate the beat.",
+    "space": "Push one bold shape into the frame from an edge. Leave enough empty ground for a second, smaller shape to answer. Use a few thin cuts to suggest distance."
+  },
+  "motion": {
+    "performance": "Keep the shoulders still through a change of thought. Move the pupils first and redraw one brow. Wait until the expression reads before the head or body follows.",
+    "camera": "Frame close enough to read the eyes. Hold through the reaction. In a wider shot let the same patch of white lead us back to the subject.",
+    "timing": "Give the gaze a definite destination. Place a brief blink between two held expressions and let the second linger until the silence begins to feel uncomfortable."
+  },
+  "avoid": [
+    "Modelling the subject with grey, highlights, hatching, grain or photographic detail at any scale",
+    "Using a wash of sepia, multiple spot colours or a continuous rim of light",
+    "Moving every part of the body to register a small thought"
+  ],
+  "test": "Compare the widest shot and the closest at thumbnail size. Do they read as the same two inks, with one colour cue and a gesture you can see before any surface detail?",
+  "suitable": "A recollection, a private decision under pressure or an intimate exchange where the unsaid matters.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a sharply slanted brow leans towards a red paper boat. Three narrow white ripples cut across black water beneath a charcoal sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman glances back as she runs past iron railings in slanting rain. Her bright yellow coat flares against black, and a lamp throws a white pool of light onto the road."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A black silhouette raises a red-tipped mallet above a bone-white drum as two horn players round a corner beneath a pale lantern."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A great ivory whale looks down at a tiny fishing boat with a single red lantern. Three pale strokes cut the black water under a white moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two bone-white hands break a black loaf. Two curves of steam rise from the white seam and three gold crumbs fall."
+    }
+  }
+}

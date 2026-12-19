@@ -1,0 +1,90 @@
+{
+  "id": "enamel-stride",
+  "name": "Enamel Stride",
+  "version": "v001",
+  "family": "Flat enamel painting in motion",
+  "tagline": "The spots shrink as a form narrows, all the way to the tip of a single black stroke.",
+  "tags": [
+    "Africa",
+    "African",
+    "Tanzania",
+    "Tanzanian",
+    "Tingatinga",
+    "enamel painting",
+    "painted animation",
+    "silhouettes",
+    "spots",
+    "hand painted",
+    "rhythmic",
+    "orange",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Coffee",
+      "hex": "#231715"
+    },
+    {
+      "name": "Burnt sugar",
+      "hex": "#8D3922"
+    },
+    {
+      "name": "Papaya",
+      "hex": "#DF6826"
+    },
+    {
+      "name": "Sunflower",
+      "hex": "#F5BB32"
+    },
+    {
+      "name": "Tomato",
+      "hex": "#D9341D"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#FFF2D4"
+    }
+  ],
+  "look": {
+    "line": "Pull one dark loaded brush in a continuous curve and return with a hairline of pale paint. Dab the interior with circles of successively smaller diameter.",
+    "shape": "Give a broad oval centre exceptionally slim extensions with angular bends and small weighted ends. Show them in profile with clean spaces between.",
+    "colour": "Place dense coffee black against a broad brushed orange field. Break the dark with cream dots and use small solid shapes of yolk or red.",
+    "space": "Keep the whole silhouette parallel to the picture. Give its thinnest extremities room against uninterrupted colour, even in a crowd."
+  },
+  "motion": {
+    "performance": "Rock the heavy shape forward, fold one slender joint and plant the end decisively. Let every dot stay in place on the part it belongs to.",
+    "camera": "Present the movement in broadside. Slide alongside only once the bend has straightened.",
+    "timing": "Give the first lean time to register. Make the angular change quick and settle with the far side still lifted."
+  },
+  "avoid": [
+    "Spots of identical size from centre to tip",
+    "Repeated background motifs competing with the profile",
+    "Foreshortening that hides the joints",
+    "Photographic gradients inside each limb"
+  ],
+  "test": "Does the dotted body read first as one weight, then as a trail of smaller marks when a joint bends?",
+  "suitable": "A fable about balance, a playful entrance, unlikely companions on a long walk.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A painted egret leans its spotted wing over a red paper boat beneath an orange sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in yellow takes a long step past a dotted lamp, carrying a spotted umbrella."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The drummer and horn players step in profile against glowing orange."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dotted whale arches beside a tiny lantern boat against a burnt-orange night."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Long fingers prise open golden bread, sending fine pale curves into a field of orange."
+    }
+  }
+}

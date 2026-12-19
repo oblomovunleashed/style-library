@@ -1,0 +1,92 @@
+{
+  "id": "jazz-angles",
+  "name": "Jazz Angles",
+  "version": "v001",
+  "family": "Midcentury graphic animation",
+  "tagline": "A long curve sets up the beat. A sharp knee or elbow puts the accent just where you least expect it.",
+  "tags": [
+    "midcentury",
+    "graphic",
+    "modernist",
+    "cartoon",
+    "gouache",
+    "ink",
+    "witty",
+    "playful",
+    "geometric",
+    "angular",
+    "asymmetric",
+    "sparse",
+    "rhythm",
+    "jazz",
+    "limited animation",
+    "comedy"
+  ],
+  "palette": [
+    {
+      "name": "Apricot",
+      "hex": "#FFAE46"
+    },
+    {
+      "name": "Vanilla",
+      "hex": "#FFEDD6"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#728AB2"
+    },
+    {
+      "name": "Mulberry",
+      "hex": "#904E5F"
+    },
+    {
+      "name": "Espresso",
+      "hex": "#2A1D1D"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#F12E15"
+    }
+  ],
+  "look": {
+    "line": "Use a wiry brush line with a little dry drag. Let a few strokes carry past the paint edge. Leave the contour open where the fill already describes the form.",
+    "shape": "Play a long unbroken curve against a sudden kink. Taper the limbs to fine points and let the gaps between them make lively triangles. Give a tiny face one extravagant feature.",
+    "colour": "Start with a broad field of opaque ochre or dusty blue. On ochre, paint a few shapes in cool blue. On blue, use warm coral. Let the ground show through an object described in ink alone.",
+    "space": "Suggest the setting with two well-chosen props and a patch of paint underfoot. Lean the verticals slightly. Preserve an empty lane wide enough to fit the next pose."
+  },
+  "motion": {
+    "performance": "Fix one point of contact. Swing the rest of the figure out from it with elbows and knees folded at improbable angles. Let a single trailing tip catch up after the body stops.",
+    "camera": "Keep a broadside view that preserves the angles of the pose. Let the figure travel the width of the field and change the framing on a pause.",
+    "timing": "Hold a readable shape, rush through the turn and hang just beyond the expected landing. Answer the long move with a very small one."
+  },
+  "avoid": [
+    "Evenly rounded limbs and joints",
+    "A detailed horizon across the whole field",
+    "A steady bounce on every beat"
+  ],
+  "test": "Freeze the widest pose. Can you tell what is about to move from the shape of the gaps between the limbs?",
+  "suitable": "A musical chase, a mischievous character introduction or an explanation carried by physical comedy.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A cream egret balances on one angular leg above a blue puddle. A bright red paper boat floats beside it on an apricot ground with three cattails."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a mustard coat takes a huge stride through thin lines of rain and looks back at a streetlamp. Its triangular beam balances a pair of tilted pink houses."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Long angular legs spring out beneath a small brass band against a flat blue field."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A broad orange sky silhouettes a fishing craft and the curved blue back of a whale."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Long angular fingers pull an apricot loaf apart against a cornflower blue background. Triangles of crust fall below."
+    }
+  }
+}

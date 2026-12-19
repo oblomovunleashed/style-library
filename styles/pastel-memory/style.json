@@ -1,0 +1,92 @@
+{
+  "id": "pastel-memory",
+  "name": "Pastel Memory",
+  "version": "v001",
+  "family": "Pastel & charcoal",
+  "tagline": "A dark touch briefly gathers the drawing out of a haze of chalk.",
+  "tags": [
+    "chalk",
+    "pastel",
+    "charcoal",
+    "soft",
+    "earthy",
+    "dusty",
+    "warm",
+    "memory",
+    "nostalgic",
+    "lyrical",
+    "textured",
+    "broken line",
+    "dissolve",
+    "gentle",
+    "slow",
+    "hand-drawn"
+  ],
+  "palette": [
+    {
+      "name": "Chalk",
+      "hex": "#F2E6CF"
+    },
+    {
+      "name": "Straw",
+      "hex": "#D9BB92"
+    },
+    {
+      "name": "Clay",
+      "hex": "#B48568"
+    },
+    {
+      "name": "Umber",
+      "hex": "#68402F"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#8AA3AD"
+    },
+    {
+      "name": "Rose madder",
+      "hex": "#A84B3C"
+    }
+  ],
+  "look": {
+    "line": "Rub broad patches of dry colour into warm paper. Lift out the lights. Bring back only a few edges with the point of a dark stick, strongest where two forms meet.",
+    "shape": "Model volume with a pale plane beside a smudged shadow. Allow the light side of a form to disappear into the ground. Keep a single recognisable bend in its outline.",
+    "colour": "Carry the paper colour through the drawing. Turn from warm ochres to dusty blues by degrees. Save the darkest brown and a trace of red for the centre of attention.",
+    "space": "Overlap soft slopes of tone. Let a broad, nearly empty interval divide the nearest marks from distant forms. Use the same grain throughout."
+  },
+  "motion": {
+    "performance": "Guide a reach by its shadow. Let the shadow narrow and darken on contact, then separate as the gesture releases. Leave the far contour barely drawn throughout.",
+    "camera": "Hold the contact in close view. For a change of scale, let a broad area of the same tone lead the eye into the wider drawing.",
+    "timing": "Repeat a small deliberate action with slightly different pauses. As the rhythm ends, soften its edges one at a time until a new shape can take their place."
+  },
+  "avoid": [
+    "A complete ink outline",
+    "An even blur over the focal detail",
+    "A mechanical loop with identical pauses"
+  ],
+  "test": "Can you see the instant of contact from the shadow alone, even as the lighter edges disappear?",
+  "suitable": "Remembered work, an inherited gesture, the slow return of a familiar place.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A chalk-white egret touches the tip of a red paper boat among pale grasses. Dusty blue hills fade into the grain of ochre paper."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman glances back over a soft golden shoulder as fine chalk streaks dissolve into the blue hills."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Soft umber pastel dust hangs between the viewer and a marching drummer in blue."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A humpback’s dark eye and golden throat emerge from a haze of blue and brown chalk. A tiny fishing boat carries a lantern across the moonlit sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "In soft ochre pastel, two hands pull open a round loaf. A shaft of light catches steam above the torn crust and crumbs falling below."
+    }
+  }
+}

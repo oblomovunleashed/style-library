@@ -1,0 +1,90 @@
+{
+  "id": "parol-night",
+  "name": "Parol Night",
+  "version": "v001",
+  "family": "Sculpted animation in coloured lantern light",
+  "tagline": "Colour travels from the glowing paper to a cheek, then catches in an eye.",
+  "tags": [
+    "Christmas",
+    "parol",
+    "Filipino",
+    "star lanterns",
+    "tropical",
+    "jewel tones",
+    "coloured light",
+    "3D animation",
+    "family",
+    "warm",
+    "reunion",
+    "soft glow",
+    "night"
+  ],
+  "palette": [
+    {
+      "name": "Indigo",
+      "hex": "#18203B"
+    },
+    {
+      "name": "Aubergine",
+      "hex": "#44233B"
+    },
+    {
+      "name": "Rosewood",
+      "hex": "#894146"
+    },
+    {
+      "name": "Papaya",
+      "hex": "#FFBB59"
+    },
+    {
+      "name": "Jade",
+      "hex": "#29BAA1"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#DB384A"
+    }
+  ],
+  "look": {
+    "line": "Trace a narrow cool edge along the unlit side of a rounded form. Save the crispest dark lines for the ribs of translucent panels, where a brighter seam makes their construction visible.",
+    "shape": "Give faces broad curved planes, precise eyelids and a small expressive mouth. Let a few suspended, sharply pointed shapes interrupt the curves. A loose tail or tassel gives the light a physical weight.",
+    "colour": "Set little pools of ruby, amber and jade inside a much darker plum room. Let warm light travel across skin and cloth. Keep the paper bright enough to cast colour and dim enough to see its fibres.",
+    "space": "Set the viewpoint near the height of the person looking up. Suspend lights at several distances along an arc. Leave a dark patch behind the active silhouette so the far lights can move past it."
+  },
+  "motion": {
+    "performance": "Let the eyes catch the new light, lift the chin and gather the hands in towards the heart. Leave a gap between the fingertips until the last small movement.",
+    "camera": "Arc gently around the turn, holding the expression near the same point in frame as separate planes of colour slide past. Ease to a stop once the gaze settles.",
+    "timing": "Start with a quick catch of attention. Give the turn more time, draw the fingers together and hold long enough to see a final glint in the eyes."
+  },
+  "avoid": [
+    "An even glow over the entire image",
+    "Blank white lanterns with no visible construction",
+    "Colour on the light source that never reaches the subject",
+    "A continuous camera orbit"
+  ],
+  "test": "During a turn, does a coloured edge travel across the subject while the tiny supports inside the light remain legible?",
+  "suitable": "Homecomings, an unexpected gift, warm-weather Christmas stories and moments when a familiar space becomes extraordinary.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret nudges a red paper boat through the reflected light of three Christmas star lanterns."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat turns towards a glowing star under a streetlamp on a wet market street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer lifts a mallet as his brass band passes lantern bearers beneath green, gold and red parols."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A young passenger reaches from an outrigger to touch a whale lit by a single golden star lantern under a full moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands tear apart a steaming pandesal as crumbs fall into a woven basket beside a red star lantern."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "pith-and-peel",
+  "name": "Pith and Peel",
+  "version": "v001",
+  "family": "Fruit cross-section stop motion",
+  "tagline": "A cut reveals a new pattern of seeds before the outline has even begun to shrink.",
+  "tags": [
+    "fruit",
+    "food",
+    "peel",
+    "slicing",
+    "cross section",
+    "stop motion",
+    "mosaic",
+    "juicy",
+    "playful",
+    "still life",
+    "organic",
+    "graphic",
+    "pastel"
+  ],
+  "palette": [
+    {
+      "name": "Mint",
+      "hex": "#64BC89"
+    },
+    {
+      "name": "Citrus",
+      "hex": "#F4A037"
+    },
+    {
+      "name": "Pith",
+      "hex": "#FFF0C9"
+    },
+    {
+      "name": "Peel",
+      "hex": "#F7D55B"
+    },
+    {
+      "name": "Guava",
+      "hex": "#CD6159"
+    },
+    {
+      "name": "Plum",
+      "hex": "#412440"
+    }
+  ],
+  "look": {
+    "line": "Use the rind as the outside contour. Leave a strip of pith between the glossy peel and the broken texture of the wet flesh. Keep the edges of individual slices clean.",
+    "shape": "Combine a few full curved forms with flat cut faces. Use tiny seeds for features and thin curls of peel for the longest gestures. Let some cut sections be irregular.",
+    "colour": "Put the strongest natural flesh colour against a solid field of a contrasting hue. Keep white fibres and tiny wet highlights visible in the broadest areas.",
+    "space": "Float the pieces a little above a seamless matt background. Separate a very soft shadow from the lower edge so shifts in volume remain easy to see."
+  },
+  "motion": {
+    "performance": "Pin one end of the silhouette in place. Replace the other end with a succession of neighbouring slices. Let the changing position of the seeds reveal how far the cut has travelled.",
+    "camera": "Hold the cut face towards the lens. Keep the camera and backdrop still while the outer volume and the soft shadow diminish together.",
+    "timing": "Show an intact surface for a beat, open a small pale patch, then accelerate through the broad centre. Save a brief pause for the last thin sliver."
+  },
+  "avoid": [
+    "Opaque plastic flesh",
+    "Repeating the exact same seed pattern",
+    "Hard shadows attached to each piece",
+    "A clutter of props around the composition"
+  ],
+  "test": "Can you tell which way the cut travels from the changes in the seeds and pith alone?",
+  "suitable": "Food stories, playful anatomy, the passage of time and reveals built around an unexpected interior.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white fruit-slice egret bends its orange peel beak towards a red paper boat made from triangular pieces of fruit."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A traveller made from cut fruit turns back towards a round citrus lamp. Yellow fruit slices overlap to form her coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Slices of fruit make up the musicians’ heads, a drum and the bright lamps overhead."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A grapefruit whale with a seed for an eye and dark red peel along its back rises above ribbons of green rind. A boat made from an orange slice floats below a lemon moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands assembled from thin slices of pink fruit open a loaf edged with orange peel. Three curls of rind rise like steam against green."
+    }
+  }
+}

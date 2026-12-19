@@ -1,0 +1,93 @@
+{
+  "id": "factory-teal",
+  "name": "Factory Teal",
+  "version": "v001",
+  "family": "Industrial light and sculpted 3D caricature",
+  "tagline": "A pair of eyes moves in a blue room full of perfectly still silhouettes.",
+  "tags": [
+    "Christmas",
+    "3D animation",
+    "digital",
+    "industrial",
+    "nocturne",
+    "teal",
+    "rim light",
+    "brick",
+    "steel",
+    "winter",
+    "caricature",
+    "blue shadows",
+    "quiet comedy",
+    "workplace",
+    "small gestures",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Foundry",
+      "hex": "#101924"
+    },
+    {
+      "name": "Night steel",
+      "hex": "#213746"
+    },
+    {
+      "name": "Patina",
+      "hex": "#446974"
+    },
+    {
+      "name": "Zinc",
+      "hex": "#98B0BC"
+    },
+    {
+      "name": "Wool red",
+      "hex": "#A33E35"
+    },
+    {
+      "name": "Old gold",
+      "hex": "#F5C788"
+    }
+  ],
+  "look": {
+    "line": "Catch the top and far side of the silhouette with a narrow strip of cold light. Save hard glints for polished corners and the eyes. Make the near faces of objects gently matt.",
+    "shape": "Soften the corners of a square mass. Exaggerate a feature close to the centre, then offset it with a much smaller one. Repeat a simpler shape behind it in even ranks.",
+    "colour": "Build the shadows from soot, steel blue and dark teal. Pick out a single patch of worn red and keep a little warm light under the brows. Let the receding shapes lose colour first.",
+    "space": "Use real depth between repeated openings. Interrupt the grid with an off-centre figure close to the lens. A haze in the distance should separate each row without washing out the nearer blacks."
+  },
+  "motion": {
+    "performance": "Advance a little and stop. Slide the eyes towards the last shape in the row, keeping the head facing forwards. Let the head follow very slowly after the eyes have landed.",
+    "camera": "Hold a close view with the repeated forms still visible over one shoulder. Widen to show the pattern that drew attention and leave the architecture steady.",
+    "timing": "Give the first look a quick, almost secret beat. Wait before the head turns. Keep the wide view long enough for a second look along the row."
+  },
+  "avoid": [
+    "Unbroken neon edging",
+    "Bright light in every opening",
+    "Perfectly symmetrical faces",
+    "Background bustle during a tiny change of expression"
+  ],
+  "test": "Can a glance direct attention to one particular background shape before the head turns?",
+  "suitable": "A Christmas night shift, a gentle mystery, an unlikely friendship or the moment a familiar place looks different.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Under a steel roof, an egret steps towards a red paper boat on the blue water of a dock lit by a single wreath-trimmed lamp."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a mustard raincoat looks back towards a glowing lamp on the wet quay of a vaulted dock."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A lean drummer in a woolly cap leads a harbour band through a crowd beneath hanging paper stars."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises under a wrought-iron arch to meet a tiny lantern boat carrying a wreath beneath the moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Large hands in work sleeves split a flour-dusted loaf under the warm pendant lamp of a harbourside bakery."
+    }
+  }
+}

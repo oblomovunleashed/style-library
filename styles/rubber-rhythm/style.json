@@ -1,0 +1,93 @@
+{
+  "id": "rubber-rhythm",
+  "name": "Rubber Rhythm",
+  "version": "v001",
+  "family": "Rubber hose animation",
+  "tagline": "One planted foot keeps time while the whole world bends.",
+  "tags": [
+    "rubber hose",
+    "black and white",
+    "monochrome",
+    "vintage",
+    "cartoon",
+    "hand drawn",
+    "cel",
+    "ink",
+    "elastic",
+    "bouncy",
+    "rhythmic",
+    "music",
+    "comedy",
+    "slapstick",
+    "playful",
+    "squash and stretch",
+    "musical"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#201E1E"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#494446"
+    },
+    {
+      "name": "Smoke",
+      "hex": "#898386"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#C0B9B7"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#F7F1EC"
+    },
+    {
+      "name": "Hand tint",
+      "hex": "#EB4037"
+    }
+  ],
+  "look": {
+    "line": "Pull one dark, springy line around each moving shape. Fill the narrowest parts in solid ink. Use soft grey washes and very little line weight on distant scenery.",
+    "shape": "Build a rounded centre with long, flexible limbs and generous ends. Bend a whole limb in one sweep. Enlarge the smallest moving features until a glance reads across the frame.",
+    "colour": "Separate black, white and silver grey into three clear values. For a hand-tinted variation, reserve one bright flat hue for the object that carries the joke.",
+    "space": "Stage the full action from the side with a pale gap around each extremity. Keep a level band underfoot so the audience can see the exact instant of contact."
+  },
+  "motion": {
+    "performance": "Plant one end firmly, compress the middle and let the opposite end keep travelling. Release in a long curve. Give a nearby rigid form a small sympathetic bounce.",
+    "camera": "Hold the whole outline in view through compression and rebound. Let a distant layer slide gently sideways for travelling action.",
+    "timing": "Repeat a short downbeat twice. Stretch the next anticipation just past the expected beat, then snap into a broad pose and allow one loose part to catch up."
+  },
+  "avoid": [
+    "Joints that hinge like machinery",
+    "Every moving part bouncing at precisely the same time",
+    "Muddy greys around the extremities"
+  ],
+  "test": "Can you tap out the rhythm from the changes of shape and spot the delayed rebound even with the sound off?",
+  "suitable": "A musical gag, a gleeful escape, a household object with a mind of its own.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A grinning white egret high-steps above grey water, peering at a red paper boat. Small white droplets echo its raised foot."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat springs over a puddle, glancing back at a curved streetlamp in a silver-grey town. Her long black boots point in opposite directions."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A grinning drummer in white gloves kicks one foot high beneath the round lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A grinning black-and-white cartoon whale curls a flipper toward a startled sailor. A red lantern and its reflection stand out against the grey moonlit sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Bendy black arms in oversized white gloves tug a bright red loaf apart. Three curls of steam rise against a grey cartoon bakery."
+    }
+  }
+}

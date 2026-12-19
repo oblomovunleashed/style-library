@@ -1,0 +1,94 @@
+{
+  "id": "electric-orchard",
+  "name": "Electric Orchard",
+  "version": "v001",
+  "family": "Hyperpop photo collage",
+  "tagline": "A photographic figure springs out of a blue void while glossy objects crowd in from both sides.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "mixed media",
+    "graphic",
+    "digital",
+    "K-pop",
+    "music video",
+    "collage",
+    "live action",
+    "maximalism",
+    "dance",
+    "electric blue",
+    "neon",
+    "saturated",
+    "surreal",
+    "energetic",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Voltage",
+      "hex": "#108CFF"
+    },
+    {
+      "name": "Fuchsia",
+      "hex": "#EF23C5"
+    },
+    {
+      "name": "Plum",
+      "hex": "#8A269C"
+    },
+    {
+      "name": "Lime",
+      "hex": "#CDF25C"
+    },
+    {
+      "name": "Acid yellow",
+      "hex": "#FFE119"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#FFFCE9"
+    }
+  ],
+  "look": {
+    "line": "Keep a decisive cut edge around the photographic subject. Give the surrounding objects thick embossed rims with the sheen of sugar, rubber or polished metal.",
+    "shape": "Build dense, mismatched clusters of playful shapes at both sides. Leave one large diagonal through the middle for a strong bodily gesture. Repeat one small shape at several sizes.",
+    "colour": "Fill the gap between the clusters with uninterrupted electric azure. Pitch bright orchid, acid yellow, lime and vivid pink against it. Break one pale garment or moving object with a small repeating print.",
+    "space": "Stack several artificial planes without a realistic vanishing point. Leave a strip of uninterrupted colour around the central face so it remains clear even as the side objects press in."
+  },
+  "motion": {
+    "performance": "Enter from low on one side, bend the elbows, bring the fists close to the face and lean back. A second performer briefly extends the outline of the first before breaking away.",
+    "camera": "Face the action squarely. Hold the two banks of objects at the edges while one smaller layer drifts across the gap and the performer comes towards us.",
+    "timing": "Burst into the centre, punch out a short series of poses and suspend the last one while an object continues to drift."
+  },
+  "avoid": [
+    "Gradients filling the blue gap",
+    "Shadows made consistent across every layer",
+    "Fine detail crossing the eyes",
+    "An entire scene moving at one speed"
+  ],
+  "test": "Does the pose read in silhouette while a different layer continues moving behind it?",
+  "suitable": "Experimental music promos, playful fashion, high-energy introductions and comic worlds with impossible scale.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret and a red paper boat meet on electric blue water between glossy spirals and giant slices of citrus."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A runner in a yellow coat looks back as huge pink springs and shiny spheres crowd the blue street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer in pink trousers strides out ahead of the band between bright coils, stars and fruit."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "An enormous breaching whale towers above a yellow boat between chrome peaches and oversized pink leaves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in clashing patterned cuffs split a loaf between glossy shapes and golden ears of wheat."
+    }
+  }
+}

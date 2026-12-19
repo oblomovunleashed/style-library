@@ -1,0 +1,95 @@
+{
+  "id": "sunlit-facets",
+  "name": "Sunlit Facets",
+  "version": "v001",
+  "family": "Low-poly 3D",
+  "tagline": "Each shift of weight turns a new plane into the light.",
+  "tags": [
+    "low poly",
+    "low-poly",
+    "3D",
+    "CGI",
+    "flat shading",
+    "faceted",
+    "polygonal",
+    "angular",
+    "geometric",
+    "bold",
+    "saturated",
+    "sunlight",
+    "open",
+    "airy",
+    "playful",
+    "weight",
+    "adventure",
+    "wide angle",
+    "swing"
+  ],
+  "palette": [
+    {
+      "name": "Night blue",
+      "hex": "#17253F"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#477BBE"
+    },
+    {
+      "name": "Cyan haze",
+      "hex": "#A9EDFD"
+    },
+    {
+      "name": "Cloud",
+      "hex": "#F5FCFF"
+    },
+    {
+      "name": "Lime",
+      "hex": "#C7EC55"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#EE4A2D"
+    }
+  ],
+  "look": {
+    "line": "Let the edge of a lit face do the drawing. Keep each polygon flat in tone and break the value sharply at a change of angle.",
+    "shape": "Carve a curve from a few unequal planes. Save the smallest facets for a joint or an expression. Give even distant soft forms an angular silhouette.",
+    "colour": "Light one side boldly and pool deep blue in the shadow planes. Give the moving subject a concentrated warm hue. Soften distant colour into a broad band of pale light.",
+    "space": "Set one large near form against a wide stretch of open air. Let the size of repeated facets fall away steeply into the distance. Leave room to see the drop."
+  },
+  "motion": {
+    "performance": "Plant one point firmly. Let the centre of weight swing below it before the trailing limbs catch up. Keep the faces rigid so light passes across them in separate steps.",
+    "camera": "Follow the weight around the point of contact, then pitch past it to show the distance travelled. Keep the subject clear against open space as the view opens out.",
+    "timing": "Spend time on the effort of holding on. Release into one long arc, letting a few dislodged flecks continue along their own paths."
+  },
+  "avoid": [
+    "A uniform triangle pattern laid across the image",
+    "Polished surfaces that soften all the corners",
+    "A moving contact point during a load-bearing hold"
+  ],
+  "test": "Can you locate the point taking the weight as the body swings and the light changes from one face to the next?",
+  "suitable": "An outdoor adventure, a comic near miss or a first taste of flight.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with angular blue shadows reaches towards a folded red boat on a turquoise lake beneath a bright green headland."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Seen from the rain-slick pavement, a woman runs downhill in a faceted yellow raincoat, glancing back at a lamp above a blue coastal town."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in angular planes of blue and teal passes bright windows above the coast."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Sharp blue facets build a humpback lifting its head toward a polygonal moon. A red light shines from a fishing boat among angular waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands made of angular planes of light and shadow open a golden loaf high above a valley of green slopes and blue mountains."
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "prism-current",
+  "name": "Prism Current",
+  "version": "v001",
+  "family": "Painterly 3D animation in flowing colour",
+  "tagline": "A solid figure leans into a current of colour that keeps moving long after the body stops.",
+  "tags": [
+    "China",
+    "Chinese",
+    "3D animation",
+    "CG",
+    "digital",
+    "particles",
+    "prismatic",
+    "painterly",
+    "volumetric",
+    "flowing",
+    "iridescent",
+    "spectacle",
+    "luminous",
+    "backlight",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Ink blue",
+      "hex": "#192849"
+    },
+    {
+      "name": "Violet",
+      "hex": "#67516E"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#43A6A5"
+    },
+    {
+      "name": "Coral",
+      "hex": "#D77A75"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#FFB96D"
+    },
+    {
+      "name": "Gold light",
+      "hex": "#FFEBB0"
+    }
+  ],
+  "look": {
+    "line": "Give the nearest solid form a few finely resolved edges at the point of contact. Break the surroundings into long threads of pigment, fraying to fine spray as they turn.",
+    "shape": "Round the foreground volumes enough to carry a soft half-tone. Build the distance from bands that begin narrow and split into overlapping fans.",
+    "colour": "Bring turquoise and violet out of indigo shadows towards hot apricot light. Pick out a few filaments in gold and carry that same glow along one edge of the subject.",
+    "space": "Lay a solid diagonal across the near plane. Run finer and finer streams of colour beyond it into one bright opening. Keep the subject’s outline clear against the busiest patch."
+  },
+  "motion": {
+    "performance": "Lead with the shoulders. Let the body pitch forward and catch against a firm edge. Send one light outer detail past the stopping point while the colour beyond sweeps on.",
+    "camera": "Follow from just behind and above. Tip the view down with the lean, trading a little distant light for more of the passing colour below.",
+    "timing": "Move decisively into contact, give the body a short recoil and keep the flow going through a much longer held pose."
+  },
+  "avoid": [
+    "Even glitter everywhere",
+    "A weightless central figure",
+    "All colour bands equally sharp",
+    "A white flare over the point of contact"
+  ],
+  "test": "Can you feel exactly where the figure comes to rest while the surrounding colour still pulls your eye into the distance?",
+  "suitable": "Fantastic journeys, dizzy reveals, impossible weather and a sudden rush of wonder.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a fine gold edge leans towards a red paper boat reflected in streaks of blue and violet."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A rain-spattered woman in yellow looks over her shoulder as violet and peach currents swirl above the street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer seen from below raises a mallet among golden horns and streaks of purple light."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A towering blue whale rises in glistening spray while a tiny lamp burns on the boat below."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands open a brightly lit loaf with fine threads of crumb echoing the flowing colour beyond."
+    }
+  }
+}

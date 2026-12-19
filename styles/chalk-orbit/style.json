@@ -1,0 +1,92 @@
+{
+  "id": "chalk-orbit",
+  "name": "Chalk Orbit",
+  "version": "v001",
+  "family": "Weightless graphic animation",
+  "tagline": "A fine coral outline turns through a cloud of bright shapes and tiny dots.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "animation",
+    "anime",
+    "flat",
+    "graphic",
+    "white space",
+    "weightless",
+    "2D",
+    "playful",
+    "bright",
+    "digital",
+    "orbit",
+    "colourful",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Clear white",
+      "hex": "#FBFBF9"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#FCEE52"
+    },
+    {
+      "name": "Aquamarine",
+      "hex": "#89E9C0"
+    },
+    {
+      "name": "Coral",
+      "hex": "#F35C58"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#547DC9"
+    },
+    {
+      "name": "Blue ink",
+      "hex": "#373B61"
+    }
+  ],
+  "look": {
+    "line": "Draw the nearest contour with a hairline of coral even where two light surfaces meet. Drop nearly all internal shading. Reduce the farthest crowd to pinpricks.",
+    "shape": "Build an elastic, readable silhouette from a few unequal circles and long tapering arcs. Let a small pair of eyes drift high within one shape.",
+    "colour": "Scatter blocks of mint, lemon, blue and peach on white. Save the darkest blue for the part that gives the turn direction.",
+    "space": "Sweep a chain of little shapes behind one much larger figure. Open up the white ground between them so a head or limb can move without tangling in the chain."
+  },
+  "motion": {
+    "performance": "Let the eyes tip up, roll the head through an arc and stop it at an angle while one extended arm draws back. A little tuft should flick in the opposite direction.",
+    "camera": "Hold the figure near the centre with the surrounding arc almost fixed. On the next pass, glide along the arc until a distant dot resolves into a new face.",
+    "timing": "Give the turn one brisk beat. Land the following detail a little late and hang on the lopsided pose."
+  },
+  "avoid": [
+    "Heavy black contour around everything",
+    "Shadows that establish a literal floor",
+    "Equal spacing of all the small shapes",
+    "Colour or texture filling every white gap"
+  ],
+  "test": "Does the turn stay readable when the shapes behind it shrink almost to dust?",
+  "suitable": "Flying lessons, a digital adventure, light absurdist comedy and playful explanations of complex systems.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret outlined in coral investigates a red paper boat as a ribbon of coloured fish narrows into white space."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat hurries along a violet road under a swirl of tiny umbrellas and looks at a round light."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A leaping drummer in blue leads a curving trail of musicians and floating crescent moons."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge blue whale rises above a tiny boat as brightly coloured sea creatures spiral off into the distance."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands pull apart a golden loaf, releasing a stream of coloured shapes between fine red curves of steam."
+    }
+  }
+}

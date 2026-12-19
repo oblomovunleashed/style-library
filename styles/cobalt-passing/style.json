@@ -1,0 +1,91 @@
+{
+  "id": "cobalt-passing",
+  "name": "Cobalt Passing",
+  "version": "v001",
+  "family": "Intimate colour close-ups",
+  "tagline": "A small blue glint travels across a warm curve. In the shadows behind it an eye opens.",
+  "tags": [
+    "China",
+    "Chinese",
+    "Hong Kong",
+    "live action",
+    "cinematography",
+    "intimacy",
+    "small gestures",
+    "tactile",
+    "humid",
+    "blue",
+    "shadow",
+    "selective focus",
+    "1990s",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#0C151B"
+    },
+    {
+      "name": "Deep water",
+      "hex": "#142D3B"
+    },
+    {
+      "name": "Night blue",
+      "hex": "#304366"
+    },
+    {
+      "name": "Enamel",
+      "hex": "#3075A1"
+    },
+    {
+      "name": "Warm stone",
+      "hex": "#BC9F8B"
+    },
+    {
+      "name": "Window light",
+      "hex": "#EFE2D8"
+    }
+  ],
+  "look": {
+    "line": "Keep the edge nearest the lens just soft enough to make a sharp eyelash behind it matter. Catch one fine strip of light along a polished edge.",
+    "shape": "Fill the view with two curved planes touching on a diagonal. Interrupt the long contour with one small, hard shape.",
+    "colour": "Set a bright note of cobalt against a warm patch of skin or stone. Repeat the blue much darker in a fold at the far side. Let the deepest shade soften to petrol black.",
+    "space": "Come close enough that neither large form fits. Keep the two planes only a hand’s breadth apart in depth. Leave a small area of quiet shadow for a reaction."
+  },
+  "motion": {
+    "performance": "Draw the small detail slowly along the larger curve. Let it dip with the surface and come to rest. A little further back, let a flicker of recognition answer it.",
+    "camera": "Stay level with the point of contact. Follow it just far enough for the answering expression to enter the other side of the composition. Settle there.",
+    "timing": "Give the glide an unhurried rhythm. Hold the arrival for one breath, then allow the response to take a fraction of that time."
+  },
+  "avoid": [
+    "A wide view that explains the whole room",
+    "Blue light on every surface",
+    "Equally sharp planes",
+    "A camera move that anticipates the reply"
+  ],
+  "test": "Does attention cross from the little flash of colour to a much quieter change in the shadows without a cut?",
+  "suitable": "Quiet flirtation, waking up in an unfamiliar place, a small kindness that changes the course of a conversation.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret almost touches a red paper boat beside a blue chip of glass. Their reflections meet in dark water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A tiny blue snap shines on a wet yellow collar. Above it a woman glances back towards the streetlamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a cobalt mallet smiles at a brass player who fills the near corner of the picture."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A fisherman leans over a blue gunwale to meet a whale’s eye in the light of a lantern and moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands stretch fine strands of steaming crumb above the bright blue rim of a plate."
+    }
+  }
+}

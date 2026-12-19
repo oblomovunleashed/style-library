@@ -1,0 +1,90 @@
+{
+  "id": "pleated-flame",
+  "name": "Pleated Flame",
+  "version": "v001",
+  "family": "Footlit dance theatre",
+  "tagline": "A tiny tilt of the eyes holds its own against a whole fan of pleated silk.",
+  "tags": [
+    "India",
+    "Indian",
+    "Kerala",
+    "Kathakali",
+    "live action",
+    "dance theatre",
+    "stagecraft",
+    "performance",
+    "footlights",
+    "silk",
+    "pleats",
+    "black background",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Stage black",
+      "hex": "#0D0807"
+    },
+    {
+      "name": "Indigo velvet",
+      "hex": "#171739"
+    },
+    {
+      "name": "Leaf satin",
+      "hex": "#385A3A"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#A12A17"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#E99B1E"
+    },
+    {
+      "name": "Rice white",
+      "hex": "#FFF3D9"
+    }
+  ],
+  "look": {
+    "line": "Build the profile in crisp, nested white ridges. Set a black sweep around the eye. Break the broad areas of folded cloth with just a few hard metal glints.",
+    "shape": "Start from a wide fan or bell and balance a narrow horizontal gesture over it. Keep a clear gap between the smaller moving form and its nearest neighbour.",
+    "colour": "Reserve large areas of genuine stage black. Light the amber folds, deep green bands, dark blue velvet and touches of red from low in front. Let white ridges catch the strongest light.",
+    "space": "Place one or two dominant forms in a shallow performance space. A strip of black between them should carry the gaze as effectively as a piece of scenery."
+  },
+  "motion": {
+    "performance": "Set the forearm level, hold it steady and let the eyes move sideways. Turn the head a fraction after them. Leave the broad base almost still.",
+    "camera": "Watch square to the stage. Move closer only when the change in the eyes is smaller than the surrounding ornament.",
+    "timing": "Establish a broad pose, allow a single small shift, then hold the changed alignment while the folds settle."
+  },
+  "avoid": [
+    "Filling the dark gaps with scenery",
+    "Continuous camera orbits",
+    "Even highlights on every ornament",
+    "Reusing a traditional role’s costume for a new character"
+  ],
+  "test": "Can the viewer catch a small shift in attention before noticing the glint on the larger moving surface?",
+  "suitable": "A formal encounter, a silent rivalry, a fable staged with sculptural props.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A dancer in marigold pleats reaches towards a white pleated egret and a red paper boat on a black reflecting pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow pleated rain cape glances back at a stage streetlamp with one arm held straight ahead."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in velvet and gold lifts a mallet above marigold pleats as the horn players turn under the lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A woman on a fishing boat holds a lantern out to an enormous velvet whale with an ivory pleated jaw under a white moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands emerging from fan-like white cuffs edged with green and gold break a warm loaf against a black backdrop."
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "button-bounce",
+  "name": "Button Bounce",
+  "version": "v001",
+  "family": "Felt miniature comedy",
+  "tagline": "A pair of bead eyes stays perfectly still as the whole soft body tips into a run.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "animation",
+    "stop motion",
+    "puppet",
+    "felt",
+    "wool",
+    "miniature",
+    "bright",
+    "playful",
+    "comedy",
+    "texture",
+    "happy",
+    "handmade",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Coffee bean",
+      "hex": "#281E20"
+    },
+    {
+      "name": "Cocoa",
+      "hex": "#955D3E"
+    },
+    {
+      "name": "Tangerine",
+      "hex": "#FD9862"
+    },
+    {
+      "name": "Butter",
+      "hex": "#F9DB7B"
+    },
+    {
+      "name": "Milk",
+      "hex": "#FFF0D5"
+    },
+    {
+      "name": "Sky",
+      "hex": "#8FD8EC"
+    }
+  ],
+  "look": {
+    "line": "Allow short, uneven fibres to break the outer edge. Set a very smooth dark bead into that fuzz and give it a clear white point of reflected light.",
+    "shape": "Keep the main volume squat and rounded. Put the supports close together and let a surprisingly large amount of weight sit above them. Use a little stitch for an expression.",
+    "colour": "Light the set generously in butter yellow and cream. Separate the moving pieces with cocoa, pale blue and tangerine patches. Reserve near-black for the smallest details.",
+    "space": "Look across a miniature set from very near its floor. Keep the leading surface sharp while the next rank and the nearest passing forms blur."
+  },
+  "motion": {
+    "performance": "Rock the whole weight onto one side. Lift a small support, spring forward, then let the opposite side take the weight with a soft sideways tilt. Keep the gaze steady.",
+    "camera": "Let the first figure come straight towards a low, fixed lens and slip past it. Allow a second one to become clear in the opening.",
+    "timing": "Make the first rock almost imperceptible. Give the run close, uneven beats, with a tiny hang at the top of the bounce."
+  },
+  "avoid": [
+    "Long silky fur obscuring the shape",
+    "Rubbery stretching across the full silhouette",
+    "Busy facial animation",
+    "A camera that retreats as the subject approaches"
+  ],
+  "test": "Does the weight seem to switch sides even if the eyes do nothing?",
+  "suitable": "Comic chases, a group trying to keep in step and gentle surprises on a small scale.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A wool egret bends from a bank of buttercups to inspect a red paper boat beneath a tiny arched bridge."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A felt woman in a yellow raincoat turns with one boot in the air as a tiny cat watches from the bakery."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A felt drummer in an orange cap raises a mallet high under lanterns, followed by a musician with a polished horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A fluffy blue whale with a bead eye meets a tiny fishing boat under a round wool moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two small felt hands with striped cuffs part an apricot loaf as a thin curl of wool rises above the gap."
+    }
+  }
+}

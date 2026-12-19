@@ -1,0 +1,91 @@
+{
+  "id": "salt-silver",
+  "name": "Salt Silver",
+  "version": "v001",
+  "family": "High-contrast monochrome cinema",
+  "tagline": "White points trace a tilt of the head before its dark outline separates from the room.",
+  "tags": [
+    "Africa",
+    "African",
+    "Nigeria",
+    "Nigerian",
+    "live action",
+    "cinematography",
+    "monochrome",
+    "black and white",
+    "high contrast",
+    "portrait",
+    "luminous",
+    "night",
+    "stillness",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Black glass",
+      "hex": "#080808"
+    },
+    {
+      "name": "Pitch",
+      "hex": "#171717"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#303030"
+    },
+    {
+      "name": "Nickel",
+      "hex": "#696969"
+    },
+    {
+      "name": "Silver",
+      "hex": "#BEBEBE"
+    },
+    {
+      "name": "Salt",
+      "hex": "#F6F6F6"
+    }
+  ],
+  "look": {
+    "line": "Let edges fall into pure black. Find the turning plane with a row of white pinpricks, a bright seam and a narrow strip of soft reflected light.",
+    "shape": "Build a dense, close, off-centre mass and place the smallest bright detail near a point of articulation. Keep some inner texture in the mass.",
+    "colour": "Use neutral black and white. Cluster the highest whites within an area of deep shadow. Keep middle grey for skin, fibres and the place two surfaces meet.",
+    "space": "Frame frontally and close with blurred dark space on one side. In the long view let a fine luminous strip cross an otherwise black field."
+  },
+  "motion": {
+    "performance": "Give the gaze a fixed target. Let the lips open and close once as a few points of light near the chin move, while the larger outline holds.",
+    "camera": "Keep the lens at the subject’s height and wait in the close view. Answer with a view from the opposite side of the dark space.",
+    "timing": "Hold just long enough to find detail in black. Let the first bright movement be brief, then give the stillness back."
+  },
+  "avoid": [
+    "Colour tints or selective colour",
+    "Uniform grey fill light",
+    "White outlines around every shape",
+    "Pulling focus away from the first small movement"
+  ],
+  "test": "Does a slight tilt become visible in the bright points before the larger silhouette gives it away?",
+  "suitable": "Intimate testimony, a nocturnal encounter or a thriller built around listening.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Bright drops edge an egret bending towards a folded paper boat on black water in a monochrome photograph."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Raindrops shine along the collar as a woman turns towards the streetlight in black and white."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A bright metal rim and a raised mallet emerge from the dark among the musicians."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Silver drops on a whale’s back catch the light above a tiny lantern boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Flour glints on the knuckles as two hands part the warm loaf in black and white."
+    }
+  }
+}

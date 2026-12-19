@@ -1,0 +1,89 @@
+{
+  "id": "brass-afterdark",
+  "name": "Brass Afterdark",
+  "version": "v001",
+  "family": "Angular ink animation",
+  "tagline": "A figure locks into place as its reflection breaks into shards.",
+  "tags": [
+    "Israel",
+    "Middle Eastern",
+    "Middle East",
+    "Graphic",
+    "Israeli",
+    "articulated",
+    "2D",
+    "ink",
+    "noir",
+    "gold",
+    "animation",
+    "angular",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Sulphur",
+      "hex": "#E7B64B"
+    },
+    {
+      "name": "Tarnish",
+      "hex": "#AD7821"
+    },
+    {
+      "name": "Flash",
+      "hex": "#FFE69A"
+    },
+    {
+      "name": "Olive",
+      "hex": "#584A22"
+    },
+    {
+      "name": "Near black",
+      "hex": "#1E1A0F"
+    },
+    {
+      "name": "Rust",
+      "hex": "#A53A18"
+    }
+  ],
+  "look": {
+    "line": "Join straight segments with tense black seams and allow sharp points to extend just beyond the joints.",
+    "shape": "Divide an elongated pose into interlocking facets. Set one large dark wedge against a much softer distant plane.",
+    "colour": "Limit the main image to sulphur yellow, brass and olive black. Break reflected light into short vertical stacks.",
+    "space": "Send hard lines low to one side. Interrupt their convergence with a single leaning edge close to the camera."
+  },
+  "motion": {
+    "performance": "Swing the forearm about a fixed joint and stop sharply. Let the reflection fragment and settle a moment later.",
+    "camera": "Glide laterally past the nearest obstruction while the long background barely shifts.",
+    "timing": "Stretch the approach. Snap into the held angle. Wait for small changes in the brightest marks."
+  },
+  "avoid": [
+    "Rounded cushion shading",
+    "Matching sharpness at every distance",
+    "Smooth rubber limbs"
+  ],
+  "test": "Does the angular pose stay legible if the entire background drifts behind it?",
+  "suitable": "A disquieting memory, a night journey or a decision made in an instant.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A faceted white egret bends above a red boat as brass reflections break beneath it."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "The sharp folds of a yellow coat fan across a golden wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "An angular drummer lifts one arm over long shadows and a brass band."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A massive whale catches a blade of light next to a tiny lantern-lit boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Sharp black planes model hands and golden crumb above a dark reflective surface."
+    }
+  }
+}

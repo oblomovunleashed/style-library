@@ -1,0 +1,94 @@
+{
+  "id": "folk-geometry",
+  "name": "Folk Geometry",
+  "version": "v001",
+  "family": "Graphic gouache",
+  "tagline": "One curve travels from the figure into the landscape, then out in rings.",
+  "tags": [
+    "folk art",
+    "geometric",
+    "graphic",
+    "flat",
+    "painted",
+    "gouache",
+    "watercolour",
+    "pattern",
+    "spiral",
+    "circles",
+    "rhythm",
+    "folklore",
+    "myth",
+    "decorative",
+    "jewel tones",
+    "lyrical",
+    "magical",
+    "sea"
+  ],
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#FFF0CE"
+    },
+    {
+      "name": "Buttercup",
+      "hex": "#FFD657"
+    },
+    {
+      "name": "Sea glass",
+      "hex": "#79C6A7"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#008C99"
+    },
+    {
+      "name": "Ultramarine",
+      "hex": "#103574"
+    },
+    {
+      "name": "Poppy red",
+      "hex": "#EE3719"
+    }
+  ],
+  "look": {
+    "line": "Let two planes of colour meet cleanly. Reserve fine drawn lines for a few repeated motifs incised into the broader painted fields.",
+    "shape": "Build the subject from simple, distinct shapes. Repeat one important curve at different scales in the surroundings. Use one contrasting angle to interrupt the rhythm.",
+    "colour": "Set a light, nearly flat focal shape against deeper jewel tones. Keep grain in the scenery and the moving forms simple. Place bright accents along the eye’s path.",
+    "space": "Stack overlapping bands of scenery. Use a ring, arch or radiating arrangement to lead into the action. Keep the centre of attention clear of surface decoration."
+  },
+  "motion": {
+    "performance": "Carry a gesture along the dominant curve. Let the surroundings answer with a related motion at another scale. Preserve the proportions of the simple shapes.",
+    "camera": "Hold the patterned composition while a form crosses it. For a rush toward the viewer, enlarge the moving shapes around one fixed point and preserve the frame edges.",
+    "timing": "Establish an even rhythm, interrupt it with one decisive action, then echo the action in two diminishing pulses. Let the last pattern settle."
+  },
+  "avoid": [
+    "A decorative border unrelated to the action",
+    "Heavy three-dimensional shading",
+    "Every motif pulsing at once"
+  ],
+  "test": "Does the eye follow the main action first and then discover its echo in the surrounding pattern, even with the sound off?",
+  "suitable": "Folktales, musical movement, enchantment and a landscape that responds to a character.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An ivory egret curves over a scarlet paper boat in turquoise rings. Nested blue headlands, curling waves and green seed pods repeat the curve."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "The traveller’s yellow hem curves like the rounded blue roofs and the rings of rain spreading from her shoes."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A band in bright blocks of red, gold and green marches around a striped bend beneath blue arches."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Curves of blue and gold sweep past a patterned whale and small fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in green cuffs break a golden loaf scored with a wheat stalk. Painted arcs of blue and cream echo its curve."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "mango-shadow",
+  "name": "Mango Shadow",
+  "version": "v001",
+  "family": "Hand-painted colour drama",
+  "tagline": "A wedge of mango light turns across a face and the colour does the acting.",
+  "tags": [
+    "India",
+    "Indian",
+    "Mumbai",
+    "Hindi",
+    "hand-painted animation",
+    "2D animation",
+    "mauve",
+    "colour blocking",
+    "romance",
+    "urban",
+    "no outlines",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Dried plum",
+      "hex": "#2E202D"
+    },
+    {
+      "name": "Russet",
+      "hex": "#683724"
+    },
+    {
+      "name": "Violet dusk",
+      "hex": "#625077"
+    },
+    {
+      "name": "Guava",
+      "hex": "#BA6260"
+    },
+    {
+      "name": "Mango",
+      "hex": "#FFA124"
+    },
+    {
+      "name": "Lemon silk",
+      "hex": "#FFDF6A"
+    }
+  ],
+  "look": {
+    "line": "Meet colours directly along a slightly broken painted edge. Leave visible square brush ends in the setting. Sharpen the edge wherever the light changes direction.",
+    "shape": "Draw out a long profile. Interrupt one broad curve with the angular plane of a brow or the clipped corner of a fold.",
+    "colour": "Use three uneven bands of violet, coral and mango to turn a surface. Let a near-black mass cut through the colour. Reserve the palest yellow for the nearest plane.",
+    "space": "Crop close against a few dim rectangular patches of russet. In a wider view carry the same contrasting patches of colour into the distance."
+  },
+  "motion": {
+    "performance": "Begin with a small turn away from the torso. Redraw the patch of light across the cheek as the head moves. Let a nearby fold slip out of the way.",
+    "camera": "Hold a close, steady view until the new expression reads. Keep one block of background colour visible across the turn.",
+    "timing": "Ease into the change. Let the lit plane broaden quite suddenly and then linger on the exposed eye."
+  },
+  "avoid": [
+    "A continuous black keyline",
+    "Airbrushed half tones",
+    "Evenly bright backgrounds",
+    "A glow painted in a fixed position above the moving face"
+  ],
+  "test": "If the sound drops away, does the widening patch of yellow tell the viewer exactly when the glance lands?",
+  "suitable": "City romances, emotional reversals at close quarters, a memory slipping into a present encounter.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A woman and an egret lean over a red paper boat in a canal streaked with reflected mango light."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Amber light patterns the face of a woman glancing over her yellow shoulder at a lamp in a violet lane."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with yellow flowers in her hair raises a mallet between a curling horn and a bright drum rim."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A warm strip of lantern light crosses the face of a purple whale as two people watch from their boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Purple shadows mark the knuckles of two hands separating a steaming loaf with a bright yellow centre."
+    }
+  }
+}

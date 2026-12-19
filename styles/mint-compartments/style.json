@@ -1,0 +1,90 @@
+{
+  "id": "mint-compartments",
+  "name": "Mint Compartments",
+  "version": "v001",
+  "family": "Geometric live-action tableaux",
+  "tagline": "The frame slides along a row of tiny private dramas and stops at precisely the wrong moment.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "photorealistic",
+    "frontal",
+    "graphic",
+    "symmetry",
+    "precision",
+    "tracking",
+    "comedy",
+    "pastels",
+    "geometry",
+    "retro",
+    "deadpan"
+  ],
+  "palette": [
+    {
+      "name": "Enamel",
+      "hex": "#81A2BD"
+    },
+    {
+      "name": "Mint",
+      "hex": "#ADC1A5"
+    },
+    {
+      "name": "Biscuit",
+      "hex": "#F2E2C3"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#E4A36A"
+    },
+    {
+      "name": "Spruce",
+      "hex": "#24513D"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#B32C36"
+    }
+  ],
+  "look": {
+    "line": "Keep joins, metal seams and corners clear. Round the inside of a rigid opening so the curved edge catches a thin highlight.",
+    "shape": "Build a box within the picture and repeat two ordinary props on either side. Give one item a mischievously different height or angle.",
+    "colour": "Set powdered blue around warm cream and pale green interiors. Restrict bright red to one decisive interruption.",
+    "space": "Photograph at right angles to the wall. Keep the space inside shallow enough to read as a stage with a real floor and a tangible back wall."
+  },
+  "motion": {
+    "performance": "Plant a figure in one compartment. Send a second briskly through the frame, leaving the first to respond with a small delayed look.",
+    "camera": "Travel along a single axis parallel to the set. Pass behind an opaque divider, arrive squarely at the next opening and come to a complete stop.",
+    "timing": "Give each tableau a clean pause. Let one interruption arrive fractionally early, then allow an extra beat for the reaction."
+  },
+  "avoid": [
+    "Tilted verticals",
+    "Decorative clutter in every corner",
+    "Constant zooming",
+    "Everybody reacting together"
+  ],
+  "test": "Can the viewer understand the exchange through the placement of two props and one delayed glance?",
+  "suitable": "Ensemble comedy, holiday shop windows, misunderstandings and concurrent domestic rituals.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A large rounded opening frames a white egret and a small red paper boat between matching fir arrangements."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in yellow glances back at a streetlamp outside a mint and apricot café."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The raised mallet of a drummer in a cream jacket fills the central window of a pastel dining room."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Diners in a seaside pavilion look through a broad rounded window at a whale beside a lantern boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "White sleeves enter from either side of a blue serving hatch as two hands break open a loaf."
+    }
+  }
+}

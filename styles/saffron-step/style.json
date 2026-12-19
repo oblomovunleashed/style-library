@@ -1,0 +1,91 @@
+{
+  "id": "saffron-step",
+  "name": "Saffron Step",
+  "version": "v001",
+  "family": "Deadpan hand-drawn cel comedy",
+  "tagline": "The upper body keeps its dignity while an absurdly busy pair of feet does all the talking.",
+  "tags": [
+    "China",
+    "Chinese",
+    "2D animation",
+    "hand-drawn",
+    "cel",
+    "graphic",
+    "comedy",
+    "mime",
+    "exaggeration",
+    "walk cycle",
+    "minimal",
+    "primary colour",
+    "deadpan",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Buff",
+      "hex": "#E7D59A"
+    },
+    {
+      "name": "Shell",
+      "hex": "#FAF3E9"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#1B3886"
+    },
+    {
+      "name": "Cadmium",
+      "hex": "#EBB630"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#CA4A31"
+    },
+    {
+      "name": "Bottle green",
+      "hex": "#39805F"
+    }
+  ],
+  "look": {
+    "line": "Enclose solid shapes with a fine, slightly wavering dark line. Restrict interior marks to a crease, a dot or a tiny turn at the mouth.",
+    "shape": "Start with a very long column or a low broad oval. Put an unexpectedly small pair of working joints beneath it. Keep one end comically solemn.",
+    "colour": "Set one clean mass of cobalt, gold or vermilion against a butter-coloured field. Let a tiny green daub serve as a scale marker. Keep lighting flat.",
+    "space": "Show the entire gesture in profile with a generous empty stretch ahead. Give the ground just one or two marks and leave the rest of the space for the joke."
+  },
+  "motion": {
+    "performance": "Keep the upper pose almost rigid. Kick the leading foot well forward, let the other heel fold back and bring both feet briefly together under the same narrow column.",
+    "camera": "Track beside the performer, holding the head near one spot while a small patch of scenery travels behind the feet.",
+    "timing": "Repeat a brisk pair of steps. Delay the next heel landing by a fraction and let the face register the mistake late."
+  },
+  "avoid": [
+    "Heavy shadows underfoot",
+    "A steady bounce of the entire figure",
+    "Busy scenery",
+    "A grin announcing the joke"
+  ],
+  "test": "Does the movement stay funny when the face remains still and the whole figure fits inside a thumbprint?",
+  "suitable": "Wordless comedy, stubborn errands and groups that cannot agree on a pace.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A lanky egret balances on one leg above a cobalt dash and eyes a red paper boat on the next patch of water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in cobalt shoes and a yellow coat takes an improbably long stride between blue puddles beside a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A round drummer high-steps ahead of a very tall horn player as onlookers lean out from the corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A tiny dot of an eye in a wide blue whale faces a fisherman beneath a little square lamp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands with blue cuffs pull a loaf open as a pair of angular crumbs springs into the air."
+    }
+  }
+}

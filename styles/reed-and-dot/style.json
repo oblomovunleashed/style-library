@@ -1,0 +1,92 @@
+{
+  "id": "reed-and-dot",
+  "name": "Reed and Dot",
+  "version": "v001",
+  "family": "Wet brush animation on bare paper",
+  "tagline": "A few black marks scatter and regroup beside a single pool of diluted colour.",
+  "tags": [
+    "China",
+    "Chinese",
+    "2D animation",
+    "ink wash",
+    "xieyi",
+    "brush",
+    "watercolour",
+    "gentle",
+    "playful",
+    "minimalist",
+    "blank space",
+    "soft edges",
+    "nature",
+    "grouping",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Paper",
+      "hex": "#F9F6EB"
+    },
+    {
+      "name": "Dilute ink",
+      "hex": "#C5C6C1"
+    },
+    {
+      "name": "Moss",
+      "hex": "#898869"
+    },
+    {
+      "name": "Blush",
+      "hex": "#CAA09A"
+    },
+    {
+      "name": "Sepia",
+      "hex": "#826052"
+    },
+    {
+      "name": "Pine soot",
+      "hex": "#252629"
+    }
+  ],
+  "look": {
+    "line": "Press a wet brush down once for each broad mass. Leave the irregular stain at the edge visible. Draw a quick dark hook only where a change of weight needs it.",
+    "shape": "Join a handful of differently sized blots into one readable shape. Give the small active forms a dark round centre and a taper so brief that it nearly disappears.",
+    "colour": "Let the paper supply most of the light. Thin moss, old rose and sepia to transparent pools. Save undiluted black for the moving points.",
+    "space": "Leave the centre largely unpainted. Place one long sloping stroke and a spreading wash to one side as a fixed measure of distance. Omit the horizon."
+  },
+  "motion": {
+    "performance": "Send a single dark point out from under the pale mass. Two others follow by slightly different routes. Draw them briefly together and turn the group towards open space.",
+    "camera": "Hold square to the paper as the group crosses. Reframe only when it has cleared the sloping mark.",
+    "timing": "Separate the starts, quicken as the little shapes converge, then let them drift far enough apart to count again."
+  },
+  "avoid": [
+    "Outlining every wash",
+    "Mechanical spacing",
+    "Continuous landscape detail",
+    "A zoom that follows the leader"
+  ],
+  "test": "Can the viewer count the moving shapes from a distance and still see the wet fracture of a brush mark close up?",
+  "suitable": "Stories of discovery, small alliances and the comedy of trying to keep together.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret painted in loose grey strokes lowers its black bill towards a small red paper boat below a drooping leaf."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A hurrying figure in a wash of gamboge looks back across a white gap towards a pool of lamplight."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer lifts a red-tipped mallet under a sweep of blue ink, with brass players dissolving into white paper."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue-black whale rises above grey brushstrokes opposite a small fishing boat with a dab of orange for its light."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands pull apart a loaf in diluted terracotta and ochre with a few dark marks on the crust."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "living-plaster",
+  "name": "Living Plaster",
+  "version": "v001",
+  "family": "Paint and papier-mâché stop motion",
+  "tagline": "A painted gesture lifts clean off the wall and begins to cast a shadow.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Chile",
+    "Chilean",
+    "stop motion",
+    "animation",
+    "papier-mâché",
+    "paint",
+    "mixed media",
+    "mural",
+    "surreal",
+    "dark",
+    "uncanny",
+    "tactile",
+    "relief",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Soot",
+      "hex": "#151310"
+    },
+    {
+      "name": "Plaster",
+      "hex": "#51483B"
+    },
+    {
+      "name": "Torn paper",
+      "hex": "#D6BF9F"
+    },
+    {
+      "name": "Raw ochre",
+      "hex": "#B6874F"
+    },
+    {
+      "name": "Earth red",
+      "hex": "#853A2C"
+    },
+    {
+      "name": "Glaze",
+      "hex": "#395274"
+    }
+  ],
+  "look": {
+    "line": "Let fibres protrude along a raised edge. At the opposite edge, drag the same pigment dry across a patch of rough wall.",
+    "shape": "Shape only part of each volume in crumpled relief. Complete its silhouette in flat brushwork and keep a faint trace of the previous position.",
+    "colour": "Lay chalk, umber and a small rust accent against a near-black field. Strike across the surface with a hard, low side light so even a lifting corner casts a shadow.",
+    "space": "Treat a continuous wall as the acting space. Let a seam or a scuff run behind the figure, disappear for a while and show through the thinner paint."
+  },
+  "motion": {
+    "performance": "Start with a spreading brush mark. Shape it in a few uneven advances, lift its leading edge into relief and leave its tail flat.",
+    "camera": "Stay square to the surface during the change. Ease obliquely to one side once the cast shadow can reveal the new depth.",
+    "timing": "Move the painted part first in several short, rough steps. Give the now solid form a moment to settle before the old outline disappears."
+  },
+  "avoid": [
+    "Smooth, clean model surfaces",
+    "Even light that fills the relief shadows",
+    "A decorative framed painting in a room",
+    "Polished dissolves between distinct objects"
+  ],
+  "test": "Can we follow one continuous outline as it leaves the flat surface and begins to throw a real shadow?",
+  "suitable": "Haunted interiors, changing memories and stories about something that refuses to stay put.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A crumpled white egret lifts away from a dark wall, its beak almost touching a red paper boat between scratched circles of water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a torn yellow paper coat looks back at a lamp in a street streaked with painted rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A red-coated drummer lifts a padded mallet between a curling brass horn and a line of lanterns, all in rough paper relief."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "The ridged flank of a whale rises out of black plaster beside a small red boat with a lantern under a torn paper moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Pale paper hands pull a jagged loaf apart, with strings of white fibre joining the halves below painted steam."
+    }
+  }
+}

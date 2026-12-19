@@ -1,0 +1,92 @@
+{
+  "id": "embers-in-mist",
+  "name": "Embers In Mist",
+  "version": "v001",
+  "family": "Intimate natural-light cinema",
+  "tagline": "A sliver of light reaches the edge of a movement before we can see the whole figure.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Guatemala",
+    "Guatemalan",
+    "France",
+    "Central America",
+    "live action",
+    "cinematography",
+    "intimate",
+    "tactile",
+    "natural light",
+    "handheld",
+    "shadow",
+    "naturalism",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Smoked wood",
+      "hex": "#211A12"
+    },
+    {
+      "name": "Damp leaf",
+      "hex": "#52563A"
+    },
+    {
+      "name": "Bark",
+      "hex": "#795841"
+    },
+    {
+      "name": "Woven red",
+      "hex": "#994438"
+    },
+    {
+      "name": "Vapour",
+      "hex": "#829FAB"
+    },
+    {
+      "name": "Pale straw",
+      "hex": "#E5D3AD"
+    }
+  ],
+  "look": {
+    "line": "Follow an irregular rim of light as it catches individual fibres or rough skin. Let the far side of the same form disappear into a shared pool of shadow.",
+    "shape": "Anchor one side with the back or shoulder of the nearest figure. Place a smaller upright on the far side of a gap, partly obscured.",
+    "colour": "Keep browns and olives in the darkest passages and make one woven colour briefly vivid in direct light. Let distant layers cool to misty blue-grey.",
+    "space": "Stay within reach of the nearest figure. Show the outside world in narrow sections between overlapping bodies or through cracks in a surface."
+  },
+  "motion": {
+    "performance": "Initiate a movement with the shoulder. Let weight carry the rest across the light, then allow an echo of that motion from the figure behind.",
+    "camera": "Move at the nearer subject’s pace with a little rise and fall. Keep the far figure visible through the gaps without chasing every glance.",
+    "timing": "Give the crossing a working rhythm. Wait for a second edge to catch the light before changing the view."
+  },
+  "avoid": [
+    "Even studio fill",
+    "Beautifully posed stillness at every step",
+    "Exaggerated camera shake",
+    "Filling the whole view with bright distance"
+  ],
+  "test": "Can a viewer follow an action into shadow and recognise its continuation from the next thin edge of light?",
+  "suitable": "Private rituals, hard choices, a journey on foot or a conversation held while working.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Under a wooden landing, a line of light on an egret’s neck leads to a red paper boat against misty blue hills."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman turns back towards a streetlamp on a rain-soaked lane, her yellow shoulder filling much of the view."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A lantern catches the face of a drummer with a woven red strap as the band closes in around him in a narrow lane."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Moonlight catches one ridge of a whale’s back beside a dark wooden rail, with a small lit boat against misty hills."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "In front of rough boards two hands part a loaf, with the torn edges and a wisp of steam picked out in golden light."
+    }
+  }
+}

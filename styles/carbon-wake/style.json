@@ -1,0 +1,91 @@
+{
+  "id": "carbon-wake",
+  "name": "Carbon Wake",
+  "version": "v001",
+  "family": "Charcoal erasure animation",
+  "tagline": "A new contour appears in three quick strokes. Its last position is still visible in the dust.",
+  "tags": [
+    "Africa",
+    "African",
+    "South Africa",
+    "South African",
+    "charcoal",
+    "hand drawn",
+    "erasure",
+    "animation",
+    "drawing",
+    "monochrome",
+    "smudged",
+    "transformation",
+    "expressive",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Compressed charcoal",
+      "hex": "#17181E"
+    },
+    {
+      "name": "Soot",
+      "hex": "#34333D"
+    },
+    {
+      "name": "Slate",
+      "hex": "#646374"
+    },
+    {
+      "name": "Carbon dust",
+      "hex": "#94919B"
+    },
+    {
+      "name": "Rust chalk",
+      "hex": "#833D2C"
+    },
+    {
+      "name": "Rag paper",
+      "hex": "#EDE6DE"
+    }
+  ],
+  "look": {
+    "line": "Draw with the whole side of the charcoal and cut the light back through it. Leave a dusty second edge just behind the newest black stroke. Let one narrow scratch travel across a dark mass.",
+    "shape": "Anchor the drawing with a crooked, densely worked form. Send a thin outline out from it into open paper, with short, forceful hatch marks where it bends.",
+    "colour": "Keep almost everything between dry black and the uneven white of the sheet. Use grey dust for rubbed areas. In this treatment, add one pinprick of rust chalk at the active edge.",
+    "space": "Angle the ground steeply up the page. Put one group of heavy marks low, a tall narrow trail at the opposite side and very little between them."
+  },
+  "motion": {
+    "performance": "Hold one mass in place. Extend a thin form from its edge in blunt increments, then rub the first few increments back to a soft stain as the tip curls over.",
+    "camera": "Lock the page in frame. Change scale by redrawing the object larger around one fixed corner. Keep earlier construction visible beneath.",
+    "timing": "Alternate two quick dark additions with a longer erasure. Finish with one slight irregular shift in the dust."
+  },
+  "avoid": [
+    "A clean digital dissolve",
+    "Even contour weights",
+    "Crisp duplicate outlines in place of rubbed residue",
+    "Busy camera moves across the sheet"
+  ],
+  "test": "If the moving tip is hidden, can the viewer still trace its last movement in the dirty paper behind it?",
+  "suitable": "An account of remembered labour, a landscape changing over time or a line of thought that takes physical form.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A charcoal egret reaches towards a red paper boat, the previous curve of its neck rubbed into the page."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dragged charcoal stain follows the hem of a woman glancing towards a tall lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A mallet rises from a knot of charcoal strokes around a pale drum and looping horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A small lantern glows beside a great charcoal arc under a rubbed-out moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Dark strokes trace two hands as a pale wisp rises from the warm loaf."
+    }
+  }
+}

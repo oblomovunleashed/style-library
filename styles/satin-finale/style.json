@@ -1,0 +1,93 @@
+{
+  "id": "satin-finale",
+  "name": "Satin Finale",
+  "version": "v001",
+  "family": "Three-strip colour musical",
+  "tagline": "A tiny turn of the shoulder sends a streak of white across a field of scarlet satin.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "cinematography",
+    "1950s",
+    "Technicolor",
+    "musical",
+    "studio",
+    "stage",
+    "satin",
+    "tinsel",
+    "scarlet",
+    "ice blue",
+    "ensemble",
+    "synchronised",
+    "glamour",
+    "photorealistic"
+  ],
+  "palette": [
+    {
+      "name": "Carmine",
+      "hex": "#B70D20"
+    },
+    {
+      "name": "Velvet",
+      "hex": "#650E1D"
+    },
+    {
+      "name": "Peach",
+      "hex": "#F0BEA6"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#A5C3D3"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#707D89"
+    },
+    {
+      "name": "Marabou",
+      "hex": "#FFF9F2"
+    }
+  ],
+  "look": {
+    "line": "Bring a broad soft key close to the camera axis. Against a dark fold, let a small hard light pick out the edge of a polished surface or a scatter of bright beads.",
+    "shape": "Balance two large silhouettes across a shallow centre line. Break a broad expanse of smooth colour with one curving band of soft, snowy texture.",
+    "colour": "Give the foreground a dense, luminous red against quiet powder blue. Keep warm skin distinct from the scarlet and preserve tiny variations inside the whites.",
+    "space": "Set the principal pair in a shallow frontal plane. Repeat their colours at a smaller scale a few steps behind, leaving a clear pocket around each face."
+  },
+  "motion": {
+    "performance": "Give the pair a shared breath. Let one lift the chin while the other answers with a smile. A slight shoulder turn should move a bright reflection across the fabric.",
+    "camera": "Hold a level two-shot long enough to read both expressions. Move attention to a second pairing with a cut that preserves shoulder height and reverses the arrangement.",
+    "timing": "Keep the main shapes still for a musical phrase. Save the change of expression for the end of the line and let the next pair pick up its rhythm."
+  },
+  "avoid": [
+    "Bleached white fabric",
+    "Red spill across skin",
+    "Continuous camera travel",
+    "Glitter everywhere at once"
+  ],
+  "test": "Can one slight turn make a highlight travel while the two broad colour shapes stay in balance?",
+  "suitable": "Ensemble numbers, theatrical reveals and grand gestures performed with an almost still face.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret dips towards a red paper boat on a turquoise studio pool between silver trees and a draped satin swag."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a glossy yellow raincoat strides between silver trees and looks back at a streetlamp tied with a scarlet bow."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer lifts a white mallet amid silver firs, red sequins, plumed hats and a gleaming brass band."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A towering whale rises from cobalt water in front of a little lantern boat with an enormous red satin bow."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in red satin sleeves with fluffy white cuffs pull a braided loaf apart between two silver baubles."
+    }
+  }
+}

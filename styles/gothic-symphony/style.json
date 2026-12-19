@@ -1,0 +1,94 @@
+{
+  "id": "gothic-symphony",
+  "name": "Gothic Symphony",
+  "version": "v001",
+  "family": "Dramatic cel animation",
+  "tagline": "One great sweep of darkness sets a hundred flecks of light in motion.",
+  "tags": [
+    "gothic",
+    "orchestral",
+    "symphonic",
+    "musical",
+    "theatrical",
+    "supernatural",
+    "ominous",
+    "epic",
+    "monumental",
+    "storm",
+    "dark",
+    "night",
+    "cobalt",
+    "shadow",
+    "sweeping",
+    "crescendo",
+    "hand-drawn",
+    "cel"
+  ],
+  "palette": [
+    {
+      "name": "Pitch",
+      "hex": "#080912"
+    },
+    {
+      "name": "Blue black",
+      "hex": "#111F3C"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#244B90"
+    },
+    {
+      "name": "Glacial blue",
+      "hex": "#75BFE9"
+    },
+    {
+      "name": "Moonlight",
+      "hex": "#E0F6FF"
+    },
+    {
+      "name": "Ember",
+      "hex": "#D84223"
+    }
+  ],
+  "look": {
+    "line": "Cut a clean, tapering curve against a streaked painted field. Follow the turn of a rounded surface with a narrow stroke of light, then lose the stroke in shadow.",
+    "shape": "Join several forms into one immense dark mass. Open a sweeping gap through it. Give the tiny shapes around it sharp points and supple curling tips.",
+    "colour": "Build the shadows from blue black through cobalt. Save the palest icy light for the most active edges. Let one hot accent break through at maximum tension.",
+    "space": "Set the eye low enough for the largest shape to press against the frame. Carry a diagonal band of light behind it and let small bright marks cross in front to show scale."
+  },
+  "motion": {
+    "performance": "Gather the dark mass inwards. Open it from the centre in one great arc. Send a wave of smaller motions out from its furthest reach, each following a slightly different path.",
+    "camera": "Hold a low view through the opening movement. Follow one trail of light only when it leaves the larger form, keeping a portion of that form in view.",
+    "timing": "Spread the gathering motion across a long musical phrase. Reach full extension on the strongest accent. Let the small shapes answer quickly, then subside in groups."
+  },
+  "avoid": [
+    "An even glow around every contour",
+    "All shapes pulsing at the same speed",
+    "Camera shake that obscures the scale"
+  ],
+  "test": "With the sound off, can you point to the exact beat where the largest shape passes its energy to the smallest ones?",
+  "suitable": "An awakening, a gathering storm or a moment when a feeling takes over the landscape.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A vast moonlit egret spreads its wing above a tiny red paper boat in a dark blue swell. White spray glints against the night."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A gust lifts a vast arc of gold fabric behind a woman turning under a midnight blue sky."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A turquoise coat billows as the drummer raises a mallet under a deep blue sky."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A tiny boat turns below the cold blue rim of a whale, with the moon high to the right."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Cold blue light outlines dark hands breaking bread. The cracks in the crust glow like embers."
+    }
+  }
+}

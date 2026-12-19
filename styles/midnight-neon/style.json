@@ -1,0 +1,93 @@
+{
+  "id": "midnight-neon",
+  "name": "Midnight Neon",
+  "version": "v001",
+  "family": "Nocturnal cel animation",
+  "tagline": "A hard shadow cuts across the figure. A thousand points of light measure the rush towards us.",
+  "tags": [
+    "cel",
+    "anime",
+    "urban",
+    "neon",
+    "city",
+    "night",
+    "suspense",
+    "industrial",
+    "speed",
+    "acceleration",
+    "perspective",
+    "cinematic",
+    "sci-fi",
+    "pursuit",
+    "precise",
+    "action",
+    "high contrast"
+  ],
+  "palette": [
+    {
+      "name": "Tar",
+      "hex": "#101622"
+    },
+    {
+      "name": "Aubergine",
+      "hex": "#42384F"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#205969"
+    },
+    {
+      "name": "Fluorescent mint",
+      "hex": "#69E6DF"
+    },
+    {
+      "name": "Sodium",
+      "hex": "#FFA241"
+    },
+    {
+      "name": "Signal red",
+      "hex": "#E23223"
+    }
+  ],
+  "look": {
+    "line": "Ink the moving contour with a fine, dark, continuous line. Reserve the tiny scratches, fastenings and grime for fixed surfaces. Feather only the light that spills from a bright source.",
+    "shape": "Start with a body that could support its own weight. Carve the turn of a joint or a fold with a single angular shadow and leave the light side largely clear.",
+    "colour": "Give the shadows a violet cast and the distance a rhythm of cold lights. Let one hot pool fall across the figure. A narrow bright edge can separate two dark masses.",
+    "space": "Build depth with a strict vanishing point. Repeat small lights at diminishing intervals along a curve or a straight run. Keep one clear value behind the moving outline."
+  },
+  "motion": {
+    "performance": "Compact the body around the leading joint. Throw the extremities apart as the weight turns. Let each loose edge snap into place just after the body clears the turn.",
+    "camera": "Look along the path of travel. Keep the distant lines registered while the subject grows rapidly in frame. A few nearby flecks can fly past the lens at different speeds.",
+    "timing": "Give the eye time to read a small shape far away. Compress the spacing in time as it approaches and let the nearest light pass in a single sharp sweep."
+  },
+  "avoid": [
+    "Soft gradients across every moving plane",
+    "Equal brightness in the foreground and distance",
+    "A blanket streak effect that obscures the pose"
+  ],
+  "test": "Can you follow the same joint from the distant silhouette to the close view while the light travels across it?",
+  "suitable": "An escape through unfamiliar territory, an encounter after dark or a moment when a threat comes suddenly close.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret edged in turquoise and amber studies a red paper boat beneath rows of lit windows. Their reflections break across a dark canal."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman rushes along a wet bridge and looks back over her shoulder. A streetlamp catches the folds of her yellow raincoat against a city of blue-green lights."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Lanterns repeat down a wet avenue as a drummer leads the band into open space."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A cyan edge of light traces a whale against a night sky across from a warm boat lamp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands rimmed in turquoise break a hot loaf beside a glowing window. A line of streetlights recedes along a wet road."
+    }
+  }
+}

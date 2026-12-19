@@ -1,0 +1,91 @@
+{
+  "id": "split-depth",
+  "name": "Split Depth",
+  "version": "v001",
+  "family": "Red-cyan stereo anaglyph",
+  "tagline": "A reach towards the lens pulls two coloured outlines apart while the face stays in register.",
+  "tags": [
+    "stereoscopic",
+    "anaglyph",
+    "red",
+    "cyan",
+    "optical",
+    "depth",
+    "double image",
+    "3D",
+    "parallax",
+    "monochrome",
+    "photographic",
+    "close-up",
+    "perspective",
+    "foreground"
+  ],
+  "palette": [
+    {
+      "name": "Carbon",
+      "hex": "#111316"
+    },
+    {
+      "name": "Slate",
+      "hex": "#43454A"
+    },
+    {
+      "name": "Grey glass",
+      "hex": "#9FA2A1"
+    },
+    {
+      "name": "Silver",
+      "hex": "#E2E2DB"
+    },
+    {
+      "name": "Cyan",
+      "hex": "#00BDC8"
+    },
+    {
+      "name": "Scarlet",
+      "hex": "#E52B29"
+    }
+  ],
+  "look": {
+    "line": "Set two views of the same edge a little apart horizontally. Give one a red fringe and the other cyan. Keep the amount of separation consistent across each flat surface.",
+    "shape": "Use a strong foreshortened form close to the lens. Give its leading edge a broad curve that can tolerate doubling. Keep small facial details close to the plane where the views coincide.",
+    "colour": "Start with a nearly monochrome image. Give the greatest colour contrast to the two exposed edges of a dark object against a light ground. Let aligned edges return to grey.",
+    "space": "Define a middle plane of sharp alignment. Widen the split in front of it and reverse the order of the colours behind it. Use a fine repeated vertical to show the change with distance."
+  },
+  "motion": {
+    "performance": "Keep the head at the plane of alignment. Extend a limb or narrow prop towards the lens and let the colour separation grow smoothly along its length.",
+    "camera": "Hold a fixed viewpoint during the reach. Make a small sideways move only after the nearest form settles, keeping both views level.",
+    "timing": "Give the outward movement a slow finish. Pause at maximum separation and pull back until the two contours almost meet."
+  },
+  "avoid": [
+    "Vertical misalignment",
+    "A uniform colour offset on every surface",
+    "Rainbow outlines",
+    "Doubled eyes at the centre of interest"
+  ],
+  "test": "Can the viewer tell which part is nearest from the width and order of its two coloured edges?",
+  "suitable": "Playful depth studies, archival science fiction, close encounters and emphatic gestures towards the viewer.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Black reeds with thick red and cyan edges frame a white egret, a red paper boat and receding rows of pier posts."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in yellow looks back at a streetlamp. Red and cyan outlines split apart around the hand reaching towards the viewer."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A mallet reaches towards the viewer in front of a band edged with red and cyan doubles."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A humpback’s flipper reaches into the foreground with doubled red and cyan edges. The whale’s eye, a faraway boat and the moon stand out in sharper focus."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Red and cyan fringes double the outlines of the fingers and window frames. Pale strands of bread stretch between the two halves of a grey loaf."
+    }
+  }
+}

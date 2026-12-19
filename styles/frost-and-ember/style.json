@@ -1,0 +1,89 @@
+{
+  "id": "frost-and-ember",
+  "name": "Frost and Ember",
+  "version": "v001",
+  "family": "Sculpted light in 2D",
+  "tagline": "One warm sliver of light picks out the very edge of an emphatic pose.",
+  "tags": [
+    "winter",
+    "storytelling",
+    "theatrical",
+    "warm light",
+    "sculpted",
+    "cel animation",
+    "fable",
+    "comic",
+    "expressive",
+    "exaggerated",
+    "frost",
+    "backlight"
+  ],
+  "palette": [
+    {
+      "name": "Frost",
+      "hex": "#DCE9F1"
+    },
+    {
+      "name": "Slate",
+      "hex": "#6F859C"
+    },
+    {
+      "name": "Storm",
+      "hex": "#37455E"
+    },
+    {
+      "name": "Midwinter",
+      "hex": "#19263E"
+    },
+    {
+      "name": "Hearth",
+      "hex": "#F3AC64"
+    },
+    {
+      "name": "Cream",
+      "hex": "#FFE9C0"
+    }
+  ],
+  "look": {
+    "line": "Paint the edges of the silhouette cleanly without a dark rim. Soften the turn of a cheek inside a large flat shadow. Keep contact shadows crisp.",
+    "shape": "Give the torso one simple tapered mass. Counter it with a very long or surprisingly small extremity. Cut a clear gap between the gesture and the face.",
+    "colour": "Treat cool shadow as the main colour. Place warm light at one opening and let the nearest planes catch a small, soft return of that colour.",
+    "space": "Cast the figure against the brightest gap or separate its face from the dark with reflected light. Let distant buildings lean and shrink into haze."
+  },
+  "motion": {
+    "performance": "Anticipate with the eyebrows. Throw one extremity far beyond the torso, pivot it decisively and let the shoulders rush to catch up.",
+    "camera": "Set the camera just below the action. Keep it still during the biggest change in silhouette so the increased reach reads as effort.",
+    "timing": "Give the small warning a moment to register. Spend a short burst on the large arc and hold the end pose long enough for an answering blink."
+  },
+  "avoid": [
+    "A luminous rim all the way around",
+    "Stiff symmetry",
+    "Equally sharp backgrounds",
+    "Overly smooth doll-like faces"
+  ],
+  "test": "Does the pose read in silhouette, and does the light reveal a second, smaller reaction?",
+  "suitable": "Physical comedy, an unlikely friendship or a winter story told through glances.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret tips forward on one foot to touch a red paper boat in a shaft of amber light beneath snowy houses on stilts."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a flaring yellow coat strides down a wet, tilted street. She turns back towards an amber lamp and throws a hand towards us."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A rim of golden light catches the drummer’s face against the cool blue shadows of a narrow street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A shaft of light catches the mist above a whale as a single lamp glows on a distant boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A baker's hands dip into deep blue shadow as light from an arch catches the torn centre of the loaf and the fingertips."
+    }
+  }
+}

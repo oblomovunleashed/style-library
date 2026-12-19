@@ -1,0 +1,92 @@
+{
+  "id": "first-thaw",
+  "name": "First Thaw",
+  "version": "v001",
+  "family": "Outdoor snow animation",
+  "tagline": "A figure made of packed snow borrows the landscape’s surface and sheds a little of itself as it moves.",
+  "tags": [
+    "snow",
+    "winter",
+    "ephemeral",
+    "outdoor",
+    "sculpture",
+    "stop motion",
+    "found materials",
+    "tactile",
+    "delicate",
+    "natural light",
+    "landscape",
+    "quiet",
+    "wordless",
+    "bittersweet",
+    "texture"
+  ],
+  "palette": [
+    {
+      "name": "Snow",
+      "hex": "#F1F1F4"
+    },
+    {
+      "name": "Ice",
+      "hex": "#BDC7D4"
+    },
+    {
+      "name": "Blue hour",
+      "hex": "#516787"
+    },
+    {
+      "name": "Bark",
+      "hex": "#433532"
+    },
+    {
+      "name": "Stone",
+      "hex": "#293038"
+    },
+    {
+      "name": "Amber",
+      "hex": "#DB963C"
+    }
+  ],
+  "look": {
+    "line": "Break the edge of the form with small crystals and loose powder. Let hard found objects register as sharper local details. Keep shallow dents where pressure has changed the surface.",
+    "shape": "Pack the body from unequal rounded masses. Keep each extremity broad enough to hold together. Suggest an expression with a tilt and a pair of small inset marks.",
+    "colour": "Separate white from white through cool reflected light and the soft grey of compressed snow. Keep a single warm colour for the part that must register first.",
+    "space": "Set the small sculpture in a real landscape. Use scattered flecks of natural debris for scale. Place a darker patch of ground behind the most delicate contour."
+  },
+  "motion": {
+    "performance": "Lean the whole mass towards the point of contact. Gather the softer parts around it, then draw them away with a slight change in shape. Leave a few crumbs at the release.",
+    "camera": "Set the lens at the figure’s height. Cut from the tight contact to a still wide shot where a small change of position has to carry the action.",
+    "timing": "Build the approach in a few hesitant increments. Let the material compress in one quick movement. Keep the remaining imprint visible through a pause."
+  },
+  "avoid": [
+    "Pristine geometric snowballs",
+    "Hard outlines around pale forms",
+    "A polished ice surface",
+    "Unchanged ground after heavy contact"
+  ],
+  "test": "Can you follow the white figure against pale ground and tell where it has pressed into the surface?",
+  "suitable": "Wordless encounters, fragile friendships, seasonal passages and stories about things that cannot last.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret sculpted from snow leans over a red paper boat at the edge of a stream. Twigs form its legs and a brown leaf forms the bill."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A snow woman in a yellow raincoat looks back at a streetlamp as she runs down a wet street, scattering snow behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Snow scatters beneath the boots of a drummer marching through the moonlit town."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue-white whale shaped from snow towers over a fishing boat with a warm lamp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands sculpted from snow break an ochre-dusted loaf. White crystals fall through the light between its halves."
+    }
+  }
+}

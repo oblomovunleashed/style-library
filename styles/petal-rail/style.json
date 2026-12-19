@@ -1,0 +1,90 @@
+{
+  "id": "petal-rail",
+  "name": "Petal Rail",
+  "version": "v001",
+  "family": "Pattachitra-inspired narrative painting",
+  "tagline": "Follow a thin gold seam to find another story opening in the corner.",
+  "tags": [
+    "India",
+    "Indian",
+    "Odisha",
+    "Raghurajpur",
+    "Pattachitra",
+    "painting",
+    "folk art",
+    "2D animation",
+    "ornament",
+    "cloth",
+    "storytelling",
+    "flat colour",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Lamp black",
+      "hex": "#27202A"
+    },
+    {
+      "name": "Blue green",
+      "hex": "#468996"
+    },
+    {
+      "name": "Celadon",
+      "hex": "#ABD1B5"
+    },
+    {
+      "name": "Red earth",
+      "hex": "#BC4035"
+    },
+    {
+      "name": "Turmeric",
+      "hex": "#E6AC26"
+    },
+    {
+      "name": "Rose",
+      "hex": "#D57991"
+    }
+  ],
+  "look": {
+    "line": "Close each field of matte colour with a fine black brush line. Draw a second, much finer row of arcs or comb strokes inside the silhouette. Turn a tight scroll at a change of direction.",
+    "shape": "Set a long curved profile, a pointed eye and tapered fingers against a stepped mass. At the edge crop a radial fan of petals to suggest the painting continues.",
+    "colour": "Use a celadon field with turquoise scrolls, red steps and a line of small gold dots. Reserve rose pink for a cropped radial form. Let the cloth show through very lightly.",
+    "space": "Stack near and far into shallow tiers. Guide the eye from one tier to the next along a fine decorated band. Keep one broad interval of quieter colour."
+  },
+  "motion": {
+    "performance": "Keep the main contour still. Reveal one small inner curve as if a brush were completing it, then repeat the movement a little further along the tier.",
+    "camera": "Travel slowly across the flat painting. Let a decorated seam slide across the field and change direction at its junction with the next tier.",
+    "timing": "Hold for the first fine mark, glide at an even pace and settle where the second curve is about to begin."
+  },
+  "avoid": [
+    "Perspective shrinking the repeated ornament",
+    "Dimensional cast shadows",
+    "Every pattern moving at once",
+    "A uniform frame enclosing every shot"
+  ],
+  "test": "Does the gaze arrive at the next small event by following a painted seam, without a cut or a change in depth?",
+  "suitable": "An unfolding family chronicle, a journey through linked tales, a lyrical lesson in craft.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A woman in rose pink and an ivory egret study a red paper boat between fine curling lines of turquoise water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "An ochre-coated woman turns her head towards a streetlamp, her red skirt spreading above a blue road of tiny ripples."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a curling blue sash leads a line of musicians under a bank of flowers and a small white moon."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A celadon whale with a long dark eye faces a tiny red fishing boat across curling waves and a path of golden moonlight."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two golden hands in patterned cuffs separate a steaming loaf on a green field between lines of painted ornament."
+    }
+  }
+}

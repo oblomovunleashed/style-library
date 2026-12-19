@@ -1,0 +1,92 @@
+{
+  "id": "mineral-echo",
+  "name": "Mineral Echo",
+  "version": "v001",
+  "family": "Flat cel animation against painted murals",
+  "tagline": "A smooth profile turns inside a much larger curve of chalk and clay.",
+  "tags": [
+    "China",
+    "Chinese",
+    "2D animation",
+    "hand-drawn",
+    "mural",
+    "mineral pigment",
+    "cel",
+    "elegant",
+    "lyric",
+    "graphic",
+    "profile",
+    "folk art",
+    "clay",
+    "pastel",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Rice white",
+      "hex": "#F2E0CD"
+    },
+    {
+      "name": "Almond",
+      "hex": "#D7A78D"
+    },
+    {
+      "name": "Red earth",
+      "hex": "#994D40"
+    },
+    {
+      "name": "Aubergine",
+      "hex": "#522F3D"
+    },
+    {
+      "name": "Azurite",
+      "hex": "#587885"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#CBC1BC"
+    }
+  ],
+  "look": {
+    "line": "Draw the moving figure with a hairline of warm plum, thin enough to disappear at the cheek. Scuff a dry pale brush over a darker ground behind it. Keep the two surfaces separate.",
+    "shape": "Carry an uninterrupted curve from the crown through the spine. Stretch the far end of each form to a point. Use a single almond shape and a weighted lid for the eye.",
+    "colour": "Float one light, even shape on rusty red and dark plum. Place a few chips of dull mineral blue in the red. Pull the pale colour through the darker field in broken ribbons.",
+    "space": "Stack shallow bands up the frame. Let one great background arc follow the line of the main gesture, with clear breathing room at the turning point."
+  },
+  "motion": {
+    "performance": "Start in profile. Lower the lid as the head tips down, lift the chin for an instant and sweep through a downward arc into the opposite profile. Let a loose edge catch up.",
+    "camera": "Keep the camera square to the painted ground. Frame wide enough that the figure can look both ways without meeting the edge.",
+    "timing": "Give the blink a separate beat. Pass quickly through the frontal pose and let the new profile rest."
+  },
+  "avoid": [
+    "Heavy black keylines",
+    "Grain on every moving shape",
+    "Glossy metallic gold",
+    "Camera travel during the pivot"
+  ],
+  "test": "Can the turn read in silhouette while the pale curve behind it stays in exactly the same place?",
+  "suitable": "Folktales, courtly encounters and wordless changes of allegiance.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A pale egret bends towards a red paper boat beneath a chalky curve painted across rust-coloured hills."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat turns her head under a broad pale curve, with the lamp reflected in the street behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A lantern-lit band with long trailing sleeves follows a raised drum mallet in a painted frieze."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A deep blue whale rises through russet waves beside a little lit boat as the moon shines above."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Slender hands part a golden loaf under two steam curls that echo the painted bands behind them."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "steel-at-sundown",
+  "name": "Steel at Sundown",
+  "version": "v001",
+  "family": "Art Deco noir in silhouette",
+  "tagline": "A sliver of cold light separates a moving shoulder from a tower of solid black.",
+  "tags": [
+    "art deco",
+    "noir",
+    "city",
+    "silhouette",
+    "architecture",
+    "searchlight",
+    "red sky",
+    "black",
+    "steel",
+    "extreme angle",
+    "graphic",
+    "suspense",
+    "cel"
+  ],
+  "palette": [
+    {
+      "name": "Coal",
+      "hex": "#090B10"
+    },
+    {
+      "name": "Prussian blue",
+      "hex": "#172336"
+    },
+    {
+      "name": "Steel",
+      "hex": "#506984"
+    },
+    {
+      "name": "Ice",
+      "hex": "#B1DCE6"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#8B291F"
+    },
+    {
+      "name": "Arc lamp",
+      "hex": "#F6D562"
+    }
+  ],
+  "look": {
+    "line": "Begin with unbroken black. Cut out one or two hard highlights to disclose a change of plane. Allow the contour to disappear wherever a dark shape meets the dark ground.",
+    "shape": "Build the biggest masses from broad shoulders, long bevels and stepped tops. Echo a hard edge of the setting in the moving silhouette, then cut across it with a strong curve.",
+    "colour": "Give the upper distance a wash of oxide red and turn the facing planes steel blue. Use pale yellow in narrow beams or small pools with just a little haze.",
+    "space": "Choose a steep angle that compresses the opening between tall blocks. Leave one bright gap near the end of the projected path. Make the near edge almost entirely black."
+  },
+  "motion": {
+    "performance": "Start with the performer merged into a larger mass. Tip one edge into light, break free in a forceful stride and let the silhouette join the next patch of black.",
+    "camera": "Look along the narrow gap between the masses. A slight tilt can uncover the destination. Lock the view as the outline passes across the light.",
+    "timing": "Begin with a long held shape and a glint of light. Accelerate through the opening, then finish in a pose that can be read from its outline alone."
+  },
+  "avoid": [
+    "Rim light surrounding every edge",
+    "Rows of equally bright windows",
+    "Full midtone detail in the shadows",
+    "A level view with no pressure from the architecture"
+  ],
+  "test": "Can one sliver of light tell us where the figure is before the whole silhouette becomes visible?",
+  "suitable": "Night pursuits, tense arrivals, urban suspense and scenes of concealed identity.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret and a red paper boat catch the light between dark towers against a rusty red sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat turns towards a lamp on a wet street between black stepped towers."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A blocky blue-black drummer leads a street band between wedges of red and yellow light."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A black whale silhouette cuts across the gold moon between stepped blue cliffs. Angular waves lead to a small fishing boat with a lantern at the bow."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Angular black hands split a golden loaf in a shaft of light. Stepped towers rise behind them against an oxide-red sky."
+    }
+  }
+}

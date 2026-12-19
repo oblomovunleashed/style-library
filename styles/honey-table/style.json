@@ -1,0 +1,89 @@
+{
+  "id": "honey-table",
+  "name": "Honey Table",
+  "version": "v001",
+  "family": "Ensemble comedy",
+  "tagline": "A look travels from one face to another before it reaches us.",
+  "tags": [
+    "Lebanon",
+    "Middle Eastern",
+    "Middle East",
+    "Live action",
+    "Lebanese",
+    "ensemble",
+    "social comedy",
+    "amber",
+    "warm",
+    "overlapping",
+    "reaction",
+    "film",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Stucco",
+      "hex": "#C78F6A"
+    },
+    {
+      "name": "Honey",
+      "hex": "#D9A15E"
+    },
+    {
+      "name": "Petal",
+      "hex": "#DEAE97"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#818E9B"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#553529"
+    },
+    {
+      "name": "Wine",
+      "hex": "#532429"
+    }
+  ],
+  "look": {
+    "line": "Use the lit rim of glass, a cuff or a cheek to separate overlapping silhouettes. Keep hard edges away from the back wall.",
+    "shape": "Group three gestures at different heights. Let the closest one enter already cropped.",
+    "colour": "Bounce honey light off apricot walls. A little patterned dusty blue separates two similar skin tones.",
+    "space": "Shoot from within the company. Stagger faces or objects in three planes and leave a path through their sightlines."
+  },
+  "motion": {
+    "performance": "Start with a movement on the far plane. Pass the reaction through the group and let the closest person try to suppress it.",
+    "camera": "Keep a conversational height and a moderately wide lens. Reframe just enough to catch the last person noticing.",
+    "timing": "Overlap the first two reactions. Make the third wait a beat after everyone expects it."
+  },
+  "avoid": [
+    "Straight lines of extras",
+    "Isolated singles for every expression",
+    "Matching costumes in a single hue"
+  ],
+  "test": "Does the reaction move across the frame in a readable order without a cut?",
+  "suitable": "A family secret, a public embarrassment or a group whose loyalties are starting to shift.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "People at an outdoor table watch an egret reach for a red paper boat on the canal."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Two café guests look up as a running woman in yellow glances back."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer lifts a mallet beyond glasses and patterned cloth."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A terrace full of diners reacts as a whale rises behind a tiny fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fingers pull a loaf apart above dark wood and the glint of a glass."
+    }
+  }
+}

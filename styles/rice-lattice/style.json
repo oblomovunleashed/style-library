@@ -1,0 +1,90 @@
+{
+  "id": "rice-lattice",
+  "name": "Rice Lattice",
+  "version": "v001",
+  "family": "Warli-inspired graphic animation",
+  "tagline": "A white elbow moves barely a notch and the whole wall seems to answer.",
+  "tags": [
+    "India",
+    "Indian",
+    "Maharashtra",
+    "Warli",
+    "folk art",
+    "2D animation",
+    "geometry",
+    "ochre",
+    "triangles",
+    "white",
+    "silhouette",
+    "community",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Red earth",
+      "hex": "#863D1D"
+    },
+    {
+      "name": "Ochre wall",
+      "hex": "#AC620B"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#DA9523"
+    },
+    {
+      "name": "Pottery",
+      "hex": "#B73524"
+    },
+    {
+      "name": "Rice milk",
+      "hex": "#F7EED1"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#FFFEF9"
+    }
+  ],
+  "look": {
+    "line": "Paint solid white marks with a precise edge. Split a broad mark with one or two narrow cuts. Give the smallest scenery a much finer, combed texture.",
+    "shape": "Meet two triangular masses at their tips, add a disc on a short neck and bend the tapered limbs sharply. Keep the angles readable across a crowded frame.",
+    "colour": "Float rice white on a continuous burnt ochre ground. Hold this pair through changes of hour. Limit a story colour to one isolated shape.",
+    "space": "Set the action parallel to the picture plane. Stretch a low band of tiny repeated marks across the width, with open ground between the tall forms."
+  },
+  "motion": {
+    "performance": "Lock the waist and shoulder together. Unfold the elbow one notch, then tilt the tips of the fingers. Pass the gesture along a row of smaller figures.",
+    "camera": "Keep the wall square to the viewer. Move from a whole gathering to a detail by changing the scale of all the marks together.",
+    "timing": "Let the first silhouette settle. Make two distinct changes at the joint and allow time for the eye to travel along the row."
+  },
+  "avoid": [
+    "Foreshortened limbs",
+    "Shaded cylinders",
+    "Broad changes in the ground colour at night",
+    "Texture filling every gap"
+  ],
+  "test": "Does a change of elbow angle alone carry the gesture even when the head has no features?",
+  "suitable": "Communal stories, a counting song, a lesson passed from one generation to another.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends its pointed bill to a tiny red paper boat against an ochre field and a row of finely combed trees."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A tiny triangle of yellow marks the swinging white coat of a woman glancing back at a radiating street light."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A white drummer raises a mallet between two lanterns as a line of musicians follows a chevron path."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A white whale with three ochre throat lines meets a tiny lantern held up from a fishing boat under a white moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two comb-like white hands open a seeded loaf above a line of painted chevrons. Two curls of steam rise from the gap."
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "courtyard-measure",
+  "name": "Courtyard Measure",
+  "version": "v001",
+  "family": "Axial period cinematography",
+  "tagline": "A small shift of weight breaks the symmetry of a view built to keep everything in its place.",
+  "tags": [
+    "China",
+    "Chinese",
+    "live action",
+    "cinematography",
+    "period drama",
+    "symmetry",
+    "architecture",
+    "stillness",
+    "framing",
+    "formal",
+    "restrained",
+    "sepia",
+    "realism",
+    "tension",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#31201C"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#37322B"
+    },
+    {
+      "name": "Earth",
+      "hex": "#795744"
+    },
+    {
+      "name": "Limestone",
+      "hex": "#C9A987"
+    },
+    {
+      "name": "Cotton",
+      "hex": "#F3E4CD"
+    },
+    {
+      "name": "Cinnabar",
+      "hex": "#AA3D2C"
+    }
+  ],
+  "look": {
+    "line": "Hold fine texture across the worn surfaces of the set. Give a pale moving edge a clean dark neighbour. Let a softened fold register against the hard, straight surround.",
+    "shape": "Compose the setting from pairs of lines or repeating rectangles. Place an upright figure near the axis so the smallest bend breaks the pattern.",
+    "colour": "Use chalk, earthen brown, warm black and cotton white in soft light. Reserve a stronger red for one plane. For a change of mood, let that red become the source of light.",
+    "space": "Run two parallel edges towards a central point well above the base of the frame. Stage the action some distance short of it. Keep the distant geometry legible."
+  },
+  "motion": {
+    "performance": "Plant both feet on the centre line. Incline to one side to release a weight, let the fingers hang free and slowly bring the shoulders back over the feet.",
+    "camera": "Set the camera level and exactly square to the far plane. Hold the full depth through the action. In a nearer view, preserve the paired shapes at the sides.",
+    "timing": "Spend longer than expected on the bent pose. Let release happen in an instant and take a full breath to straighten."
+  },
+  "avoid": [
+    "Drifting off the axis",
+    "Blur that erases the rear plane",
+    "Bright accents in every corner",
+    "Tilting the camera to follow the body"
+  ],
+  "test": "Do the two sides remain so steady that the release of a small weight becomes the strongest event in the shot?",
+  "suitable": "Chamber dramas, oppressive rituals and the quiet decision to walk away.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends over a red paper boat between matching rows of stone steps, the whole scene mirrored in a long pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat glances back between rows of closed shutters on a wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a red sash leads the brass players between paired rows of dark pillars and warm lights."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises beyond two parallel piers and a fishing boat with a small red light."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in pale cuffs raise one half of a steaming loaf above a wooden table aligned with a distant doorway."
+    }
+  }
+}

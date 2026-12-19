@@ -1,0 +1,91 @@
+{
+  "id": "linen-procession",
+  "name": "Linen Procession",
+  "version": "v001",
+  "family": "Medieval embroidered frieze",
+  "tagline": "Long strides, tiny profiles and a continuous strip of bare cloth carry the story sideways.",
+  "tags": [
+    "embroidery",
+    "linen",
+    "frieze",
+    "wool",
+    "textile",
+    "medieval",
+    "historical",
+    "flat",
+    "profile",
+    "needlework",
+    "stitched",
+    "procession",
+    "lateral",
+    "scroll"
+  ],
+  "palette": [
+    {
+      "name": "Flax",
+      "hex": "#E9DDBB"
+    },
+    {
+      "name": "Madder",
+      "hex": "#963E33"
+    },
+    {
+      "name": "Woad",
+      "hex": "#315468"
+    },
+    {
+      "name": "Sage",
+      "hex": "#767244"
+    },
+    {
+      "name": "Weld",
+      "hex": "#C8A24C"
+    },
+    {
+      "name": "Dark wool",
+      "hex": "#32282B"
+    }
+  ],
+  "look": {
+    "line": "Let a single dark thread describe a profile against bare linen. Lay coloured threads parallel within each shape and catch them with occasional short stitches across the grain.",
+    "shape": "Draw limbs long enough to make each bent joint legible in side view. Place a frontal eye inside a profile and use a contrasting thread for the far limb.",
+    "colour": "Alternate madder, straw, sage and woad along the procession. Leave faces and intervals between gestures in the undyed ground colour, with only a few dark details.",
+    "space": "Anchor the action to one horizontal seam. A smaller form placed higher on the cloth reads as distant. Run a narrow line of much smaller motifs alongside the action."
+  },
+  "motion": {
+    "performance": "Open the stride from the hips like two blades. Plant one pointed foot on the seam and pivot the other leg forward. Keep the direction of the stitches fixed within each part.",
+    "camera": "Travel sideways along the cloth. Let one narrow upright pass the edge of the frame just as another enters, revealing successive events without turning into depth.",
+    "timing": "Give the walk a steady two-beat pace. Briefly hold an extended limb or pointing hand before the next cluster of figures arrives."
+  },
+  "avoid": [
+    "Stuffed three-dimensional figures",
+    "A perspective grid",
+    "Perfect machine stitches",
+    "Filling the whole ground with dense thread"
+  ],
+  "test": "Can the viewer tell near from far, and the leading foot from the trailing one, using just height and thread colour?",
+  "suitable": "Processions, journeys, playful histories and stories with several events along one path.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An ivory wool egret with a striped wing bends over a red paper boat on two wavy lines of blue thread."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "An embroidered woman strides along a rain-dark street in yellow, her profile turned back towards a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Stitched figures march across linen with their faces in profile and feet between two narrow borders."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Stitched blue waves sweep round a whale and a small boat with a pennant on a field of linen."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "On plain linen, embroidered hands in blue sleeves pull apart a loaf of straw-coloured thread above a row of tiny leaves."
+    }
+  }
+}

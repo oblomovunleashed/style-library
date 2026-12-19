@@ -1,0 +1,93 @@
+{
+  "id": "shadow-theatre",
+  "name": "Shadow Theatre",
+  "version": "v001",
+  "family": "Paper silhouettes",
+  "tagline": "A sliver of light between two black shapes carries the whole gesture.",
+  "tags": [
+    "silhouette",
+    "paper cut",
+    "cutout",
+    "shadow puppet",
+    "theatre",
+    "theater",
+    "backlit",
+    "ornate",
+    "lace",
+    "tinted",
+    "dramatic",
+    "folklore",
+    "fairytale",
+    "myth",
+    "gothic",
+    "black",
+    "magic"
+  ],
+  "palette": [
+    {
+      "name": "Lamp gold",
+      "hex": "#FFCB5C"
+    },
+    {
+      "name": "Amber",
+      "hex": "#F99B26"
+    },
+    {
+      "name": "Persimmon",
+      "hex": "#E8661E"
+    },
+    {
+      "name": "Ruby glass",
+      "hex": "#B81712"
+    },
+    {
+      "name": "Burnt umber",
+      "hex": "#441C0E"
+    },
+    {
+      "name": "Black paper",
+      "hex": "#170D08"
+    }
+  ],
+  "look": {
+    "line": "Cut the outer edge cleanly. Create inner lines by piercing the dark shape with a few narrow openings. Make every opening serve a glance, a joint or a material detail.",
+    "shape": "Turn the most expressive part into profile. Keep adjacent limbs separate. Make the contour distinctive enough to read as a solid black shape before adding any perforations.",
+    "colour": "Set opaque black against one luminous field of tinted light. Let a single translucent accent deepen where its layers overlap. Change the field with the mood.",
+    "space": "Frame a clear central stage with intricate cut shapes at the sides. Suggest depth through overlap and differences in scale. Keep bright gaps behind the moving outline."
+  },
+  "motion": {
+    "performance": "Build the gesture from a sequence of pivots. Lead with the largest joint, articulate the extremity last and hold the profile at its clearest angle.",
+    "camera": "Watch squarely from the audience. Move a flat foreground layer across the stage to reveal a new space. Keep the main pose in an open pool of light.",
+    "timing": "Separate the initial reach, the last small turn and the reply. Hold just before two edges touch, then open a gap again so the viewer can follow the release."
+  },
+  "avoid": [
+    "Grey modelling inside the silhouette",
+    "Merging two important profiles into one dark patch",
+    "Lacework behind the point of contact"
+  ],
+  "test": "If you remove every interior detail, can you still read the approach, the instant of contact and the release from the changing gap alone?",
+  "suitable": "Legends, ceremonial entrances, secret exchanges and theatrical transformations.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A black cut-paper egret inclines its bill towards a luminous red paper boat. Golden light shines through the wing and the irises framing the scene."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark cutout figure strides beneath an arch in amber rain. Light passes through the floral edge of her golden coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A parade in silhouette passes through glowing orange light and a packed crowd."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Slits of golden light trace a black paper whale’s throat. A fisher stands in silhouette on a boat framed by curling waves against an orange sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Slits of amber light trace black paper fingers against a glowing loaf. Silhouettes of bread shelves and a window flank the hands."
+    }
+  }
+}

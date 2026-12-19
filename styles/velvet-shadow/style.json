@@ -1,0 +1,90 @@
+{
+  "id": "velvet-shadow",
+  "name": "Velvet Shadow",
+  "version": "v001",
+  "family": "Angular noir in pastel and ink",
+  "tagline": "The edge of a shadow leaves a trail of short chalk marks across a sharply drawn cheek.",
+  "tags": [
+    "pastel",
+    "noir",
+    "cubist",
+    "dry brush",
+    "pencil",
+    "angular",
+    "urban",
+    "shadow",
+    "night",
+    "chiaroscuro",
+    "mystery",
+    "grain",
+    "hand drawn"
+  ],
+  "palette": [
+    {
+      "name": "Aubergine",
+      "hex": "#291833"
+    },
+    {
+      "name": "Blue slate",
+      "hex": "#373F72"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#17131E"
+    },
+    {
+      "name": "Peach",
+      "hex": "#F28F55"
+    },
+    {
+      "name": "Cream",
+      "hex": "#F0D6A4"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#387E7A"
+    }
+  ],
+  "look": {
+    "line": "Use a scratchy fine contour around the lit silhouette. Fill the shade solid and break the inner seam with a close row of quick pastel strokes. Keep the rest of the paper quiet.",
+    "shape": "Slip one corner of each familiar shape out of alignment. Cut a narrow wedge for an eye and offset the two sides of the face. Let the body hang in one long, relaxed curve.",
+    "colour": "Drop a plum shadow almost to black. Draw a short patch of pale apricot light across two adjoining forms so the angle of the light connects them.",
+    "space": "Lean a few uprights towards a figure, leaving one oblique gap for an entrance. Put the nearest vertical in silhouette and the next in a chalky middle value."
+  },
+  "motion": {
+    "performance": "Keep the lower body settled while one extremity reaches. Bring it back as the head swivels towards us. Maintain the direction of the light across the new face angle.",
+    "camera": "Watch the exchange from a fixed low position. Let the face move into the clear gap between two uprights for the reaction.",
+    "timing": "Take time over the approach, make contact briefly and give the sideways look the longest hold. Finish with one small change in the eyelids."
+  },
+  "avoid": [
+    "Pastel fuzz spread evenly across the image",
+    "Round symmetrical eyes",
+    "An outline of equal weight everywhere",
+    "Light that turns with the actor"
+  ],
+  "test": "When the head turns, does the rough seam cut across a different part of the face while the light source stays put?",
+  "suitable": "Night escapes, mischievous mysteries and intimate interiors where a small action betrays a secret.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret and red paper boat meet in a night canal beneath angular, chalk-edged shadows."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with a dark bob looks back from a yellow raincoat as a grainy shadow crosses her cheek."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "An angular drummer leads a purple procession past sharply sloping walls and balconies."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A fisher sits on the bow beneath a leaning mast. Peach pastel strokes trace the edge of a great purple whale’s brow and narrow eye across the dark water."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A shaft of apricot light catches angular fingers and a split loaf in deep plum shadow. Chalky crumbs fall towards the table."
+    }
+  }
+}

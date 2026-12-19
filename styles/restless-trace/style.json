@@ -1,0 +1,88 @@
+{
+  "id": "restless-trace",
+  "name": "Restless Trace",
+  "version": "v001",
+  "family": "Colour rotoscope",
+  "tagline": "The face barely moves, but the shapes of light on it keep changing.",
+  "tags": [
+    "rotoscope",
+    "live action",
+    "graphic realism",
+    "psychological",
+    "ink",
+    "posterisation",
+    "faceted colour",
+    "paranoia",
+    "urban",
+    "naturalistic",
+    "uneasy"
+  ],
+  "palette": [
+    {
+      "name": "Night",
+      "hex": "#171A22"
+    },
+    {
+      "name": "Denim",
+      "hex": "#384E68"
+    },
+    {
+      "name": "Khaki",
+      "hex": "#958565"
+    },
+    {
+      "name": "Flesh",
+      "hex": "#D59871"
+    },
+    {
+      "name": "Stone",
+      "hex": "#C5B6A1"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#2D5852"
+    }
+  ],
+  "look": {
+    "line": "Draw a broken black edge where the contrast is greatest. Cut the intermediate tones into irregular flat patches with their own shifting boundaries.",
+    "shape": "Respect the small unevenness of a real face, foreshortened shoulder and half-open mouth. Avoid regularising the anatomy into an icon.",
+    "colour": "Limit each surface to a few sampled-looking steps. Hold the darkest two values together and cut a small warm patch out of them to describe a turn.",
+    "space": "Stage the action through a real obstruction. Let a diagonal edge or partial reflection interrupt the view without concealing the most important expression."
+  },
+  "motion": {
+    "performance": "Start from an observed performance. Preserve tiny asymmetries of breath and gaze. Redraw the shapes of light as the face turns while keeping the bone structure steady.",
+    "camera": "Anchor the view to the room or vehicle. Allow the world behind the subject to move independently. Reframe the same gesture from a more detached distance for tension.",
+    "timing": "Keep the irregular spacing of an actual hesitation. Let the expression begin before the listener reacts. Leave the uncomfortable pause intact."
+  },
+  "avoid": [
+    "Even comic-book outlines",
+    "Smooth airbrushed gradients",
+    "Randomly boiling facial features",
+    "Exaggerated cartoon anticipation"
+  ],
+  "test": "With the sound off, can you see a change of mind before the whole head turns?",
+  "suitable": "A psychological drama, an unreliable witness or a documentary memory.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Under a concrete overpass, an egret leans towards a red paper boat. The reflections of blue girders and a rail split into angular patches on the canal."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with wet dark hair glances back towards a streetlamp. Her face and yellow coat appear in a shop window in broken bands of colour."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A sharply outlined drummer strides along a railing with a trumpet player at his shoulder."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A sailor looks through crossing ropes at a whale and a fishing boat. Irregular patches of blue, green and ochre pick out the whale’s jaw in moonlight."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Broken ink contours and irregular patches of colour describe two floury hands tearing a loaf above a chipped blue worktop."
+    }
+  }
+}

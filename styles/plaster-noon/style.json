@@ -1,0 +1,91 @@
+{
+  "id": "plaster-noon",
+  "name": "Plaster Noon",
+  "version": "v001",
+  "family": "White architectural maquette",
+  "tagline": "The thinnest grey shadow tells you where two white surfaces meet.",
+  "tags": [
+    "maquette",
+    "plaster",
+    "white",
+    "clay render",
+    "architectural",
+    "ambient occlusion",
+    "high key",
+    "contact shadow",
+    "relief",
+    "minimal",
+    "diffuse light",
+    "sculpture",
+    "model",
+    "3D"
+  ],
+  "palette": [
+    {
+      "name": "Pewter",
+      "hex": "#76777B"
+    },
+    {
+      "name": "Dove",
+      "hex": "#ACADB4"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#D1D1D5"
+    },
+    {
+      "name": "Plaster",
+      "hex": "#E4E3E2"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#F1F1F0"
+    },
+    {
+      "name": "Skylight",
+      "hex": "#FEFEFC"
+    }
+  ],
+  "look": {
+    "line": "Round a hard corner just enough for a narrow half-tone to appear. Define seams with the soft grey that gathers in recesses. Keep the exposed surface smooth and matte.",
+    "shape": "Build solid volumes with shallow relief. Cut enough depth under an overhang to cast its own shadow. Describe fine features with a tiny change of plane.",
+    "colour": "Give almost everything the same warm white surface. Use a large cool light from above. Keep the deepest grey inside a fold, between close surfaces or directly beneath a load.",
+    "space": "Repeat pale planes into the distance. Let their contrast fall away slowly, holding the clearest contact shadows in front. Keep a broad patch of even light behind the action."
+  },
+  "motion": {
+    "performance": "Bring two white surfaces together slowly. Let the shadow narrow and darken just before contact. Hold the weight there and release one edge first.",
+    "camera": "Start at a slight angle to the contact plane. Move sideways just far enough to reveal the gap and stop before the two surfaces meet.",
+    "timing": "Allow a longer approach than release. Give the darkest contact its own beat. Let the last change be the return of a sliver of light to the seam."
+  },
+  "avoid": [
+    "Black ink outlines",
+    "Uniform grey shading around every edge",
+    "Stone veining",
+    "Surfaces floating above their shadows"
+  ],
+  "test": "Can the viewer tell the instant of contact from the shadow alone, with all surface colour removed?",
+  "suitable": "Architectural studies, quiet ritual, sculpture brought to life and delicate movements of hands or tools.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white plaster egret reaches towards a red paper boat on a pale reflecting pool beneath white columns and terraces."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with sculpted grey hair turns in a bright yellow raincoat. A lamp shines along a wet white arcade."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A tiny turquoise tip marks the raised mallet in a procession cast in pale plaster."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A white plaster humpback lifts a fluted jaw above sculpted waves. A moonlit path runs between the whale and a small white trawler."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two white plaster hands hold a torn loaf beneath an arcade of pale arches. Soft shadows fill the grooves in the crust."
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "cloth-and-hinge",
+  "name": "Cloth and Hinge",
+  "version": "v001",
+  "family": "Carved puppets and draped fabric",
+  "tagline": "A painted form changes direction at once. The hanging cloth takes another beat to catch up.",
+  "tags": [
+    "Africa",
+    "African",
+    "Mali",
+    "Malian",
+    "Kirango",
+    "Bamana",
+    "puppetry",
+    "live performance",
+    "wood",
+    "textile",
+    "carving",
+    "folk theatre",
+    "physical movement",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Dark timber",
+      "hex": "#352020"
+    },
+    {
+      "name": "Chestnut",
+      "hex": "#73352A"
+    },
+    {
+      "name": "Cotton",
+      "hex": "#D2AD83"
+    },
+    {
+      "name": "Straw",
+      "hex": "#F0D8A5"
+    },
+    {
+      "name": "Mineral blue",
+      "hex": "#2B5189"
+    },
+    {
+      "name": "Yellow ochre",
+      "hex": "#EDAF34"
+    }
+  ],
+  "look": {
+    "line": "Use broad planes of painted wood with a fine pale edge. Split a clean join with a small pin and leave rough fibres loose against the hard surface.",
+    "shape": "Set a firm projecting volume above a much larger soft hanging form. Give the rigid part a simple rounded end and the fabric beneath a few deep vertical folds.",
+    "colour": "Concentrate blue and ochre on the moving, solid piece. Below it alternate bands of dark chestnut and raw cotton. Use very small white marks to describe the turn.",
+    "space": "Frame from slightly below so the hard shape clears the top of the softer one. Keep the lower support out of sight. Allow a near silhouette to pass briefly across."
+  },
+  "motion": {
+    "performance": "Pivot the hard part on a single joint. Keep it rigid while the larger cloth shifts its weight. Let the loose fringe swing through centre once more.",
+    "camera": "Observe from among the audience with a level sideways move. Reframe after the tilt to show the delayed response below it.",
+    "timing": "Make the turn short, the transfer of weight slower and the settling swing slower still."
+  },
+  "avoid": [
+    "Stretching a rigid part like rubber",
+    "Perfectly still skirts under moving pieces",
+    "Invented ceremonial markings",
+    "A polished plastic finish"
+  ],
+  "test": "Can the viewer tell which part is supported, which part turns and which part hangs freely?",
+  "suitable": "A travelling puppet show, a comic argument between objects or a story performed by hand.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white wooden egret bends its hinged neck towards a red paper boat on a sea of blue fabric."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A carved woman in a yellow coat turns her jointed head towards a stage lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A wooden drummer lifts a stick above striped cloth before a line of carved musicians."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A tiny lantern boat meets a painted wooden whale on rolling folds of blue cloth."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Jointed puppet hands part a wooden loaf with pale fibres suggesting steam."
+    }
+  }
+}

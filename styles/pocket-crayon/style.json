@@ -1,0 +1,89 @@
+{
+  "id": "pocket-crayon",
+  "name": "Pocket Crayon",
+  "version": "v001",
+  "family": "Crayon and pencil animation",
+  "tagline": "A white field, a handful of marks and one tiny gesture make a whole world.",
+  "tags": [
+    "naive",
+    "crayon",
+    "coloured pencil",
+    "paper",
+    "spare",
+    "negative space",
+    "whimsy",
+    "scale",
+    "childlike",
+    "weightless",
+    "pattern",
+    "playful"
+  ],
+  "palette": [
+    {
+      "name": "Chalk",
+      "hex": "#FDFBF3"
+    },
+    {
+      "name": "Pool",
+      "hex": "#7EDAD9"
+    },
+    {
+      "name": "Mulberry",
+      "hex": "#432F48"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#E45344"
+    },
+    {
+      "name": "Meadow",
+      "hex": "#81B664"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#EBAF3F"
+    }
+  ],
+  "look": {
+    "line": "Keep the pencil trail so fine that a crayon stroke can interrupt it. Let a few stray marks escape the area they colour.",
+    "shape": "Balance a circle or strip of pattern on two threadlike supports. Choose one cumbersome mass, large enough to make a slight tilt count.",
+    "colour": "Leave large stretches of the page white. Rub colour into a single broad band, then break it with tiny, widely spaced accents.",
+    "space": "Give a small group one shared baseline. Use the same mark once in open space and many times in formation when the scale changes."
+  },
+  "motion": {
+    "performance": "Lean the whole figure into the weight. Let the heavy end teeter on one corner before it drops flat and the thin supports straighten.",
+    "camera": "Watch from the side with room above the action. Cut close only when a hand or edge is about to conceal a detail.",
+    "timing": "Leave a small pause at the point of balance. Drop quickly onto the next edge. Repeat that timing in a crowd with a slight offset."
+  },
+  "avoid": [
+    "Uniform vector edges",
+    "A fully coloured ground",
+    "Detail at every scale",
+    "A bounce on every beat"
+  ],
+  "test": "Can a tiny wobble of the largest shape tell us who is doing the work?",
+  "suitable": "A childhood recollection, a musical journey or a wordless story of one person among many.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends a looping neck towards a red paper boat between crayon ripples. Tiny lollipop flowers dot the edge of a scumbled turquoise sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow triangular coat hurries along a wet street on sketched legs. An orange lamp leans over her as she glances back."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A scribbled band bursts from a plum-coloured tunnel into a flood of white paper."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A purple crayon whale rises from turquoise scribbles toward a figure in a red fishing boat. A yellow moon hangs above the boat’s lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "In loose crayon strokes, two hands break a golden loaf over a turquoise table. Orange crumbs fall through the gap."
+    }
+  }
+}

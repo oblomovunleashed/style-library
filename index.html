@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Style Library</title>
+  <link rel="icon" href="gallery/boat.svg">
+  <link rel="stylesheet" href="gallery/gallery.css">
+  <script defer src="gallery/data.js"></script>
+  <script defer src="gallery/gallery.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="wordmark" href="index.html"><img src="gallery/boat.svg" alt="" width="43" height="31">Style Library</a>
+      <nav aria-label="Library tools">
+        <button id="guide">Agent guide <span aria-hidden="true">↗</span></button>
+        <button id="compare" class="pill"><svg width="17" height="16" viewBox="0 0 17 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 2h6v12H1zM10 2h6v12h-6z"/></svg>Compare<span id="count"></span></button>
+      </nav>
+    </header>
+    <main>
+      <div class="intro">
+        <div><h1>One scene, <em id="ways">200 ways.</em></h1>
+        <p>Follow the same five scenes through <span id="size">1,000</span> original illustrations.</p></div>
+        <label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+          <input type="search" id="query" aria-label="Search styles" placeholder="Search styles, moods, materials" autocomplete="off">
+        </label>
+      </div>
+      <div class="toolbar">
+        <div id="scenes" role="group" aria-label="Study"></div>
+        <div class="filters">
+          <select id="medium" aria-label="Filter by medium"><option value="">All media</option></select>
+          <select id="sort" aria-label="Order"><option value="curated">Curated</option><option value="az">A to Z</option></select>
+        </div>
+      </div>
+      <div class="results" hidden><span id="results"></span><button id="clear" class="link">Clear filters</button></div>
+      <div id="grid" aria-label="Styles"></div>
+      <noscript>Open <a href="CATALOG.md">the illustrated catalogue</a> or enable JavaScript to use the interactive gallery.</noscript>
+    </main>
+    <footer><span id="summary"></span><a href="#top">Back to top ↑</a></footer>
+  </div>
+  <dialog id="panel" aria-labelledby="modalName">
+    <div class="bar">
+      <span class="overline" id="modalName"></span>
+      <nav aria-label="Detail controls">
+        <div id="arrows"><button aria-label="Previous style" id="prev">←</button><button aria-label="Next style" id="next">→</button></div>
+        <button id="close" aria-label="Close">×</button>
+      </nav>
+    </div>
+    <div id="inside"></div>
+    <span id="feedback" role="status"></span>
+  </dialog>
+  <div class="tray" hidden><div id="picked"></div><button id="review">Compare</button><button aria-label="Clear selection" id="unpick">×</button></div>
+  <span class="sr" role="status" id="announce"></span>
+</body>
+</html>

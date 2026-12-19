@@ -1,0 +1,90 @@
+{
+  "id": "ember-profile",
+  "name": "Ember Profile",
+  "version": "v001",
+  "family": "Flat colour against mottled earth",
+  "tagline": "A dark profile lifts out of an ochre wash with a single bright mark at the eye.",
+  "tags": [
+    "earth",
+    "ochre",
+    "profile",
+    "flat colour",
+    "cel",
+    "silhouette",
+    "stipple",
+    "vermilion",
+    "beads",
+    "gold",
+    "rhythmic",
+    "fable",
+    "warm"
+  ],
+  "palette": [
+    {
+      "name": "Burnt clay",
+      "hex": "#B6543B"
+    },
+    {
+      "name": "Sienna",
+      "hex": "#E88945"
+    },
+    {
+      "name": "Palm black",
+      "hex": "#211918"
+    },
+    {
+      "name": "Cacao",
+      "hex": "#53312E"
+    },
+    {
+      "name": "Straw",
+      "hex": "#F2D982"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#57AEB8"
+    }
+  ],
+  "look": {
+    "line": "Separate a clean inked profile from a broad field of speckled paint. Use only a few short interior lines, giving the smallest bright mark a precise place beside a dark edge.",
+    "shape": "Find the most expressive angle of the contour before drawing the features. Carry a short row of repeated dots or small discs along one significant curve.",
+    "colour": "Build the backdrop from burnt clay, orange and a deep brown. Lay pure flat colours over it. A straw or turquoise accent should be small enough to register like a glint.",
+    "space": "Divide the setting into two fields with a level seam. Place the darkest mass across the line and leave a large area of lighter mottled paint around the part that will rise."
+  },
+  "motion": {
+    "performance": "Start with a compressed pose. Lift the face clear of the seam while the shoulders stay low. Turn just enough to expose the bright eye, then let the chest catch up.",
+    "camera": "Hold a side view at the height of the dividing line. Allow the leading edge of the profile to travel from the dark area into the lighter field without reframing.",
+    "timing": "Give the low pose a breath of stillness, raise the profile in a continuous arc and finish with one brief change of gaze."
+  },
+  "avoid": [
+    "Speckle applied to the moving figure",
+    "Bright marks scattered across every contour",
+    "A cluttered horizon",
+    "Rounded lighting on every surface"
+  ],
+  "test": "Can a small lift of the head change a nearly solid dark shape into an unmistakable expression?",
+  "suitable": "Fables, quiet discoveries, formal portraits and confrontations staged against broad expanses of colour.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a turquoise eye stripe touches a red paper boat against an ochre sky and dark water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat glances at a streetlamp, her dark profile clear against a burnt-orange sky."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "An ochre street frames a drummer and two horn players in profile between two dark spectators."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark whale raises its jaw towards a golden moon above an open skiff against an orange sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Flat red-brown hands tear open golden bread. A curve of pale dots follows the crust against a mottled orange background."
+    }
+  }
+}

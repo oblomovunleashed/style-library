@@ -1,0 +1,90 @@
+{
+  "id": "scratch-beat",
+  "name": "Scratch Beat",
+  "version": "v001",
+  "family": "Direct-on-film scratching",
+  "tagline": "A few white scratches strike together, scatter and leave a beat of black.",
+  "tags": [
+    "scratch film",
+    "direct animation",
+    "experimental",
+    "abstract",
+    "high contrast",
+    "negative space",
+    "rhythm",
+    "percussion",
+    "flicker",
+    "graphic",
+    "energetic",
+    "sparse",
+    "monochrome"
+  ],
+  "palette": [
+    {
+      "name": "Film black",
+      "hex": "#050609"
+    },
+    {
+      "name": "Night",
+      "hex": "#14181B"
+    },
+    {
+      "name": "Slate",
+      "hex": "#39434C"
+    },
+    {
+      "name": "Cold flare",
+      "hex": "#BBCCD8"
+    },
+    {
+      "name": "White light",
+      "hex": "#FAF8EF"
+    },
+    {
+      "name": "Tint",
+      "hex": "#D71D20"
+    }
+  ],
+  "look": {
+    "line": "Incise bright marks into near black. Vary pressure from hairline to gouge in a single stroke. Keep the burrs where direction changes.",
+    "shape": "Choose two or three decisive joints or changes of angle. Let gaps do the rest of the drawing. Contrast a cluster of short cuts with one long arc.",
+    "colour": "Work primarily in white light and dense black. A single hand-tinted area can carry the focal accent. Keep middle values to the edges of the cuts.",
+    "space": "Leave most of the picture empty. Establish an interval with a few parallel strokes and break it with an oblique gesture."
+  },
+  "motion": {
+    "performance": "Compress the marks towards a common point, strike across the pattern and let the fragments spring apart. Reassemble only the few marks needed for the next pose.",
+    "camera": "Lock the frame. Make depth by widening the gap between marks or letting a cut run off the edge.",
+    "timing": "Alternate an even pulse with a quick irregular cluster. Insert a brief dark rest before the next shape resolves. Keep each change legible without rapid full-field flashes."
+  },
+  "avoid": [
+    "A continuous polished light tube",
+    "A complete descriptive outline",
+    "Uniform scratches covering the frame",
+    "A smooth dissolve between gestures"
+  ],
+  "test": "Does a single diagonal break the beat of the parallel marks, then disappear long enough to make its return count?",
+  "suitable": "Percussive passages, a sudden fright, title interludes or a leap between two ideas.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret made of broken white scratches reaches across a black field towards a folded red paper boat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A few white cuts pick out a turning profile, a streetlight and a splash. A jagged wedge of yellow carries the running figure."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A scratched silver arc runs across the black sky over a drummer in a dark jacket."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Bright scratches in black film describe a low arching back, a single eye and a pleated jaw. A fishing boat crosses the moon’s reflection beside the whale."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "White scratches pick out the fingers and soft strands inside a red loaf. Steam twists into a shaft of light against a black field."
+    }
+  }
+}

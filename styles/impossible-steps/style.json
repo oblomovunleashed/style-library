@@ -1,0 +1,93 @@
+{
+  "id": "impossible-steps",
+  "name": "Impossible Steps",
+  "version": "v001",
+  "family": "Isometric architecture",
+  "tagline": "Two faraway edges touch. A tiny figure tests the crossing.",
+  "tags": [
+    "isometric",
+    "orthographic",
+    "architecture",
+    "impossible geometry",
+    "optical illusion",
+    "perspective",
+    "geometric",
+    "precise",
+    "miniature",
+    "pastel",
+    "quiet",
+    "sparse",
+    "puzzle",
+    "dreamlike",
+    "mechanical",
+    "rotation",
+    "slow"
+  ],
+  "palette": [
+    {
+      "name": "Lagoon",
+      "hex": "#16566C"
+    },
+    {
+      "name": "Tide",
+      "hex": "#73D4CC"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#FFF8DD"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#F4B080"
+    },
+    {
+      "name": "Lavender",
+      "hex": "#9F98D9"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#333472"
+    }
+  ],
+  "look": {
+    "line": "Meet two solid colours along a clean edge. Leave tiny notches in the rim to show scale and cast a soft spot of shadow at each point of contact.",
+    "shape": "Fit long narrow strips and generous arches together. Repeat a single width across the adjoining paths. Give the small figure one unmistakable tilt or angle.",
+    "colour": "Give the top planes the palest tint. Choose a warm face for one side and a cool one for the other. Let a single deeper colour fill the space between them.",
+    "space": "Look down on two families of parallel diagonals. Bring a far edge flush with a near one so that two different heights appear to share a landing. Leave open space around the join."
+  },
+  "motion": {
+    "performance": "Let the figure stop just short of the gap. Turn one section as a rigid piece, carrying any weight on it. Let the figure take a small first step across the seam.",
+    "camera": "Lock the high isometric view while the edges meet. Keep both ends of the crossing and a piece of the fixed structure in frame.",
+    "timing": "Give the viewer time to find the gap. Turn smoothly, settle exactly on the new alignment and wait a beat before the first step."
+  },
+  "avoid": [
+    "Converging edges that expose the trick",
+    "Busy surface detail at the join",
+    "A camera orbit during the turn"
+  ],
+  "test": "Can the viewer see a gap become a path and follow the first step across it from one fixed angle?",
+  "suitable": "A small discovery, an architectural fantasy or a puzzle solved in silence.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends towards a red paper boat in a turquoise canal. The peach aqueduct loops back on itself above a narrow waterfall."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat looks back towards a streetlamp on a lavender path that crosses itself high above an indigo void."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Three musicians march along a pale elevated walkway between repeating arches."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale blows beside a lit boat inside a maze of stepped aqueducts."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two angular hands break a loaf built like a colosseum. Tiny arched bridges span the gap between the halves."
+    }
+  }
+}

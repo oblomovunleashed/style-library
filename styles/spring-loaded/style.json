@@ -1,0 +1,92 @@
+{
+  "id": "spring-loaded",
+  "name": "Spring Loaded",
+  "version": "v001",
+  "family": "Stylised 3D action comedy",
+  "tagline": "Soft round forms coil into a tight diagonal before the whole pose opens up.",
+  "tags": [
+    "Africa",
+    "African",
+    "Zambia",
+    "Zambian",
+    "South Africa",
+    "Lusaka",
+    "3D animation",
+    "CG",
+    "cartoon",
+    "action",
+    "comedy",
+    "colourful",
+    "perspective",
+    "kinetic",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Plum shade",
+      "hex": "#382E4A"
+    },
+    {
+      "name": "Teal",
+      "hex": "#29B8B8"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#619CE1"
+    },
+    {
+      "name": "Guava cream",
+      "hex": "#FFAC76"
+    },
+    {
+      "name": "Sunlit curb",
+      "hex": "#FFDA5B"
+    },
+    {
+      "name": "Berry",
+      "hex": "#D53160"
+    }
+  ],
+  "look": {
+    "line": "Keep the silhouette smooth. Put fine weave, a narrow seam or a bevel within one coloured plane so it catches the light on the turn.",
+    "shape": "Build the centre from compact wedges and soft rounded volumes. Enlarge a near joint with perspective and plant a small opposing shape in the distance.",
+    "colour": "Pair turquoise and warm peach with one hit of berry or yellow. Let a narrow stripe of strong colour wrap around the turn of a surface.",
+    "space": "Tilt the ground slightly. Stage the largest shape close to a wide lens with an open triangle of floor behind it. Give the background rounded corners and a few clear props."
+  },
+  "motion": {
+    "performance": "Draw one elbow towards the chest as the shoulders tip. Reopen the arm across the frame on a smile or a change in direction.",
+    "camera": "Put the camera just below the joint that will lead. Allow a small roll into the next pose, then stop in time to read its silhouette.",
+    "timing": "Compress, pop open and hold. On the release let a trailing edge overtake the body briefly."
+  },
+  "avoid": [
+    "Weightless action with both feet adrift",
+    "Dull lighting that merges the planes",
+    "Hard black cartoon outlines",
+    "A shake on every accent"
+  ],
+  "test": "Can the turn be read in the shape of the whole pose with the facial expression covered?",
+  "suitable": "Fast comedy, an unlikely rescue, an energetic explanation with a physical reveal.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A round-bodied egret coils its neck above a red paper boat in a bright turquoise pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow jacket turns as her bag flies out behind her against turquoise buildings."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A big coloured drum projects towards the camera, with a bright horn behind."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge blue whale arches above a fisherwoman and a lantern in a little coral boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Rounded fingers squeeze a golden loaf, with a colourful cuff behind the crust."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "polar-satin",
+  "name": "Polar Satin",
+  "version": "v001",
+  "family": "Rounded 3D silhouettes under the aurora",
+  "tagline": "A row of pale shoulders goes still as a ribbon of colour moves across the sky.",
+  "tags": [
+    "Christmas",
+    "3D animation",
+    "digital",
+    "arctic",
+    "aurora",
+    "northern lights",
+    "ice",
+    "snow",
+    "satin",
+    "spare",
+    "rounded",
+    "wonder",
+    "soft shadows",
+    "night",
+    "chorus",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Polar night",
+      "hex": "#071133"
+    },
+    {
+      "name": "Deep blue",
+      "hex": "#223D6B"
+    },
+    {
+      "name": "Snow shade",
+      "hex": "#7193B6"
+    },
+    {
+      "name": "Ice pearl",
+      "hex": "#EAF5FF"
+    },
+    {
+      "name": "Northern mint",
+      "hex": "#90DECD"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#F1AC91"
+    }
+  ],
+  "look": {
+    "line": "Draw a continuous pale rim along the lit edge. Model the opposite side with a broad blue half-tone that darkens gently towards the point of contact.",
+    "shape": "Build a silhouette from just a few unequal, rounded masses. Put a tiny dark feature near one end to tell the viewer which way it faces. In a group, stagger the heights into a scalloped edge.",
+    "colour": "Keep the lower forms close to pearl and blue. Above them, stretch mint and blush into a soft strip against indigo. Let a little of its colour reach the surfaces below.",
+    "space": "Give the subject a low, broad base with plenty of empty air above. Bring the nearest pale shape just across its neighbour. Let a continuous sweep of light travel through the space overhead."
+  },
+  "motion": {
+    "performance": "One figure lifts its head above the group. A neighbour shifts to make room. As the last figure settles, let the light keep sweeping over their still silhouettes.",
+    "camera": "Open wide from just below shoulder height. Hold the horizon still as the eye travels up, then reverse to see several faces looking in the same direction.",
+    "timing": "Stagger small changes of posture by a fraction of a beat. Give the last movement of light a much longer, unbroken phrase."
+  },
+  "avoid": [
+    "Individual hairs outlined against the sky",
+    "Busy scenery at eye level",
+    "Bright stripes with hard edges",
+    "Every posture changing at once"
+  ],
+  "test": "After the last head settles, can the moving light sustain the shot on its own?",
+  "suitable": "A shared Christmas surprise, a gentle crowd scene, the quiet after a long journey and stories set under a very large sky.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret watches a folded red boat and its reflection in an icy inlet beneath green and pink northern lights."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a bright yellow raincoat looks up at the aurora beside a glowing lamp wreathed in fir."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer and brass band in rounded white uniforms march past star-topped firs beneath ribbons of coloured light."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue whale faces a red-hatted passenger in a tiny lantern boat carrying a lit tree under the northern lights."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in snowflake-patterned cuffs tear a steaming roll by a silver bell at a window overlooking a polar inlet."
+    }
+  }
+}

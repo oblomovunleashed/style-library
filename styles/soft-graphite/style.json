@@ -1,0 +1,93 @@
+{
+  "id": "soft-graphite",
+  "name": "Soft Graphite",
+  "version": "v001",
+  "family": "Coloured pencil",
+  "tagline": "A soft pencil catches the light. A careful step becomes a glide.",
+  "tags": [
+    "pencil",
+    "colored pencil",
+    "graphite",
+    "crayon",
+    "pastel",
+    "hatching",
+    "paper grain",
+    "soft",
+    "warm",
+    "nostalgic",
+    "cosy",
+    "winter",
+    "gentle",
+    "dreamy",
+    "gliding",
+    "hand-drawn",
+    "tender"
+  ],
+  "palette": [
+    {
+      "name": "Chalk",
+      "hex": "#F6EADB"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#EDB781"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#AD99A0"
+    },
+    {
+      "name": "Twilight",
+      "hex": "#777FA6"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#434867"
+    },
+    {
+      "name": "Brick",
+      "hex": "#C34738"
+    }
+  ],
+  "look": {
+    "line": "Use a soft graphite boundary with a little give. Build tone from coloured strokes that follow the form. Leave flecks of paper between marks, especially in the half-light.",
+    "shape": "Round the large volumes. Keep the face or focal mark economical. Describe weight with a bend, a point of support and a little compression where forms meet.",
+    "colour": "Layer indigo and muted violet in the shade. Rub warm apricot into the lit side. Keep a little light in even the darkest pencil work.",
+    "space": "Hatch the near surface along its plane, the subject around its volume and the far distance in quieter, broader bands. Place small warm lights deep in the picture."
+  },
+  "motion": {
+    "performance": "Let a glance and slight tilt precede the shift of weight. Build from measured steps into one smooth floating arc. Keep the initial effort visible in the release.",
+    "camera": "Start close enough to catch a small expression. Ease alongside the movement as it gathers speed, letting texture in the background slip past.",
+    "timing": "Give each contact a distinct beat, then lengthen the gap between contacts until the motion feels weightless. Carry one soft detail past the rest."
+  },
+  "avoid": [
+    "A hard black rim around soft shapes",
+    "Identical pencil noise over every surface",
+    "Flickering texture that competes with the gesture"
+  ],
+  "test": "Can you feel the instant the movement becomes lighter while the pencil grain stays attached to the turning forms?",
+  "suitable": "First discoveries, winter memories, quiet companionship and small moments of magic.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret lifts a foot beside a scarlet paper boat on a pencil-shaded violet river. Distant windows cast warm reflections."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Violet pencil strokes describe the rain behind a woman in a warm yellow coat, her cheek catching the glow of a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Soft violet shadows stretch across the street behind a brass band in pencil."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Mauve and indigo pencil strokes follow a whale’s rounded head and the rolling sea. An apricot moon lights a fisher sitting in a little boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Apricot and violet pencil strokes curve around fingers and the torn loaf they hold. A warm patch of light falls across the crumbs."
+    }
+  }
+}

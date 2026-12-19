@@ -1,0 +1,90 @@
+{
+  "id": "sun-ghosts",
+  "name": "Sun Ghosts",
+  "version": "v001",
+  "family": "Cyanotype contact animation",
+  "tagline": "A sharp white silhouette holds its ground while the blue emulsion churns behind it.",
+  "tags": [
+    "cyanotype",
+    "contact print",
+    "sun print",
+    "photogram",
+    "experimental",
+    "printmaking",
+    "blue",
+    "negative",
+    "cutout",
+    "texture",
+    "ghostly",
+    "botanical",
+    "indigo"
+  ],
+  "palette": [
+    {
+      "name": "Prussian",
+      "hex": "#112957"
+    },
+    {
+      "name": "Exposure",
+      "hex": "#215384"
+    },
+    {
+      "name": "Cyan",
+      "hex": "#5799B3"
+    },
+    {
+      "name": "Mist",
+      "hex": "#A7CCD3"
+    },
+    {
+      "name": "Unexposed",
+      "hex": "#F5F1E5"
+    },
+    {
+      "name": "Midnight",
+      "hex": "#101932"
+    }
+  ],
+  "look": {
+    "line": "Keep the contact edge crisp where a shape lies flat. Soften it into a pale second contour wherever the material lifts away from the paper.",
+    "shape": "Reserve solid paper-white pieces for the action. Counter the plain shapes with clouds of fine bubbles, lace or translucent impressions in the exposed field.",
+    "colour": "Work through pale cyan to dense Prussian blue. Let the white paper show through small pinholes and uneven patches of emulsion. Hand-tint just one detail if a cue needs colour.",
+    "space": "Layer broad translucent exposures under a single sharp foreground silhouette. Give each moving joint room to clear the mottled shapes behind it."
+  },
+  "motion": {
+    "performance": "Hold the main white mass steady for a moment while the limbs change angle. Let the exposed field behind it break into fresher, denser patterns independently of the gesture.",
+    "camera": "Hold a frontal view of the print. Keep one point of the figure in register even when the blue layer changes completely underneath.",
+    "timing": "Make the main poses slow enough to read. Let the surface flash through several exposures during a single pose, then go dark for one clear accent."
+  },
+  "avoid": [
+    "Uniform blue tint on a colour photograph",
+    "Hard outlines around every pale shape",
+    "Random camera shake",
+    "Surface texture that obscures a joint"
+  ],
+  "test": "Does the silhouette remain readable through a rapid shift from pale bubbling blue to a dark, almost blank exposure?",
+  "suitable": "Dreams, botanical memories, underwater journeys and tales of a solitary figure crossing an unstable world.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "The white contact silhouette of an egret bends above a tiny red boat against mottled deep blue."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A hand-tinted yellow coat stands out against a blue contact print as the traveller turns back towards a white lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "White silhouettes of the band stand out against the rich blue of a cyanotype print."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A white whale and lacy bubbles emerge from the deep blue of a cyanotype. The whale’s long flipper shows through the water opposite a silhouetted fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two pale hands pull a loaf apart against a mottled Prussian blue field. Steam, bubbles and an impression of a wheat stalk surround the crust."
+    }
+  }
+}

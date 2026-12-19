@@ -1,0 +1,90 @@
+{
+  "id": "pulled-tight",
+  "name": "Pulled Tight",
+  "version": "v001",
+  "family": "Nail and string relief",
+  "tagline": "Straight threads make a curve where dozens of taut lines cross between pins.",
+  "tags": [
+    "string art",
+    "nails",
+    "pins",
+    "thread",
+    "relief",
+    "geometric",
+    "curves",
+    "fan",
+    "shadow",
+    "craft",
+    "analogue",
+    "precision",
+    "sculptural"
+  ],
+  "palette": [
+    {
+      "name": "Charcoal",
+      "hex": "#191C23"
+    },
+    {
+      "name": "Linen",
+      "hex": "#ECE1CA"
+    },
+    {
+      "name": "Steel",
+      "hex": "#95A6BB"
+    },
+    {
+      "name": "Cerulean",
+      "hex": "#4C96BD"
+    },
+    {
+      "name": "Navy",
+      "hex": "#20435C"
+    },
+    {
+      "name": "Silver",
+      "hex": "#DEDFE7"
+    }
+  ],
+  "look": {
+    "line": "Each straight strand travels between two metal pins. Advance its end by one pin at a time to build a curve from the crossings. Keep glints on the nail heads small.",
+    "shape": "Shape a volume with fans of thread. Use a single shared point for the narrow end, a long arc of pins for the broad end and an open gap to divide adjacent parts.",
+    "colour": "Pack ivory strands closely for a bright plane. Let dark wood show through the widely spaced blue shadows. Cross colours to create an intermediate value.",
+    "space": "Aim almost squarely at the board and use a low side light. Fine cast shadows separate the thread from the backing. Reserve a broad area of untouched board."
+  },
+  "motion": {
+    "performance": "Keep the pins fixed. Transfer one end of a strand to the next pin, then move its neighbours in order. Change the apparent bend by crowding the crossings towards one end of the fan.",
+    "camera": "Look along the row of pins for the opening detail, then settle almost head-on so the curved shape emerges from the straight strands.",
+    "timing": "Begin with one isolated line. Add threads in quick succession, slow at the most crowded point and hold long enough for the new contour to register."
+  },
+  "avoid": [
+    "Curved or slack strands between pins",
+    "Unanchored thread ends",
+    "Embroidery running through cloth",
+    "Glowing lines with no cast shadow"
+  ],
+  "test": "Can a curve move across the surface while every pin stays put and each individual thread remains straight?",
+  "suitable": "Geometric transformations, precise demonstrations of force, visual music and portraits that emerge from simple construction.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Fans of white thread describe a curved egret above a red boat and fine lines of teal water on a dark board."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A sweeping fan of yellow thread makes the traveller’s coat. Silver pins catch the light along her upturned face."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Fine threads stretch between pins to form a drum and a gold horn against dark board."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Fans of blue and white thread stretched between metal pins form a whale, a round moon and rolling waves. One golden light glows on a fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fans of thread stretched between tiny pins form hands and a golden crust on dark wood. A few white strands bridge the split."
+    }
+  }
+}

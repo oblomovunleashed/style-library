@@ -1,0 +1,92 @@
+{
+  "id": "one-stroke",
+  "name": "One Stroke",
+  "version": "v001",
+  "family": "Continuous line animation",
+  "tagline": "The ground bends, takes a breath and stands up. One more bend changes its mind.",
+  "tags": [
+    "line drawing",
+    "continuous line",
+    "single stroke",
+    "white outline",
+    "flat colour",
+    "contour",
+    "minimal",
+    "graphic",
+    "pantomime",
+    "comedy",
+    "elastic",
+    "negative space",
+    "playful",
+    "side view",
+    "gesture",
+    "spare"
+  ],
+  "palette": [
+    {
+      "name": "Chalk",
+      "hex": "#F9FCF0"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#1731B2"
+    },
+    {
+      "name": "Marine",
+      "hex": "#141D68"
+    },
+    {
+      "name": "Fern",
+      "hex": "#538B59"
+    },
+    {
+      "name": "Signal",
+      "hex": "#FA3A2D"
+    },
+    {
+      "name": "Canary",
+      "hex": "#FFCF2B"
+    }
+  ],
+  "look": {
+    "line": "Run a pale stroke across the frame. Turn it upwards where it meets the subject, trace the whole profile and return it to the same level. Keep the weight steady through every turn.",
+    "shape": "Describe the attitude with one long arc and one pointed bend. A tiny notch can do the work of a mouth or a hand. Leave the interior clear so the outer edge carries the performance.",
+    "colour": "Choose a single solid field behind the pale line. To mark a change of mood, switch the entire field at once. One short stretch of contrasting colour can pick out a point of interest.",
+    "space": "Set the action on a low horizontal line with generous clear space above. Let the audience see the length of ground ahead of the figure and the exact point where the two join."
+  },
+  "motion": {
+    "performance": "Fasten one end of the outline to the ground. Fold the upper part down tight, then stretch the same contour out to its fullest reach. Let a single bend keep talking after the rest stops.",
+    "camera": "Hold a level side view through the gesture. When following a long move, slide the background line through the picture at a constant height.",
+    "timing": "Let the first pose settle. Move quickly between a tight knot of curves and an open shape. Follow with one late twitch at the outermost tip."
+  },
+  "avoid": [
+    "Filling every enclosed shape",
+    "Floating the subject above its supporting line",
+    "Describing a reaction with extra symbols and marks"
+  ],
+  "test": "Can you trace a path along the ground, around the entire gesture and back to the same level?",
+  "suitable": "A wordless argument, a visual riddle or a playful explanation that turns one idea into another.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white line rises from the water to outline an egret against deep blue. Its beak meets the tip of a tiny red paper boat beside a single curl of water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow outline coat strides along a white line, glancing back at a curved streetlamp. Three strokes of rain and a small puddle stand out against deep blue."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A fine pale line links the lanterns and the marching band against midnight blue."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A fine pale line draws a whale, a tiny fishing vessel and a looping moon against deep navy."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A fine white outline on cobalt blue traces two hands breaking bread. Two yellow arcs highlight the crust."
+    }
+  }
+}

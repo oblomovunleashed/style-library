@@ -1,0 +1,95 @@
+{
+  "id": "blue-hush",
+  "name": "Blue Hush",
+  "version": "v001",
+  "family": "Quiet, low-key 3D animation",
+  "tagline": "A single warm reflection stays behind as a small face turns out of shadow.",
+  "tags": [
+    "Christmas",
+    "digital",
+    "3D animation",
+    "family film",
+    "tender",
+    "quiet",
+    "night",
+    "intimate",
+    "fog",
+    "wintry",
+    "candlelight",
+    "blue hour",
+    "restrained",
+    "wistful",
+    "large eyes",
+    "soft shadows",
+    "subtle acting",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Blue black",
+      "hex": "#0C1528"
+    },
+    {
+      "name": "Slate",
+      "hex": "#263750"
+    },
+    {
+      "name": "Evening",
+      "hex": "#485E7E"
+    },
+    {
+      "name": "Thistle",
+      "hex": "#87869A"
+    },
+    {
+      "name": "Rosewood",
+      "hex": "#AD7970"
+    },
+    {
+      "name": "Candle",
+      "hex": "#FFE0A6"
+    }
+  ],
+  "look": {
+    "line": "Lose part of the silhouette in shadow. Give the lit side a precise edge with a few shallow grooves. Save the smallest sharp dot for an eye or a catch of moisture.",
+    "shape": "Give the head a broad rounded top, generous eyes under very fine brows and a small mouth. Fold the arms near the torso so a change of gaze feels large.",
+    "colour": "Build almost the entire scene from neighbouring shades of indigo and slate. A tiny source of pale yellow should leave a thin broken path across a dark surface. Let a hint of rose show through on a cheek.",
+    "space": "Arrange two receding planes with a pocket of empty air between them. Place the nearest expression just off the source of light. Soften the distance into blue mist."
+  },
+  "motion": {
+    "performance": "Let the head drop and close the eyes for an instant. Turn the face first, then open the eyes wide. A loose lock of hair or fold of cloth finishes the movement.",
+    "camera": "Follow at eye level. Ease closer during the turn, letting a fixed light beyond the shoulder drift softly out of focus. Settle on the eyes.",
+    "timing": "Let the downward movement happen quickly. Stretch the look up over a longer interval and leave room for a breath before the next step."
+  },
+  "avoid": [
+    "A bright rim around every edge",
+    "Busy coloured lights",
+    "A broad grin that overwhelms a small change of gaze",
+    "Mist heavy enough to hide the eyes"
+  ],
+  "test": "Can a viewer read the change of mind from the eyelids alone, while the far light remains a tiny warm mark?",
+  "suitable": "Quiet homecomings, a private change of heart, a secret kept on a winter night and small acts of kindness.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends over a tiny red paper boat in blue mist, the underside of its neck lit by a candle among sprigs of fir."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat carries a violin case past a foggy harbour, looking back at a star hanging from a streetlamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A young drummer in a red scarf raises one mallet towards a glowing star as brass players emerge from the mist."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge whale comes close to a child on a little boat in the moonlight. A tiny reflection of the lantern shines in the whale’s eye."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands break open a steaming loaf beside a candle, a sprig of holly and a brass bell in a dark blue room."
+    }
+  }
+}

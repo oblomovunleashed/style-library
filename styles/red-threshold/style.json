@@ -1,0 +1,91 @@
+{
+  "id": "red-threshold",
+  "name": "Red Threshold",
+  "version": "v001",
+  "family": "Low, frontal colour cinema",
+  "tagline": "A small shift of the eyes crosses several rooms while the camera stays seated.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "live action",
+    "cinematography",
+    "vintage",
+    "1950s",
+    "domestic",
+    "stillness",
+    "quiet",
+    "comedy",
+    "frontal",
+    "earth tones",
+    "deep focus",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Joinery",
+      "hex": "#221B18"
+    },
+    {
+      "name": "Tobacco",
+      "hex": "#704738"
+    },
+    {
+      "name": "Twill",
+      "hex": "#A18470"
+    },
+    {
+      "name": "Tea towel",
+      "hex": "#E5D2AF"
+    },
+    {
+      "name": "Glaze",
+      "hex": "#34504B"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#A53824"
+    }
+  ],
+  "look": {
+    "line": "Use the dark edges of real surfaces to divide a view. Let a fine woven texture remain just visible in the lighter squares.",
+    "shape": "Fit a pair of upright shapes at unequal heights inside a larger rectangle. Place a seated or resting shape across the nearest lower corner.",
+    "colour": "Start with oatmeal, tobacco and near-black. Place a small brick red twice, once near and once further back, with a little green-grey in shadow.",
+    "space": "Look squarely through a low opening and keep the next opening visible beyond the subject. Preserve enough detail for a second face to be legible there."
+  },
+  "motion": {
+    "performance": "Anchor the elbows and shoulders. Let someone speak with little movement beyond the mouth. Someone behind them drops their eyes and then looks up.",
+    "camera": "Keep the lens horizontal at the height of a seated adult. Give the reply its own equally still, almost frontal view with the first alignment echoed in the background.",
+    "timing": "Allow time to recognise the pair before the first small gesture. Leave a beat for the listener to find a reply."
+  },
+  "avoid": [
+    "High angles that look down on the group",
+    "A shallow wash of blur over every background face",
+    "Constant movement into the close view",
+    "Bold colour on every surface"
+  ],
+  "test": "Can a viewer pick up a silent reaction one plane behind the speaker while all the dark uprights stay fixed?",
+  "suitable": "Domestic comedy, a polite disagreement, a new arrival learning the customs of a household.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Seen from beneath a wooden beam, an egret bends towards a red paper boat on a canal below a pair of red socks on a line."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat looks back past a laundrette and two red boxes on a wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Three spectators framed by a shop window watch a lively drummer and a brass band come past two red lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A wooden window frames a whale rising behind a small fishing boat with a lantern on the stern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands pull apart a steaming loaf on a wooden counter beside a red cloth, with a red tin in the background."
+    }
+  }
+}

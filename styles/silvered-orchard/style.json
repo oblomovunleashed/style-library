@@ -1,0 +1,91 @@
+{
+  "id": "silvered-orchard",
+  "name": "Silvered Orchard",
+  "version": "v001",
+  "family": "Spiral-ribbed blown glass",
+  "tagline": "One point of light becomes a row of gold commas on a turning shell of glass.",
+  "tags": [
+    "Christmas",
+    "baubles",
+    "ornaments",
+    "glassblowing",
+    "blown glass",
+    "silvered glass",
+    "ribbed",
+    "translucent",
+    "refraction",
+    "jewel tones",
+    "specular",
+    "suspended",
+    "festive",
+    "miniature"
+  ],
+  "palette": [
+    {
+      "name": "Midnight fir",
+      "hex": "#092B28"
+    },
+    {
+      "name": "Peacock",
+      "hex": "#106681"
+    },
+    {
+      "name": "Silver",
+      "hex": "#D6E6EB"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#FFFAE4"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#9D1620"
+    },
+    {
+      "name": "Hot amber",
+      "hex": "#FFB03C"
+    }
+  ],
+  "look": {
+    "line": "Draw each edge twice in light, a sharp outer glint beside a softer dark inner rim. Wind fine spiral ribs over a few broad curves. Break a long highlight into short strokes where it crosses them.",
+    "shape": "Inflate a hollow body from a slender neck. Pull extensions to fine clear tips. Keep a smooth patch beside the ridges so the background can show through it.",
+    "colour": "Float cool translucent blues and a small area of garnet over deep green shadow. Let a warm point of light catch the ribs in succession. Reserve silver backing for an opaque accent.",
+    "space": "Separate the suspended forms with dark air. Let a distant light appear once as a soft disc, then again as a tight row of reflections in the near glass."
+  },
+  "motion": {
+    "performance": "Start a turn at the suspension point. Carry the whole hollow form with it while the glints travel independently across its ridges. Let the turn unwind into one smaller return.",
+    "camera": "Keep a distant point of light fixed in the picture. Hold focus on the near glass wall as the far edge and the view through it shift.",
+    "timing": "Give a slow turn several quick flashes. Allow a nearly still interval at the end of the swing before the light travels back across the ribs."
+  },
+  "avoid": [
+    "White marks glued to the rotating surface",
+    "Uniform chrome finish",
+    "Glitter on every contour",
+    "Flexible glass after cooling"
+  ],
+  "test": "As the body turns, does one fixed light break into a moving row of glints while a clear patch still reveals the space behind it?",
+  "suitable": "Delicate revelations, enchanted interiors and close passages where the smallest turn can change the whole mood.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A clear glass egret hangs from a gold thread above a ruby paper boat, both reflected in a dark pond under fir branches."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired glass figurine in a flowing amber raincoat looks back towards a glowing streetlamp, one ruby boot touching the wet pavement."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in ruby glass lifts a mallet above a spiral-ribbed drum while musicians with golden glass horns turn a corner under a chain of stars."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge blue glass whale rises beside a small red fishing boat with a lantern and a fir tree under a hanging glass moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Crystal hands with ruby cuffs pull a ribbed amber loaf apart, revealing a web of glass bubbles beneath two clear curls of steam."
+    }
+  }
+}

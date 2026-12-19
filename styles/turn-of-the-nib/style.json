@@ -1,0 +1,89 @@
+{
+  "id": "turn-of-the-nib",
+  "name": "Turn of the Nib",
+  "version": "v001",
+  "family": "Broad-nib figure drawing",
+  "tagline": "A ribbon of dark ink turns a corner and comes back as a hairline.",
+  "tags": [
+    "Iraq",
+    "Middle Eastern",
+    "Middle East",
+    "Graphic",
+    "Iraqi",
+    "pen",
+    "drawing",
+    "negative space",
+    "taper",
+    "ink",
+    "parchment",
+    "figurative",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Aubergine",
+      "hex": "#461C2B"
+    },
+    {
+      "name": "Warm sand",
+      "hex": "#F6C98B"
+    },
+    {
+      "name": "Honey",
+      "hex": "#C68A3D"
+    },
+    {
+      "name": "Deep teal",
+      "hex": "#076771"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#079696"
+    },
+    {
+      "name": "Lacquer",
+      "hex": "#B32A15"
+    }
+  ],
+  "look": {
+    "line": "Turn a broad oblique pen from its full face to its corner within a single stroke. Keep the return line very fine.",
+    "shape": "Knot long curves at the centre of activity. Leave spaces between them large enough for the ground to define the image.",
+    "colour": "Set aubergine ink on buff paper, with two opposing shapes of turquoise and a few small lozenges of gold.",
+    "space": "Suggest a turn through overlap. Let the empty field expand around the ends of the curves."
+  },
+  "motion": {
+    "performance": "Lead with the broadest arc. Follow through along a thin returning stroke and leave the last small accent until the pose lands.",
+    "camera": "Hold the whole drawing level. A close view should still include the change in pressure and one open countershape.",
+    "timing": "Linger on the thick bend, accelerate through the hairline and stop cleanly at the point."
+  },
+  "avoid": [
+    "Copying written forms or inserting ornamental text",
+    "Uniform outline thickness",
+    "Shading every opening"
+  ],
+  "test": "Trace one line with a fingertip. Does its width tell you when the gesture accelerates?",
+  "suitable": "A graceful chase, an instrumental interlude or wordless storytelling built around a turn.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret drawn in dark sweeping strokes inspects a red boat between two turquoise shapes."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A broad yellow coat sweeps into thin curves behind a woman looking back at a lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A curl of brass and a raised mallet sweep across a band of ink-drawn musicians."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A turquoise-backed whale emerges from curling lines over a small fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Purple contours sweep around two hands opening a golden loaf below a fine plume of steam."
+    }
+  }
+}

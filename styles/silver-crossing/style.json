@@ -1,0 +1,92 @@
+{
+  "id": "silver-crossing",
+  "name": "Silver Crossing",
+  "version": "v001",
+  "family": "Deep-focus monochrome cinema",
+  "tagline": "For a moment someone passing close to the lens hides the person we have been watching.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Mexico",
+    "Mexican",
+    "USA",
+    "live action",
+    "cinematography",
+    "black and white",
+    "deep focus",
+    "natural light",
+    "neighbourhood",
+    "observational",
+    "ensemble",
+    "occlusion",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Lacquer",
+      "hex": "#111111"
+    },
+    {
+      "name": "Iron",
+      "hex": "#383838"
+    },
+    {
+      "name": "Mortar",
+      "hex": "#686868"
+    },
+    {
+      "name": "Clouded glass",
+      "hex": "#979797"
+    },
+    {
+      "name": "Cotton",
+      "hex": "#CACACA"
+    },
+    {
+      "name": "Glare",
+      "hex": "#F5F5F5"
+    }
+  ],
+  "look": {
+    "line": "Let a shiny edge catch like a filament. Beside it keep the fine texture of a larger matt surface and the unevenness of older finishes.",
+    "shape": "Give the principal gesture a narrow, upright shape. Set a broader shape against the near edge where it can take over a third of the picture in passing.",
+    "colour": "Translate every hue to silver grey. Use clean blacks at the near edge, preserve a long run of midtones and reserve white for a few reflections and a distant opening.",
+    "space": "Compose across a wide field with the important action a little off centre. Let a second, smaller action remain legible beyond it. Only the very nearest edge softens."
+  },
+  "motion": {
+    "performance": "Give the near figure a purpose that carries them right across our view. In the gap behind, let another figure start a much smaller movement.",
+    "camera": "Choose a level view at the height of the action. Hold through an obstruction and resist the urge to look around it.",
+    "timing": "Establish the distant gesture first. Let the crossing obscure it briefly and reveal the last part of the change in posture."
+  },
+  "avoid": [
+    "A single pool of sharpness",
+    "Isolated colour accents",
+    "A vintage wash of scratches or grain",
+    "Reframing every time a person passes"
+  ],
+  "test": "Can we pick up the movement behind the crossing exactly where we lost it, using a distant detail for orientation?",
+  "suitable": "Ensemble portraits, domestic histories and a turning point that most of the room misses.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "In black and white, a rope frames an egret bending towards a folded paper boat on a canal below a line of washing."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A blurred shoulder passes in front of a streetlamp as a woman in a pale raincoat looks back along a wet monochrome street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A child leans out of a window above a grinning drummer, a brass section and a woman passing close to the camera."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Seen past a dark rope, a whale blows a cloud of spray beside three fishermen in a lamp-lit boat on a silver sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands part a steaming loaf on a bright metal counter between a blurred bowl and a sharply defined rack of bread."
+    }
+  }
+}

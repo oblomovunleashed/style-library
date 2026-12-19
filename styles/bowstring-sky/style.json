@@ -1,0 +1,89 @@
+{
+  "id": "bowstring-sky",
+  "name": "Bowstring Sky",
+  "version": "v001",
+  "family": "Low-angle adventure cels",
+  "tagline": "An arm tilts across the sky like a lever, while the feet stay planted.",
+  "tags": [
+    "India",
+    "Indian",
+    "Hindi",
+    "2D animation",
+    "action",
+    "cel shading",
+    "epic",
+    "low angle",
+    "diagonal",
+    "foreshortening",
+    "painted backgrounds",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Contour",
+      "hex": "#362323"
+    },
+    {
+      "name": "Shadow",
+      "hex": "#575E71"
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#B36E49"
+    },
+    {
+      "name": "Gilt",
+      "hex": "#DEA740"
+    },
+    {
+      "name": "Sky",
+      "hex": "#62C5E5"
+    },
+    {
+      "name": "Cotton",
+      "hex": "#ECE5D1"
+    }
+  ],
+  "look": {
+    "line": "Draw the near figure in fine dark brown. Describe a turn with a single hard shadow plane. Let the distant textures break into much smaller soft strokes.",
+    "shape": "Lengthen limbs from a broad shoulder and taper abruptly at the joint. Brace a steep diagonal against a strong low triangle of weight.",
+    "colour": "Pair warm earth and ivory with a luminous turquoise sky. Drop cool slate across shaded planes. Pick out a single joint with a thin flash of gold.",
+    "space": "Set the horizon low and bring a foreshortened form close enough to leave the frame. Let a much smaller figure repeat its angle deep in the view."
+  },
+  "motion": {
+    "performance": "Sink into the planted leg. Rotate the nearer forearm across the body and lift it against clear sky as the opposite shoulder pulls back.",
+    "camera": "Start below waist height. Leave space above the raised limb. Hold the distant horizon steady so the rotation is easy to follow.",
+    "timing": "Keep the stance for a count, gather speed through the middle of the lift and let the last joint catch up in a shorter beat."
+  },
+  "avoid": [
+    "Heavy black contours",
+    "Soft modelling over the foreground figure",
+    "Uniform detail near and far",
+    "A camera tilt that masks the body turn"
+  ],
+  "test": "Can the changing angle of one limb carry a whole action while its base stays aligned with the horizon?",
+  "suitable": "Adventure, an athletic rivalry, a test of nerve or skill.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Angular slate shadows run along an ivory egret as it reaches towards a red paper boat below a turquoise sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Seen from pavement level, a woman runs in a yellow coat with her braid streaming towards a glowing lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in red lifts a padded mallet against the sky, casting a sharp shadow across the drumhead."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "The gold-edged brow of a slate-blue whale rises opposite a fishing boat under a moon among tall clouds."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "An arm with a narrow gold bangle pulls half a golden loaf diagonally upwards against blue sky."
+    }
+  }
+}

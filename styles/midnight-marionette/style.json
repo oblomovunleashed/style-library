@@ -1,0 +1,95 @@
+{
+  "id": "midnight-marionette",
+  "name": "Midnight Marionette",
+  "version": "v001",
+  "family": "Puppet stop motion",
+  "tagline": "The eyes move first. In the silence before the body turns, the shadow looms.",
+  "tags": [
+    "puppet",
+    "marionette",
+    "stop motion",
+    "stop-motion",
+    "miniature",
+    "hand-built",
+    "carved",
+    "tactile",
+    "expressionist",
+    "angular",
+    "shadows",
+    "unsettling",
+    "eerie",
+    "suspense",
+    "dark",
+    "night",
+    "gothic",
+    "theatrical",
+    "jerky"
+  ],
+  "palette": [
+    {
+      "name": "Black plum",
+      "hex": "#150F19"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#263164"
+    },
+    {
+      "name": "Dusty violet",
+      "hex": "#635470"
+    },
+    {
+      "name": "Old wood",
+      "hex": "#764835"
+    },
+    {
+      "name": "Lamplight",
+      "hex": "#F8CC82"
+    },
+    {
+      "name": "Oxblood",
+      "hex": "#A62921"
+    }
+  ],
+  "look": {
+    "line": "Rake a narrow light across a matte sculpted surface. Keep small tool marks on the bright side and let the dark edge merge into the setting. Make the cast shadow crisp.",
+    "shape": "Balance a weighty carved form on thin angled joints. Let a tiny shift of the gaze register against broad, still planes. Give the surrounding structures an uneasy lean.",
+    "colour": "Isolate one amber pool in a blue-black space. Let a sliver of cold light describe the far edge and concentrate the warmest colour beside the point of danger.",
+    "space": "Look steeply along a narrowing path across the frame. Leave a dark void beside it. Place a solid plane where a moving shadow can stretch far beyond its owner."
+  },
+  "motion": {
+    "performance": "Flick the gaze sideways. Hold the torso fixed through a blink, then tip the head and shift the weight onto one planted support. Let the trailing joint catch up last.",
+    "camera": "Choose a fixed, oblique vantage where both the gesture and its cast shadow are readable. Move closer only when the change in the gaze becomes the action.",
+    "timing": "Space the first two changes close together. Leave an uncomfortable pause before a careful transfer of weight. Finish with one abrupt stop and a long still pose."
+  },
+  "avoid": [
+    "A constant shiver on every joint",
+    "Floating feet during a transfer of weight",
+    "Soft fill light that erases the cast shadow"
+  ],
+  "test": "Can you identify what caught the figure’s attention before its body turns, and does the shadow stay anchored through the turn?",
+  "suitable": "A guilty glance, an unexpected sound or a hesitant step into a forbidden space.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A carved ivory egret with metal joints leans from a crooked dock towards a red paper boat. An enormous shadow falls across the canal wall."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A wooden puppet in a raincoat turns on a steep stair. A huge cast shadow crosses the wall behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A marionette drummer throws a long shadow against the wall of a steep night street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A boat banks below the ridged jaw of a dark puppet whale in a deep purple sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Jointed puppet hands tear bread in a pool of amber light, casting long shadows across a sloping table."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "bauble-burst",
+  "name": "Bauble Burst",
+  "version": "v001",
+  "family": "Colourful 3D fantasy with changing light",
+  "tagline": "A blue silhouette catches a sudden sweep of gold, right down to the last unruly tuft.",
+  "tags": [
+    "Christmas",
+    "digital",
+    "3D animation",
+    "family film",
+    "festive",
+    "luminous",
+    "joyful",
+    "fantasy",
+    "fairy lights",
+    "cobalt",
+    "rainbow",
+    "baubles",
+    "sparkling",
+    "exaggerated",
+    "character comedy",
+    "soft fur",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Cobalt",
+      "hex": "#143B87"
+    },
+    {
+      "name": "Ink",
+      "hex": "#0A1B3B"
+    },
+    {
+      "name": "Raspberry",
+      "hex": "#F43879"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#3BD7D0"
+    },
+    {
+      "name": "Citrus",
+      "hex": "#B4D254"
+    },
+    {
+      "name": "Star gold",
+      "hex": "#FFD360"
+    }
+  ],
+  "look": {
+    "line": "Give each contour a smooth swelling curve broken by one unruly tuft. Pick out a few thin fibres in coloured light along the edge.",
+    "shape": "Build a rounded body with a narrow joint and a curling tip. Tuck tiny points and one exaggerated expression among larger scalloped shapes.",
+    "colour": "Lay down saturated cobalt shadow. Run small groups of pink, turquoise and green lights through it, then let one broad wave of gold redraw the face and its outer fringe.",
+    "space": "Frame a clear, tall silhouette between blurred nearby shapes. Carry a string of lights behind the action in a wide loop, leaving a dark pocket for the gesture."
+  },
+  "motion": {
+    "performance": "Stretch into a reach and let the shoulders follow a fraction late. Stop short as the colour changes. The body stays suspended while the eyes catch up and a loose tuft settles.",
+    "camera": "Show the scale of the illumination from low in a crowd, then move close enough to see the colours change on the same small patch of fur, fabric or skin.",
+    "timing": "Crowd the beginning with quick grabs and recoveries. Hold one readable pose for a longer beat while light supplies the movement."
+  },
+  "avoid": [
+    "Evenly scattered glitter",
+    "Featureless white light",
+    "Multiple moving poses competing with the change of colour",
+    "Edges polished smooth from end to end"
+  ],
+  "test": "If the pose holds, can a change in reflected light alone carry the moment from alarm to wonder?",
+  "suitable": "Festive comedy, lighting ceremonies, surprising inventions and the moment a small character sees something enormous.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A wide-eyed white egret touches a tiny red paper boat with its beak, pink and turquoise lights reflected in the water around it."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat turns towards a lamp crowned by a starburst of coloured bulbs in a village of curling rooftops."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a curled moustache, a pink plume and a matching cape leads a brass band past the cheering crowd."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A smiling blue whale draped in Christmas lights greets a small boat where a child raises a lantern under a full moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in fuzzy pink cuffs tear open a sugar-dusted spiral bun between glossy Christmas baubles."
+    }
+  }
+}

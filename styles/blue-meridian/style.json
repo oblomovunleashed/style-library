@@ -1,0 +1,91 @@
+{
+  "id": "blue-meridian",
+  "name": "Blue Meridian",
+  "version": "v001",
+  "family": "Anamorphic lens flare",
+  "tagline": "A pin of warm light draws a blue line across the full width of a dark frame.",
+  "tags": [
+    "anamorphic",
+    "flare",
+    "lens",
+    "optical",
+    "halation",
+    "bokeh",
+    "cobalt",
+    "amber",
+    "widescreen",
+    "cinematic",
+    "backlight",
+    "close-up",
+    "photographic",
+    "night"
+  ],
+  "palette": [
+    {
+      "name": "Indigo",
+      "hex": "#081427"
+    },
+    {
+      "name": "Blue steel",
+      "hex": "#243F59"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#296FFF"
+    },
+    {
+      "name": "Flare",
+      "hex": "#6AD9FE"
+    },
+    {
+      "name": "Tungsten",
+      "hex": "#FFA452"
+    },
+    {
+      "name": "Burnout",
+      "hex": "#FFF8E3"
+    }
+  ],
+  "look": {
+    "line": "Resolve tiny surface details on one narrow plane. Let a brilliant point bloom into a soft pool with a fine, level streak across it. Taper both ends of the streak.",
+    "shape": "Group distant lights into narrow upright ovals. Keep the important profile sharply legible and pick out its finest projections with a thin warm rim.",
+    "colour": "Let the source burn from amber to cream. Reserve clean cobalt for the streak, with a much fainter parallel echo. Let the shadows carry a little petrol blue.",
+    "space": "Separate the source and subject across a wide field. Leave a strip of empty dark at the height of the brightest point so the streak can run uninterrupted."
+  },
+  "motion": {
+    "performance": "Break the line of sight to the bright point with a small movement. Let the light reappear in the gap between two moving contours just as the pose resolves.",
+    "camera": "Move sideways at a constant height. Keep focus on the expression and allow the bright point to slide out from behind an edge.",
+    "timing": "Hold back the full flare during the approach. Let it peak in the first clear gap, then shorten as the camera passes the light."
+  },
+  "avoid": [
+    "Diagonal starbursts",
+    "Uniform blue stripes across every shot",
+    "Diffuse glow over the expression",
+    "Equally sharp lights at every distance"
+  ],
+  "test": "Does a single movement uncover the bright point and explain the sudden blue streak?",
+  "suitable": "Intimate night scenes, roadside encounters, entrances and fleeting moments of recognition.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A line of blue flare crosses a white egret above a red paper boat. A low sun reflects in the dark water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A wet yellow shoulder catches the light as a woman turns towards a streetlamp. A blue flare runs just below her mouth."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "An amber flare skims across the eyes of a drummer marching up a night street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A hairline of blue flare from the boat lamp stretches towards a dark whale beneath the moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Flour dusts the fingers pulling a round loaf apart. A blue streak from the overhead lamp crosses a plume of steam."
+    }
+  }
+}

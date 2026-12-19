@@ -1,0 +1,94 @@
+{
+  "id": "salt-distance",
+  "name": "Salt Distance",
+  "version": "v001",
+  "family": "Open-horizon naturalism",
+  "tagline": "Two small movements, separated by a great deal of air, seem to answer each other.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Bolivia",
+    "Bolivian",
+    "France",
+    "Uruguay",
+    "live action",
+    "cinematography",
+    "highlands",
+    "minimalist",
+    "landscape",
+    "quiet",
+    "natural light",
+    "distance",
+    "Andean",
+    "stillness",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Salt",
+      "hex": "#E5D7BF"
+    },
+    {
+      "name": "Adobe",
+      "hex": "#C1A282"
+    },
+    {
+      "name": "Umber",
+      "hex": "#6C5040"
+    },
+    {
+      "name": "Sky",
+      "hex": "#A7BDCA"
+    },
+    {
+      "name": "Deep shade",
+      "hex": "#263E4B"
+    },
+    {
+      "name": "Wool",
+      "hex": "#942D38"
+    }
+  ],
+  "look": {
+    "line": "Keep one far boundary almost perfectly level. Let a narrow line of reflected light take a winding path across a dry surface whose finer texture fades with distance.",
+    "shape": "Place two masses of unequal weight on either side of an interval. Keep the smaller one recognisable by the angle it makes to the ground.",
+    "colour": "Hold the main fields to biscuit, earth and mineral blue. Add a pinprick of strong woven colour. Preserve a little texture even in the cold darkness of the shaded side.",
+    "space": "Leave a large stretch of the picture empty. In a closer view carry the horizon across as the edge of a surface between the two masses."
+  },
+  "motion": {
+    "performance": "Plant both feet before leaning out. Let a small reach interrupt the empty interval. A distant figure can finish a separate task without looking up.",
+    "camera": "Settle on a level wide view from just high enough to separate the two sides. Stay still as the gap narrows.",
+    "timing": "Let a repeat of an everyday action set the pace. Give a pause in the work as much space as the reach."
+  },
+  "avoid": [
+    "A constantly advancing camera",
+    "Amplified skies and saturated orange sunsets",
+    "Scattering detail through the gap",
+    "Keeping the figures in one close cluster"
+  ],
+  "test": "Can we see the moment one small movement crosses into the interval, even with the whole horizon in view?",
+  "suitable": "Routines shaped by the land, isolated communities, separation and stoic humour.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret lowers its head towards a red paper boat on a mirror of water between pale salt flats and distant peaks."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a mustard raincoat looks back at a second figure under a lamp beside an adobe wall and a vast plain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer and a brass band emerge from behind an earth wall into open space watched by two distant figures."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Seen from a strip of bare shore, a whale and a small lit boat sit low under an immense dark sky and a tiny moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two weathered hands part a loaf above an earth ledge and steam rises through the gap against pale mountains."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "dithered-ink",
+  "name": "Dithered Ink",
+  "version": "v001",
+  "family": "One-bit etching",
+  "tagline": "A white thread traces a held pose in the dark. A step sideways reveals the detail.",
+  "tags": [
+    "one bit",
+    "one-bit",
+    "1-bit",
+    "dither",
+    "dithering",
+    "pixel",
+    "monochrome",
+    "duotone",
+    "etching",
+    "engraving",
+    "stipple",
+    "high contrast",
+    "spot colour",
+    "retro",
+    "mystery",
+    "stillness",
+    "suspense",
+    "perspective",
+    "parallax"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#232417"
+    },
+    {
+      "name": "Dense dots",
+      "hex": "#56594D"
+    },
+    {
+      "name": "Half tone",
+      "hex": "#888E84"
+    },
+    {
+      "name": "Sparse dots",
+      "hex": "#BBC4BA"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EDF9F1"
+    },
+    {
+      "name": "Optional vermilion",
+      "hex": "#E94331"
+    }
+  ],
+  "look": {
+    "line": "Cut a fine pale contour through dark passages and reverse it to ink in the light. Place individual square dots close together where a plane turns towards the light.",
+    "shape": "Build a solid shadow first. Separate a bent joint or overlapping edge with a single narrow slice of light. Keep the rest of the silhouette intact.",
+    "colour": "Use ink and ivory as the two base tones. Make every intermediate swatch by changing dot density. For a tinted variation, place one flat accent on a single small area.",
+    "space": "Bring one heavy obstruction close to the lens. Aim converging lines past it towards a small, precisely described gesture. Leave enough uninterrupted darkness for the thinnest marks to read."
+  },
+  "motion": {
+    "performance": "Suspend the subject at the instant of greatest extension. Keep every detail of that pose fixed in space, including any loose material caught in the action.",
+    "camera": "Approach at eye level. Move sideways just far enough for the near obstruction to clear the gesture, then turn slightly to inspect it in depth.",
+    "timing": "Start with a purposeful search, slow as the hidden contour appears and settle into a long still view. Keep the dots steady when the camera stops."
+  },
+  "avoid": [
+    "Smooth grey airbrushing",
+    "An even dusting of grain across the whole frame",
+    "A twitching pose or crawling dots during the hold"
+  ],
+  "test": "Does a single sidestep reveal the gesture while the pose stays frozen and the darkest areas stay solid?",
+  "suitable": "An investigation, an eerie pause or a discovery hidden in plain sight.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret edged in fine dots lowers its bill to a red paper boat in a dark pool. A diving platform stands on the far side."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a windblown yellow coat hurries past an empty colonnade, glancing back at a streetlamp surrounded by a halo of ivory dots."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Two large black silhouettes frame a flecked silver marching band and a nearly white drum."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "The grooves of a whale’s jaw are picked out in pale dots above a tiny light at the right."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Tiny black and ivory dots describe the fingers and torn crust. A red cloth peeks into the lower corner."
+    }
+  }
+}

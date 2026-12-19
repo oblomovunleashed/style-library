@@ -1,0 +1,94 @@
+{
+  "id": "restless-nib",
+  "name": "Restless Nib",
+  "version": "v001",
+  "family": "Ink and graphite animation",
+  "tagline": "A quiver of the mouth can speak louder than a whole roomful of patterns.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Colombia",
+    "Colombian",
+    "Ecuador",
+    "Ecuadorian",
+    "2D animation",
+    "comic",
+    "ink",
+    "graphite",
+    "pen",
+    "black and white",
+    "character",
+    "wry",
+    "diary",
+    "line drawing",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Pen",
+      "hex": "#080808"
+    },
+    {
+      "name": "Carbon",
+      "hex": "#373737"
+    },
+    {
+      "name": "Smudge",
+      "hex": "#797979"
+    },
+    {
+      "name": "Silver",
+      "hex": "#B6B6B6"
+    },
+    {
+      "name": "Paper",
+      "hex": "#FCFCFC"
+    },
+    {
+      "name": "Violet tile",
+      "hex": "#484363"
+    }
+  ],
+  "look": {
+    "line": "Leave living forms white inside a slightly wavering fine ink line. Spend an extravagant number of marks on lashes, hair, prints and the grain of the room.",
+    "shape": "Pair a long tapering profile with very simple stretched limbs. Give each member of a group a different silhouette using one unruly feature.",
+    "colour": "Alternate sheets of clean white and solid black over rubbed graphite greys. A single tiny flat colour can occupy the space of a stray pencil mark.",
+    "space": "Build the set in shallow bands facing the viewer. Crowd the distant shapes with fussy detail and leave the nearest profile clear."
+  },
+  "motion": {
+    "performance": "Let the mouth or one lifted eyebrow make the first move. Allow a loose limb to change angle while the shoulders remain square.",
+    "camera": "Look straight into the scene. When two figures move together, keep a fixed detail behind them to make their small differences clear.",
+    "timing": "Hold the main pose long enough to appreciate the drawing. Change a few lines quickly, then allow an awkward pause."
+  },
+  "avoid": [
+    "Softly modelled skin",
+    "The same eyes and hair on every person",
+    "Uniform hatching on figure and set",
+    "Many competing bright colours"
+  ],
+  "test": "If the body drawing stays fixed, can the change of just three lines turn a polite smile into a doubtful one?",
+  "suitable": "Personal essays, school memories, awkward reunions and observations of ordinary absurdity.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a row of tiny eyelashes inspects a red paper boat between densely inked leaves and ripples."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a bright yellow raincoat strides past an ink-drawn café, looking back towards the lamp behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "The blank white drum stands clear of a crowded ink procession beneath yellow lanterns and patterned roof tiles."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A white whale eyes a fisherman beside a yellow lamp, above waves filled with hundreds of little fish and flowers."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Long white fingers pull a loaf with an ochre crust apart above a patchwork of tiny pen marks and checks."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "seed-theatre",
+  "name": "Seed Theatre",
+  "version": "v001",
+  "family": "Photographed micro-painting",
+  "tagline": "A needle gives away the size of an entire painted world.",
+  "tags": [
+    "Turkey",
+    "Middle Eastern",
+    "Middle East",
+    "Handmade",
+    "Turkish",
+    "macro",
+    "miniature",
+    "painting",
+    "natural materials",
+    "needle",
+    "shell",
+    "magnification",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Indigo",
+      "hex": "#233858"
+    },
+    {
+      "name": "Slate blue",
+      "hex": "#5D7596"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#E7D7BF"
+    },
+    {
+      "name": "Rim",
+      "hex": "#AB8661"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#B53821"
+    },
+    {
+      "name": "Gilt",
+      "hex": "#DBAB62"
+    }
+  ],
+  "look": {
+    "line": "Compress a complex image into pin strokes. Give the irregular lip of the support a completely different, rough edge.",
+    "shape": "Fit the principal gesture to the curve inside a tiny shallow natural hollow. Keep the whole outside shape visible.",
+    "colour": "Build depth with dark indigo, ivory highlights, touches of red and very small flecks of gold. Keep the worktop neutral.",
+    "space": "Stage the hollow on a plain table, with a familiar fine metal tool close enough to give a scale reading."
+  },
+  "motion": {
+    "performance": "Hold the painted scene still. A slight tilt in the support lets a gilded spot catch and release a narrow reflection.",
+    "camera": "Begin in macro detail and pull back to reveal the uneven edge, then the familiar object beside it.",
+    "timing": "Rest long enough for the inner composition to read before revealing the scale. End with a breath of stillness."
+  },
+  "avoid": [
+    "A perfectly machined rim",
+    "Letting elements spill outside the painted surface",
+    "Omitting a scale cue"
+  ],
+  "test": "Do you read a place first and a hand-sized object second?",
+  "suitable": "A keepsake, a title sequence of tiny discoveries or a scene witnessed through a magnifier.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret and a red paper boat fill a tiny painted shell above a sewing needle."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A yellow coat catches light on a miniature indigo street painted inside a shell."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A band rounds a finely painted bend above a full-length needle."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark whale arches inside a pale rim, dwarfing a finely painted fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two painted hands open a steaming golden loaf inside a tiny oval hollow."
+    }
+  }
+}

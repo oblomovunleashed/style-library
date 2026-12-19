@@ -1,0 +1,92 @@
+{
+  "id": "soda-parade",
+  "name": "Soda Parade",
+  "version": "v001",
+  "family": "Live-action pop collage",
+  "tagline": "Two heaps of tiny treasures leave just enough room for a deadpan sideways kick.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "live action",
+    "music video",
+    "collage",
+    "pop",
+    "maximalist",
+    "mixed media",
+    "pastel",
+    "kawaii",
+    "surreal",
+    "playful",
+    "studio",
+    "choreography",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Sherbet",
+      "hex": "#F27473"
+    },
+    {
+      "name": "Bubblegum",
+      "hex": "#F4A8CD"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#9FCBFA"
+    },
+    {
+      "name": "Fizz",
+      "hex": "#FCE86B"
+    },
+    {
+      "name": "Silver",
+      "hex": "#D5D6E4"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#D52D58"
+    }
+  ],
+  "look": {
+    "line": "Mix soft frontal photography with the much crisper edges of a few floating cutouts. Pick out a handful of glints on glossy surfaces and let matte fabrics soak up the rest.",
+    "shape": "Keep a simple full silhouette in the middle. Accumulate objects of several absurdly different sizes at both sides. Repeat one outsized prop in miniature.",
+    "colour": "Set powder blue against bubblegum and coral. Give the main moving part a block of lemon or cherry, with silver glints in the margins.",
+    "space": "Use a shallow theatrical space and keep a clear lane down its centre. Stack the two sides tightly enough for them to form the edges of a second stage."
+  },
+  "motion": {
+    "performance": "Dip at the knees. Tip the torso sideways, open the opposite arm and kick one foot out. Let a distant object pick up the gesture as the performer returns to centre.",
+    "camera": "Hold a straight-on full view. Jump closer on the return, preserving the central position but changing the scale of the surrounding objects.",
+    "timing": "Put the dip just before the beat and the widest pose squarely on it. Let one prop move a beat behind the performer."
+  },
+  "avoid": [
+    "Random clutter over the central gesture",
+    "Uniform realism in the floating props",
+    "A moving horizon",
+    "A new palette at every change of scale"
+  ],
+  "test": "Does the central gesture read at a glance while a second viewing reveals a tiny echo near the edge?",
+  "suitable": "Playful music videos, product fantasies and comedies where everyday objects misbehave.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret leans towards a red paper boat in a blue pool surrounded by pink spoons and giant jellies."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat skips backwards beneath a scalloped lamp among silver boots of several sizes."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in a turquoise uniform with coral fringes leads a band past giant brass valves and floating miniature drums."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue sequinned whale surfaces near a pink fishing boat between enormous floating teacups and a silvery moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands tear apart a steaming loaf between pink toasters as pats of butter float in a pastel kitchen."
+    }
+  }
+}

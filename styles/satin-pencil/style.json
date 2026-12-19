@@ -1,0 +1,93 @@
+{
+  "id": "satin-pencil",
+  "name": "Satin Pencil",
+  "version": "v001",
+  "family": "Coloured-pencil storybook animation",
+  "tagline": "A small face stays almost still while a broad curl catches the breeze.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Uruguay",
+    "Uruguayan",
+    "Colombia",
+    "Colombian",
+    "animation",
+    "2D animation",
+    "pencil",
+    "watercolour",
+    "storybook",
+    "whimsical",
+    "gentle",
+    "texture",
+    "nostalgic",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Chestnut",
+      "hex": "#4C2B21"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#777549"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#C08F54"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#F1C78D"
+    },
+    {
+      "name": "Brick",
+      "hex": "#AA4F35"
+    },
+    {
+      "name": "Inkwell",
+      "hex": "#2A4549"
+    }
+  ],
+  "look": {
+    "line": "Outline the large shapes lightly in sepia pencil and leave the grain visible beneath a thin wash. Along a turning edge add one transparent strip of deeper colour.",
+    "shape": "Round off the corners of a box. Give it a broad curl or a projecting flap with a blunt end. Reduce the face to widely spaced dots, a tiny bent nose and a short mouth.",
+    "colour": "Keep the centre of a rounded shape luminous and peach tinted. Set it among moss, rust and dark blue with a few bright tips.",
+    "space": "Tilt a wide oval slightly towards us and arrange the figures across its rim. Let the next row of details fade gently into the wall behind."
+  },
+  "motion": {
+    "performance": "Tip the whole head before adjusting the mouth. Draw a loose strip lifting in a long curve while the body holds and let its end dip last.",
+    "camera": "Look slightly down on a group. Come level with the eyes for a reaction and keep a little space at either side for the loose shapes.",
+    "timing": "Make the main change in one readable move. A smaller blink or twitch follows as the long curve settles."
+  },
+  "avoid": [
+    "Shiny moulded plastic",
+    "Hair made of fine individual strands",
+    "Huge eyes with elaborate irises",
+    "Scenery as dark and crisp as the main figures"
+  ],
+  "test": "Can a small, almost motionless face hold attention while a much wider shape bends at the edge?",
+  "suitable": "Schoolyard confidences, a first act of courage and a quiet joke between friends.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret with curled pencil feathers dips towards a red paper boat in a round stone pool surrounded by autumn leaves."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with ribbon-like hair and a mustard raincoat turns towards a lamp on a street of softly coloured houses."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A tall drummer strides round a tree as musicians in knitted jumpers follow past spectators at a little round table."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale with a pink cheek and a curling spout rises beside a red fishing boat under a round cream moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Simply drawn peach-coloured hands part a steaming round loaf on a moss-green table against an inky blue wall."
+    }
+  }
+}

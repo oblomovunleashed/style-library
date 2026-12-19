@@ -1,0 +1,93 @@
+{
+  "id": "peach-volley",
+  "name": "Peach Volley",
+  "version": "v001",
+  "family": "Deadpan pastel pop staging",
+  "tagline": "An entire line of people tips to one side while the tiles behind them stay square.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "live action",
+    "K-pop",
+    "music video",
+    "pastel",
+    "deadpan",
+    "graphic",
+    "choreography",
+    "studio",
+    "symmetry",
+    "turquoise",
+    "coral",
+    "dance",
+    "playful",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Pool",
+      "hex": "#22ABC4"
+    },
+    {
+      "name": "Mint",
+      "hex": "#A6DDCE"
+    },
+    {
+      "name": "Daylight",
+      "hex": "#B5E2F2"
+    },
+    {
+      "name": "Peach",
+      "hex": "#EFAB95"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#DF3450"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#FCF497"
+    }
+  ],
+  "look": {
+    "line": "Set crisp tile lines or panel seams against soft, evenly lit skin. Give a smooth edge to bright hair and fabric. Keep cast shadows very short.",
+    "shape": "Repeat evenly spaced uprights and oppose them with a precise right angle in a pose. Give the group one shared tilt against that grid.",
+    "colour": "Light powder blue, pale cream, pool turquoise and peach on large separate planes. Let a cherry or lemon detail bounce between two parts of the picture.",
+    "space": "Face the set squarely. Space the figures across a shallow stage with equal gaps. For a closer view, line two people up so an unexpected face can appear beside a near shoulder."
+  },
+  "motion": {
+    "performance": "On the same count tip several heads sideways, bring the shoulders upright and turn the forearms into neat right angles. Let one face keep an absolutely straight expression throughout.",
+    "camera": "Lock the view to the grid. Move to a front-on portrait just as an arm or shoulder blocks one face. Keep the new gesture framed against a clean pastel field.",
+    "timing": "Land the tilt and recovery in quick succession, pause in the angular pose and allow one late blink to finish the joke."
+  },
+  "avoid": [
+    "Strong modelling shadows",
+    "Uncoordinated head tilts",
+    "Busy scenery that obscures a pose",
+    "Everyone playing the joke to camera"
+  ],
+  "test": "Can the viewer trace the angle of the group against the set and catch the one person who seems oblivious?",
+  "suitable": "Cheeky pop performances, visual jokes, choreographed product films and intriguing portraits with a comic sting.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret leans over a peach-tiled pool edge towards a red paper boat on turquoise water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with a sharp black bob runs past blue tiles and a pink arch, arms bent in her bright yellow raincoat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A brass band in coral stripes tilts in unison as the drummer leads it around a corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Five people in pastel suits look up from a peach fishing boat at a whale rising under a pale moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two peach sleeves frame a steaming loaf pulled apart over a turquoise table beside a neat pat of butter."
+    }
+  }
+}

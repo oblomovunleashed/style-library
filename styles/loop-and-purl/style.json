@@ -1,0 +1,94 @@
+{
+  "id": "loop-and-purl",
+  "name": "Loop and Purl",
+  "version": "v001",
+  "family": "Knitted miniature animation",
+  "tagline": "Rows of wool curve around every form and spring back after each step.",
+  "tags": [
+    "knitting",
+    "yarn",
+    "wool",
+    "textile",
+    "stitches",
+    "miniature",
+    "puppet",
+    "stop motion",
+    "fibre",
+    "handmade",
+    "macro",
+    "soft",
+    "playful",
+    "tactile",
+    "elastic",
+    "cosy",
+    "fabric"
+  ],
+  "palette": [
+    {
+      "name": "Merino",
+      "hex": "#FFF0D2"
+    },
+    {
+      "name": "Peacock",
+      "hex": "#20777D"
+    },
+    {
+      "name": "Moss",
+      "hex": "#738452"
+    },
+    {
+      "name": "Ink",
+      "hex": "#122838"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#E0A128"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#EA372B"
+    }
+  ],
+  "look": {
+    "line": "Turn the rows of stitches to draw a contour. Pick out a few loose fibres with backlight. Finish a joint with a raised line of stitching.",
+    "shape": "Knit rounded volumes in the same gauge. Narrow each one by taking stitches out of successive rows. Use a single cord for a fine extension.",
+    "colour": "Choose one bright skein for the centre of attention. Echo it in a handful of smaller stitches. Keep the valleys between loops cool and dark enough to show their depth.",
+    "space": "Give the action a shallow strip of sharp focus. Repeat the same stitches on the ground, with looser, larger patterns falling softly out of focus behind."
+  },
+  "motion": {
+    "performance": "Wind up by bunching two or three rows together. Open them as the weight lifts. Let the loose ends and tufts trail behind the change of direction.",
+    "camera": "Track from the side at the height of the action. Hold the nearest row of stitches in focus and let the soft shapes behind slide at a slower pace.",
+    "timing": "Give each rise a little longer than the fall. Pause briefly at full extension. Let one small rebound run through the stuffing after contact."
+  },
+  "avoid": [
+    "Knitting printed flat across a smooth form",
+    "Uniform fur that hides the loops",
+    "Stitch sizes changing within a gesture",
+    "Weightless landings"
+  ],
+  "test": "Can you follow a single row of stitches as it compresses under the weight and opens up again?",
+  "suitable": "Gentle comic adventures, tactile explanations and quiet stories about mending or growing.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A knitted white egret touches a red paper boat with its golden bill. White yarn ripples circle the boat on a teal wool lake at sunrise."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow knitted raincoat looks back towards a glowing streetlamp as her boot lands inside a ring of cream yarn in the rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A woollen band marches between spectators in knitted caps under warm lights."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Loops of blue wool form a whale, a raised fin and waves around a tiny fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Knitted hands in teal cuffs pull apart a loaf of golden yarn. White wool stretches across the gap."
+    }
+  }
+}

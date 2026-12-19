@@ -1,0 +1,90 @@
+{
+  "id": "fired-profiles",
+  "name": "Fired Profiles",
+  "version": "v001",
+  "family": "Black-figure vase painting",
+  "tagline": "A pale scratched line bends with a painted limb while a crack in the clay stays put.",
+  "tags": [
+    "pottery",
+    "Greece",
+    "black figure",
+    "vase",
+    "terracotta",
+    "clay",
+    "profile",
+    "incised",
+    "ceramic",
+    "frieze",
+    "antiquity",
+    "fired slip",
+    "graphic"
+  ],
+  "palette": [
+    {
+      "name": "Buff",
+      "hex": "#DAB488"
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#B88152"
+    },
+    {
+      "name": "Slip",
+      "hex": "#292527"
+    },
+    {
+      "name": "Claret",
+      "hex": "#794939"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#EEE2CA"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#BE7437"
+    }
+  ],
+  "look": {
+    "line": "Lay down a dark, slightly uneven silhouette. Scratch fine pale arcs through the surface for folds and joints. Keep the occasional hairline crack continuous across both pigment and clay.",
+    "shape": "Use a strict profile with one large almond eye. Angle elbows and knees sharply. Leave clear wedges of bare clay between moving parts.",
+    "colour": "Reserve the warm mottled clay as the main light. Use sooty black slip for weight, with flat rust or chalk overpainting on a few selected surfaces.",
+    "space": "Set the movement in one shallow band bowed gently along the curve of the vessel. Crop in until the clay fills the picture. Keep the open space between figures wide enough for a gesture."
+  },
+  "motion": {
+    "performance": "Plant one foot along the bowed line and lean the painted torso towards the open space. Pivot the leading arm at the elbow. Carry the pale scratches with the moving part while cracks in the clay remain fixed.",
+    "camera": "Begin close enough to read an incised curve. Widen to reveal the arc of the ground, then lock the camera so the movement crosses a visible blemish in the surface.",
+    "timing": "Make a quick angled approach, hold the fullest extension for a beat and return the torso upright more slowly."
+  },
+  "avoid": [
+    "Clay cracks travelling with the figure",
+    "Deep perspective",
+    "Airbrushed shading",
+    "Limbs tangling into a single dark block"
+  ],
+  "test": "Can a small incised mark move past a fixed crack while the foot stays planted on the curved ground?",
+  "suitable": "Myths, contests, ritual gestures, modern stories told in profile and exchanges that turn on a change of stance.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A chalk-white egret with black markings leans towards a red boat on a bowed strip of water painted on warm clay."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A painted traveller strides forward, looking back towards the lamp. Pale incisions pick out the folds of her yellow coat on clay."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Dark musicians run across a terracotta ground with a thin pale incised line around the horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A black whale with lines of terracotta down its chin rises beside a small boat in brown waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fine incised lines mark the knuckles of two black hands breaking bread on cracked terracotta."
+    }
+  }
+}

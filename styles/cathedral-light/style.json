@@ -1,0 +1,94 @@
+{
+  "id": "cathedral-light",
+  "name": "Cathedral Light",
+  "version": "v001",
+  "family": "Stained glass animation",
+  "tagline": "Light passes through marbled panes held in place by dark metal seams.",
+  "tags": [
+    "stained glass",
+    "leaded glass",
+    "cut glass",
+    "vitreous",
+    "luminous",
+    "backlit",
+    "translucent",
+    "marbled",
+    "graphic",
+    "jewel tones",
+    "metalwork",
+    "curved",
+    "ceremonial",
+    "decorative",
+    "handcraft",
+    "nocturne",
+    "tactile"
+  ],
+  "palette": [
+    {
+      "name": "Lead",
+      "hex": "#161626"
+    },
+    {
+      "name": "Opal",
+      "hex": "#F9ECD2"
+    },
+    {
+      "name": "Lapis",
+      "hex": "#194093"
+    },
+    {
+      "name": "Tourmaline",
+      "hex": "#0E8789"
+    },
+    {
+      "name": "Amber",
+      "hex": "#F5B02E"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#C01931"
+    }
+  ],
+  "look": {
+    "line": "Run a continuous metal seam along each important curve. Join it to the next seam at a deliberate angle. Catch a thin silver highlight on the upper edge.",
+    "shape": "Cut generous, flowing panes through the still areas. Fit smaller tapered pieces where a gesture changes direction. Keep each junction clear of the main expression.",
+    "colour": "Set pale opalescent pieces against deep jewel colours. Let marbling run in a different direction in each piece and stop cleanly at the metal. Reserve the strongest transmitted light for the action.",
+    "space": "View the work square on. Suggest depth through the changing widths of nested arcs and the brightness of the glass. Keep the fine relief of the seams visible."
+  },
+  "motion": {
+    "performance": "Start a gesture at a junction and rotate adjoining pieces in sequence. Carry the marbling with each piece. Let a travelling reflection finish the gesture along the metal.",
+    "camera": "Compose the action in one frontal plane. Move in slowly along a curving seam until a small cluster of panes fills the frame.",
+    "timing": "Give each pose a moment to settle. Let the next shape open in one measured sweep, then let its colour brighten a fraction later."
+  },
+  "avoid": [
+    "Random fragments of equal size",
+    "Fine cracks running through a focal feature",
+    "A single texture sliding across several panes",
+    "White glare that erases the metalwork"
+  ],
+  "test": "Can you trace a seam through the turn and still see the same streak of colour inside its pane?",
+  "suitable": "Lyrical fables, concert films and moments of discovery that can turn on a change of light.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An opalescent white egret touches a ruby glass paper boat beneath a full moon. Curved metal seams divide the blue and green water into panes."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman glances back at a lamp as she runs through slanting rain. Sweeping panes of amber glass form her coat against the deep blue street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Dark lines divide the drummer’s turquoise shirt and the musicians’ ruby jackets into glowing panes."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Panes of cobalt glass frame a silver whale seen from the lantern at the bow."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Dark seams outline the amber glass fingers around a glowing loaf. Steam curls through blue and turquoise panes."
+    }
+  }
+}

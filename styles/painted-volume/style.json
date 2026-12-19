@@ -1,0 +1,94 @@
+{
+  "id": "painted-volume",
+  "name": "Painted Volume",
+  "version": "v001",
+  "family": "Painted 3D",
+  "tagline": "A flicker of expression turns a sculpted face into a living painting.",
+  "tags": [
+    "painterly",
+    "3D",
+    "CGI",
+    "hybrid",
+    "portrait",
+    "character",
+    "acting",
+    "intimate",
+    "dramatic",
+    "cinematic",
+    "mood",
+    "light",
+    "shadow",
+    "brushwork",
+    "atmospheric",
+    "depth",
+    "subtle",
+    "emotion"
+  ],
+  "palette": [
+    {
+      "name": "Deep teal",
+      "hex": "#18323B"
+    },
+    {
+      "name": "Storm",
+      "hex": "#485B6E"
+    },
+    {
+      "name": "Bruised violet",
+      "hex": "#68617B"
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#AD6049"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#FFAE6C"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#F8E3CF"
+    }
+  ],
+  "look": {
+    "line": "Place short, angled paint marks where a surface turns. Let each mark wrap around the solid beneath it. Sharpen the edge at the point of attention and merge two dark shapes at the periphery.",
+    "shape": "Sculpt the largest volumes first and break the planes of the face into uneven facets. Preserve a little asymmetry at the brow and mouth. Group loose details into a few strong tapered shapes.",
+    "colour": "Cast the broad side of the form in cool, coloured shadow. Let a narrow warm light skim across successive planes. Reserve the strongest pinpoint reflection for the instant of recognition.",
+    "space": "Place a soft foreground edge and a distant opening on either side of one sharply resolved plane. Use haze to separate larger silhouettes in a wide view. Leave room in the direction of the gaze."
+  },
+  "motion": {
+    "performance": "Shift the eyes first, let the head catch up and turn the shoulders last. As the face settles, let a small change around the mouth reveal a second thought. Keep painted marks attached to the turning surface.",
+    "camera": "Follow the change of attention with a small lateral move. Let a background light appear or disappear at the edge of the silhouette, then settle close enough to read the eyes.",
+    "timing": "Separate the fast glance from the slower transfer of weight. Hold the final pose long enough for the smallest expression to change while the body stays almost still."
+  },
+  "avoid": [
+    "Brush marks floating across the moving form",
+    "Even gloss across every surface",
+    "A camera move that obscures a change of expression"
+  ],
+  "test": "Through a turn, do the painted facets stay attached to the face and can you tell when the character changes their mind?",
+  "suitable": "An uneasy discovery, an intimate confrontation, a decision made in silence.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with an amber eye leans towards a red paper boat on dark water. Warm strokes pick out the feather tips and folds beneath a softly painted stone arch."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "In a close view, a dark-haired woman glances back over a wet mustard raincoat. An amber streetlamp lights one cheek and catches the slanting rain against cool shadows."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Broad facets of warm light catch a raised arm and a large tilted drum in close-up."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A large painted whale raises its head beyond the sharp angle of a wooden bow."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Short angular brushstrokes model hands in teal shadow. Warm light catches the torn crust and falling crumbs."
+    }
+  }
+}

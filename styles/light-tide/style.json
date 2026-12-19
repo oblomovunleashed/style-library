@@ -1,0 +1,92 @@
+{
+  "id": "light-tide",
+  "name": "Light Tide",
+  "version": "v001",
+  "family": "Immersive projection photography",
+  "tagline": "The light crossing a body continues across the floor long after the body stops.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "live action",
+    "installation",
+    "projection",
+    "digital",
+    "immersive",
+    "light art",
+    "reflection",
+    "colour",
+    "blue",
+    "shadow",
+    "dreamlike",
+    "slow",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Void",
+      "hex": "#040416"
+    },
+    {
+      "name": "Ocean",
+      "hex": "#0A1959"
+    },
+    {
+      "name": "Electric blue",
+      "hex": "#2857EA"
+    },
+    {
+      "name": "Frost",
+      "hex": "#93DDFF"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#71BA38"
+    },
+    {
+      "name": "Glow",
+      "hex": "#F0B562"
+    }
+  ],
+  "look": {
+    "line": "Let a nearly black silhouette interrupt a fine projected pattern. Make the pattern bend around the lit side of a real surface and disappear completely into its shadow.",
+    "shape": "Repeat simple translucent forms by the hundred. Gather them in rounded shoals with large gaps, leaving space for a single figure to interrupt the flow.",
+    "colour": "Keep the darkest areas nearly black. Sweep electric blue into icy white in one region and sharp green through another. Allow a small pool of amber at a point of contact.",
+    "space": "Carry one stream from floor to vertical surfaces. Use reflections to lose the far wall, but keep a clear interruption beneath the nearest solid form."
+  },
+  "motion": {
+    "performance": "Send a figure into the light at a walking pace. Let it stop with one point touching the moving pattern. Continue the colour past the contact and on into the distance.",
+    "camera": "Watch from the height of the point of contact. Rise into a wide oblique view so that a few local lights resolve into a long current.",
+    "timing": "Let the moving light establish its rhythm before the figure enters. Sustain the still pose until the colour has moved well beyond it."
+  },
+  "avoid": [
+    "Glowing outlines around every body",
+    "An even carpet of particles",
+    "A floating graphic that ignores the contours beneath it",
+    "Reflections as sharp and bright as the subject"
+  ],
+  "test": "When a body stops, can you follow the same patch of colour across at least two other surfaces?",
+  "suitable": "Immersive performances, nocturnal reveries and moments where a small action changes the surrounding world.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Light in the shape of winged seeds crosses a white egret above a red paper boat reflected in black water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat looks up towards a streetlamp as blue and green projections cross her back."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer leads musicians past amber lanterns while shapes like glowing wings sweep across his drum."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge whale lit by blue and green projections rises behind a tiny fishing boat on a mirrored expanse of water."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands catch blue and green light as they part a loaf with a glowing amber centre."
+    }
+  }
+}

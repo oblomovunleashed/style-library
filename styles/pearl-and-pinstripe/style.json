@@ -1,0 +1,92 @@
+{
+  "id": "pearl-and-pinstripe",
+  "name": "Pearl and Pinstripe",
+  "version": "v001",
+  "family": "Monochrome studio melodrama",
+  "tagline": "One shoulder catches the light while the eyes behind it give the secret away.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "live action",
+    "classic cinema",
+    "black and white",
+    "monochrome",
+    "silver",
+    "pinstripe",
+    "studio",
+    "dramatic",
+    "1960s",
+    "portrait",
+    "betrayal",
+    "close quarters",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Jet",
+      "hex": "#0E0D10"
+    },
+    {
+      "name": "Coal",
+      "hex": "#252429"
+    },
+    {
+      "name": "Slate",
+      "hex": "#525259"
+    },
+    {
+      "name": "Dove",
+      "hex": "#919196"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#CBCACC"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#F2F2F1"
+    }
+  ],
+  "look": {
+    "line": "Find a clean white sheen at the turn of a dark surface. Let a fine repeated stripe run across the neighbouring surface and bend with its volume.",
+    "shape": "Pair a smooth oval with a more angular shape, close enough to overlap. Keep the eyes in the rear plane as precise as those in front.",
+    "colour": "Work in silver greys from velvet black to pearl. Use a soft pool of light on skin, hardening into a sharp black cast shadow on a distant plane. A tiny hand tint may mark one necessary colour.",
+    "space": "Keep the two planes close together and let a smooth surface meet a finely patterned one. Catch a small piece of furniture or hardware just above the lower edge."
+  },
+  "motion": {
+    "performance": "Plant one person upright and let the other look down and shift to the side. The upright one follows with the eyes before turning the chin and coming to rest.",
+    "camera": "Keep both faces in the same medium shot. Move sideways just enough to exchange which silhouette is in front, then stop as their gazes separate.",
+    "timing": "Hold the upright posture a beat longer than seems comfortable. Let the change of gaze land in a fraction of that time."
+  },
+  "avoid": [
+    "Muddy dark tones",
+    "Soft focus on the observer",
+    "Patterns of equal weight everywhere",
+    "Broad colour washes"
+  ],
+  "test": "With the dialogue muted, can we read which of the two has seen something the other has missed?",
+  "suitable": "Domestic secrets, period drama, psychological tension and the brief moment when an ally becomes a rival.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Two people look at each other while a white egret touches a red paper boat in otherwise black-and-white surroundings."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a pale yellow raincoat looks back beside a striped awning and a row of dark vintage cars."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in pinstripes holds a mallet high, casting a dark shadow on the pale wall behind the band."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Two people turn towards each other in a fishing boat as the moon lights the underside of an enormous whale."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A striped cuff and a pale cuff frame a loaf opening in a shaft of white light."
+    }
+  }
+}

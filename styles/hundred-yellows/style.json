@@ -1,0 +1,94 @@
+{
+  "id": "hundred-yellows",
+  "name": "Hundred Yellows",
+  "version": "v001",
+  "family": "Watercolour landscape animation",
+  "tagline": "A whole hillside shimmers in hundreds of dots of yellow. A tiny figure bends and the eye goes straight to it.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "animation",
+    "2D animation",
+    "painterly",
+    "watercolour",
+    "stipple",
+    "gouache",
+    "hand drawn",
+    "yellow",
+    "pastoral",
+    "panorama",
+    "distance",
+    "lyrical",
+    "wistful",
+    "landscape",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Night blue",
+      "hex": "#163352"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#428B81"
+    },
+    {
+      "name": "Soft jade",
+      "hex": "#9CB98B"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#E8B126"
+    },
+    {
+      "name": "Straw",
+      "hex": "#F7DE73"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#EB9348"
+    }
+  ],
+  "look": {
+    "line": "Scatter fine dry strokes over translucent washes. Let tiny stipples of opaque pigment collect at each turn of a surface. Give a moving shape one clean, spare pencil edge.",
+    "shape": "Compress large forms into long, low bands and link them with one dark wandering line. Make the figures small, with simple silhouettes and a single readable bend at the waist.",
+    "colour": "Build yellows from straw through marigold to apricot, then thin them towards soft jade in the distance. For night, move the same points of brightness into a deep blue field.",
+    "space": "Let the environment occupy most of the view. Take a thin path from the near edge through a succession of horizontal layers towards a small, clean patch of colour."
+  },
+  "motion": {
+    "performance": "Let two small forms hold still side by side. One folds down slowly from the waist, reaches for something and stops low. Keep the companion upright to measure the change.",
+    "camera": "Hold a broad panorama with enough foreground texture to suggest a long walk. Let a few tiny motes cross the nearest plane while the far contours stay fixed.",
+    "timing": "Give the viewer a few seconds to discover the pair. Break the stillness with one downward motion, wait at its lowest point, then begin a much slower return."
+  },
+  "avoid": [
+    "Thick black contours",
+    "A uniform scatter of dots",
+    "Bright detail behind every silhouette",
+    "Zooming in to explain the gesture"
+  ],
+  "test": "Can a single bend in a small figure catch the eye across a wide field of sparkling paint?",
+  "suitable": "First encounters, pastoral journeys, memories of a place and stories where the audience should savour a change of season.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret bends towards a red paper boat in a pond framed by golden flowers and layers of misty hills."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat runs down a winding road above terraced fields and looks towards a lamp on the bend."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a band past golden lights into a village beneath a hillside of deep blue trees."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale scatters golden specks of water above a little fishing boat in a moonlit blue bay."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A baker tears a golden loaf over woven cloth patterned like the fields of a distant hillside."
+    }
+  }
+}

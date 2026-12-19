@@ -1,0 +1,89 @@
+{
+  "id": "midwinter-orbit",
+  "name": "Midwinter Orbit",
+  "version": "v001",
+  "family": "Aerial light choreography",
+  "tagline": "Hundreds of lights go dark together. A single blue arc gives away the next shape.",
+  "tags": [
+    "christmas",
+    "winter",
+    "night",
+    "drone ballet",
+    "lights",
+    "point cloud",
+    "pinpricks",
+    "constellations",
+    "festive",
+    "spectacle",
+    "choreography",
+    "spacious"
+  ],
+  "palette": [
+    {
+      "name": "Black ice",
+      "hex": "#040611"
+    },
+    {
+      "name": "Bluebell",
+      "hex": "#4763EF"
+    },
+    {
+      "name": "Polar mint",
+      "hex": "#4CDECF"
+    },
+    {
+      "name": "Ice light",
+      "hex": "#E1EBFF"
+    },
+    {
+      "name": "Window gold",
+      "hex": "#FFC466"
+    },
+    {
+      "name": "Berry",
+      "hex": "#F14152"
+    }
+  ],
+  "look": {
+    "line": "Draw each edge as a row of separate lights. Leave at least a point of darkness between neighbours, even around the tightest bend.",
+    "shape": "Curve parallel rows around the volume. Let the far side disappear into a dark pocket so a turn reads from a distance.",
+    "colour": "Set blue, mint and white points against deep indigo. Gather a few warmer lights where the eye should land. Reserve full brightness for the leading edge.",
+    "space": "Set a thin strip of ordinary lights near the foot of the frame. Leave a dark gap above it before the immense floating figure begins."
+  },
+  "motion": {
+    "performance": "Send a ripple of brightness round one edge. Dim the interior first, then let rows peel away in groups. Reassemble a new curve around a few lights that stayed in view.",
+    "camera": "Hold a wide view with the horizon still. Change vantage only when the new shape is clear enough to recognise from the side.",
+    "timing": "Give the eye a full beat to recognise the silhouette. Spend longer rearranging the dim rows than lighting the new outline. Hold the final warm accent."
+  },
+  "avoid": [
+    "Unbroken neon outlines",
+    "Random showers of sparks",
+    "Uniform brightness on both sides of a form",
+    "A horizon that moves with the lights"
+  ],
+  "test": "Can you follow one chain of lights through the dark interval and recognise the new shape before its centre lights up?",
+  "suitable": "A grand reveal, a transformation across a winter sky, or a quiet finale that brings a crowd together.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret drawn in hundreds of white lights lowers its beak towards a little red folded paper boat above the dark river. A gold star tops a blue fir."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat made of pinpoints of light glances back at a wreath on a streetlamp, her stride reflected in the wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A towering drummer lifts a red-tipped mallet under a string of lanterns. Hundreds of tiny gold lights curl into a brass horn behind him."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Arching rows of icy lights form a whale above a tiny fishing boat. One amber lantern shines beneath a crescent moon and a snowflake."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands in cool white lights pull a golden loaf in half. Steam curls towards a star above the glowing crumb."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "apricot-margins",
+  "name": "Apricot Margins",
+  "version": "v001",
+  "family": "Minimal pencil and gouache animation",
+  "tagline": "A broad peach shape hangs on an empty page until a ruled line arrives to give it weight.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "animation",
+    "2D animation",
+    "independent",
+    "hand drawn",
+    "minimalist",
+    "gouache",
+    "pencil",
+    "surreal",
+    "scale",
+    "dry humour",
+    "cream paper",
+    "negative space",
+    "stillness",
+    "arthouse",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EDE4CD"
+    },
+    {
+      "name": "Powder",
+      "hex": "#B1B9CA"
+    },
+    {
+      "name": "Violet pencil",
+      "hex": "#706580"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#DCA080"
+    },
+    {
+      "name": "Pale blush",
+      "hex": "#EBC1A9"
+    },
+    {
+      "name": "Wood",
+      "hex": "#B09374"
+    }
+  ],
+  "look": {
+    "line": "Lay a thin pool of gouache across warm paper. Leave most of its outer edge free of line. Put a few fine violet pencil marks at the joints and where two forms press together.",
+    "shape": "Give a soft, heavy curve very small features and surprisingly delicate extremities. Bring one rigid, precisely ruled detail up against it at a different scale.",
+    "colour": "Let warm ivory occupy most of the picture. Float peach and powder blue on top, with a tiny violet or earthy accent. Keep the paper grain visible through the paint.",
+    "space": "Leave half the field untouched. Arrange the action off-centre and let a small fragment at the edge imply the rest of the space. One impossible change in size should feel perfectly ordinary."
+  },
+  "motion": {
+    "performance": "Hold a weighty pose with almost no support. Bring a hard edge in from the margin to meet it. Let one soft fold settle and one tiny extremity curl over the edge.",
+    "camera": "Stay square to the paper. Keep the figure steady while a supporting object turns into place. For a closer view change the scale of the figure abruptly and retain the same blank ground.",
+    "timing": "Dwell in the apparent impossibility. Slide the missing detail into place a little faster than expected, then allow one slow movement to confirm contact."
+  },
+  "avoid": [
+    "Heavy outer outlines",
+    "Decorative texture in the blank area",
+    "An explained perspective grid",
+    "Many simultaneous changes of scale"
+  ],
+  "test": "Does a single tiny line change whether a large shape seems suspended or supported?",
+  "suitable": "Wry visual essays, small philosophical puzzles, dry comedy and stories about self-perception.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A plump white egret on threadlike legs bends over a tiny red paper boat beside a long, narrow jetty."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a ballooning yellow coat hurries away from a small crooked lamp across a pale strip of wet road."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A huge peach drum leads a procession out of a patch of blue night and into blank cream paper."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A powder-blue whale rises beside a tiny lantern boat beneath a peach crescent moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two broad peach hands open a tiny loaf as blue wisps of steam curl into blank paper."
+    }
+  }
+}

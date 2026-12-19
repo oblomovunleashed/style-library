@@ -1,0 +1,93 @@
+{
+  "id": "silver-relief",
+  "name": "Silver Relief",
+  "version": "v001",
+  "family": "Pinscreen animation",
+  "tagline": "An edge catches silver light. A whole world swells out of the same grey surface.",
+  "tags": [
+    "pinscreen",
+    "pin screen",
+    "relief",
+    "stipple",
+    "shadow",
+    "black and white",
+    "monochrome",
+    "silver",
+    "sculptural",
+    "atmospheric",
+    "luminous",
+    "dream",
+    "surreal",
+    "optical",
+    "transformation",
+    "slow"
+  ],
+  "palette": [
+    {
+      "name": "Pearl",
+      "hex": "#F1EFEB"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C3C1BF"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#89888B"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#505054"
+    },
+    {
+      "name": "Soft black",
+      "hex": "#18181B"
+    },
+    {
+      "name": "Tinted carmine",
+      "hex": "#B01A21"
+    }
+  ],
+  "look": {
+    "line": "Model edges with a shift from tiny dark points to closely spaced light points. Give the side facing the light a narrow silver rim that fades across the round of the form.",
+    "shape": "Build rounded rises and scooped hollows across a single plane. Simplify a distant figure into a dark swelling with one light edge and keep the same fine grain at every depth.",
+    "colour": "Work in a long scale of silver greys, saving velvet black for the deepest recesses. If a colour is needed, tint one area without losing the surface texture.",
+    "space": "Repeat a rounded form at shrinking scales. Run a light path between dark masses, keeping one near edge strong enough to measure the distance travelled."
+  },
+  "motion": {
+    "performance": "Move the crest of light just ahead of a swelling shadow so that a form seems to rise out of the ground. Let a narrow highlight escape across an adjacent shape before both settle.",
+    "camera": "Start with a fixed foreground edge. Move slowly through it, allowing the middle distance to grow until it fills the picture. Keep the texture registered to the screen.",
+    "timing": "Build depth gradually. Interrupt that slow change with a fine, fast travelling mark. Let the eye find the original form again before the next change begins."
+  },
+  "avoid": [
+    "Thick drawn outlines",
+    "Large visible metal studs",
+    "Fine grain that slides with the subject",
+    "Flat black shapes without interior modelling"
+  ],
+  "test": "As a shape travels, does its highlight pass from one region to the next while the underlying field of points stays in place?",
+  "suitable": "Dream logic, a crossing into another world or an ordinary object taking on a new scale.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A stippled silver egret touches a red paper boat. Pale concentric ripples rise out of dark water below rounded grey hills."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat runs right, looking back towards a haloed lamp. The curved street, roofs and folds of her coat emerge from silver stipple."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Silvery relief shadows give shape to the marching musicians beneath a high arched bridge."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Silver pinpoints model a humpback’s rounded brow and rolling waves. A red light glows from the little fishing boat just off its nose."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A silver stipple models the fingers and apron of a baker. Raking light catches the split in a brown loaf and the crumbs below."
+    }
+  }
+}

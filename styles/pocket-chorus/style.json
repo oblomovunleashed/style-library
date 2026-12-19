@@ -1,0 +1,93 @@
+{
+  "id": "pocket-chorus",
+  "name": "Pocket Chorus",
+  "version": "v001",
+  "family": "Expressive ensemble 3D animation",
+  "tagline": "Three faces look up at once. One of them is already looking sideways to see what the others think.",
+  "tags": [
+    "Korea",
+    "Korean",
+    "animation",
+    "digital",
+    "3D animation",
+    "webtoon",
+    "comedy",
+    "ensemble",
+    "expressions",
+    "bright",
+    "rounded",
+    "pink",
+    "emotional",
+    "playful",
+    "reactions",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Midnight",
+      "hex": "#1C3260"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#4276C2"
+    },
+    {
+      "name": "Clear blue",
+      "hex": "#50ACD1"
+    },
+    {
+      "name": "Blush",
+      "hex": "#F0A8BE"
+    },
+    {
+      "name": "Butter",
+      "hex": "#FFCE64"
+    },
+    {
+      "name": "Shell",
+      "hex": "#F9F0EA"
+    }
+  ],
+  "look": {
+    "line": "Make a clean round edge and let light roll gradually across it. Keep the brows as thin arcs. Save the crispest fleck of white for the eye.",
+    "shape": "Set a large head above compact limbs. Use a generous iris, a hint of a nose and warm round cheeks. Give each member of the group a different mouth shape or lid height.",
+    "colour": "Play cornflower and cyan against pink reflected light and a buttery yellow accent. At night, deepen the same blues while keeping a warm blush on the cheeks.",
+    "space": "Place the closest reaction beside the camera and stagger smaller ones behind it. Leave a narrow strip of clear colour between adjacent heads. Let the rear faces stay readable."
+  },
+  "motion": {
+    "performance": "Send the eyes upwards first. One face creases into laughter, a second stays wide-eyed and a third glances across. Let one pair of lips part and close again without moving the chin.",
+    "camera": "Begin low enough to put the group against a plain field of colour. Pick out the least certain reaction in close view, holding the edge of a neighbour in the shot.",
+    "timing": "Bring the first reactions close together. Save one small, slower change of expression for the beat after the others finish."
+  },
+  "avoid": [
+    "Identical reactions across a crowd",
+    "Brows hidden under hair",
+    "Plastic shine across every surface",
+    "Very shallow focus across the group"
+  ],
+  "test": "Can we tell who is delighted and who is worried before the camera moves in?",
+  "suitable": "Ensemble comedy, private doubts in a cheerful crowd and buoyant scenes that turn on a single reaction.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A wide-eyed white egret examines a red paper boat while two startled frogs watch across the pond."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat and several passing pedestrians turn beneath a pink lamp on a wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a curled moustache leads a blue and gold brass band beneath pink lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Two people in a fishing boat look up in surprise and delight as a blue whale peers down at them."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A pair of rounded hands opens a steaming roll to reveal a pink spiral in its centre."
+    }
+  }
+}

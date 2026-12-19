@@ -1,0 +1,87 @@
+{
+  "id": "ink-and-air",
+  "name": "Ink & Air",
+  "version": "v001",
+  "family": "Watercolour",
+  "tagline": "A dark, restless line. A long pause in a field of light.",
+  "tags": [
+    "ink",
+    "spare",
+    "lyrical",
+    "quiet",
+    "slow",
+    "minimal",
+    "contemplative",
+    "atmospheric",
+    "held poses",
+    "hand-drawn",
+    "negative space"
+  ],
+  "palette": [
+    {
+      "name": "Paper",
+      "hex": "#F3EEE6"
+    },
+    {
+      "name": "Straw light",
+      "hex": "#F4D6A5"
+    },
+    {
+      "name": "Mist",
+      "hex": "#BEC5CF"
+    },
+    {
+      "name": "Slate",
+      "hex": "#627184"
+    },
+    {
+      "name": "Carbon",
+      "hex": "#29292A"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#BC3929"
+    }
+  ],
+  "look": {
+    "line": "Let a dark nib skip, swell under weight and taper to a hairline. A second loose stroke may wander just beyond the silhouette.",
+    "shape": "Keep the proportions observed and the gesture legible in silhouette. Let the angle of a joint carry more feeling than the face.",
+    "colour": "Float cool, transparent washes over warm paper. Leave the lightest planes open. Save a single saturated note for the point of attention.",
+    "space": "Leave room around the action. Give the nearest form a decisive edge and let the far paint dissolve. Protect the small gap between two shapes."
+  },
+  "motion": {
+    "performance": "Let the eyes lead a small transfer of weight. Settle into a pose and allow one secondary movement to finish alone.",
+    "camera": "Start with a held frame. Move only when a shift of distance changes what we understand. Keep the background wash steady.",
+    "timing": "Allow a pause before and after the main gesture. For a four-second test, spend the first second waiting, two on the change and one on the aftermath."
+  },
+  "avoid": [
+    "A uniform outline around every shape",
+    "Equal detail in every plane",
+    "A drifting camera filling a deliberate pause"
+  ],
+  "test": "With sound off, does one small change in posture read across the empty space while the painted distance stays quiet?",
+  "suitable": "Quiet encounters, a difficult decision, a moment of relief.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A slim white egret stretches its neck to a tiny red paper boat on a pale estuary. A slate headland fades into mist."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A traveller in a loose yellow wash strides past a pale pool of lamplight on nearly blank watercolour paper."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Grey and gold washes dissolve the crowd around the drummer’s raised arm."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "An ink wash of dark sea and moonlight surrounds a surfacing whale and a small amber lamp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Loose ink lines follow the baker's fingers. The torn centre of the loaf shines white against a blue-grey watercolour wash."
+    }
+  }
+}

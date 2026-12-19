@@ -1,0 +1,89 @@
+{
+  "id": "sunlit-storybook",
+  "name": "Sunlit Storybook",
+  "version": "v001",
+  "family": "Watercolour",
+  "tagline": "Fine brown contours, warm rounded shapes and a curious little bounce.",
+  "tags": [
+    "fine line",
+    "playful",
+    "warm",
+    "gentle",
+    "storybook",
+    "pastel",
+    "bright",
+    "curiosity",
+    "rounded",
+    "light",
+    "children",
+    "hand-drawn",
+    "expressive"
+  ],
+  "palette": [
+    {
+      "name": "Cream",
+      "hex": "#FFF0D7"
+    },
+    {
+      "name": "Honey",
+      "hex": "#F5BB58"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#A9BF72"
+    },
+    {
+      "name": "Periwinkle",
+      "hex": "#A7C6EB"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#69452F"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#E3623F"
+    }
+  ],
+  "look": {
+    "line": "Draw a fine, continuous warm-brown contour. Group a few short ticks at changes of surface. Keep their thickness even through the pose.",
+    "shape": "Build rounded, easy-to-read masses with a slight asymmetry. Give a tilt, a small eye and one flexible detail room to express curiosity.",
+    "colour": "Keep the moving shape warm and simply painted. Layer cooler, pale washes behind it. Use colour temperature to separate the two even in bright light.",
+    "space": "Let soft layers of scenery reach the edges. Frame the action with two or three foreground details and leave clear light behind the face and hands."
+  },
+  "motion": {
+    "performance": "Notice, gather, spring, settle. Lead with the gaze, follow with a rounded body arc, then let one loose detail catch up.",
+    "camera": "Hold the surroundings steady through the reaction. Follow a travelling subject gently, then settle in time to see the next expression.",
+    "timing": "Alternate a quick action with an easy-to-read rest. In a four-second test, allow a glance, a brisk response, a tiny rebound and a long enough hold to read the new pose."
+  },
+  "avoid": [
+    "Thick black silhouette strokes",
+    "A constant elastic bounce",
+    "Background detail competing with an expression"
+  ],
+  "test": "Can the eye follow the quick action and read the resting pose without losing the delicate contour against the scenery?",
+  "suitable": "Small discoveries, gentle comedy, playful exchanges and everyday adventures.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A round, honey-coloured young egret leans towards a red paper boat. Yellow irises frame a bright blue inlet with layered green hills."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A smiling traveller skips through a puddle in red boots between pink hollyhocks and a row of seaside cottages."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A cheerful drummer marches along a sunlit wash of pavement under a string of lights."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "In warm watercolour, a humpback raises a dripping flipper beside a moonlit fishing boat. A fisher leans across the bow toward the whale."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fine brown contours surround two hands and a golden loaf. Red flowers, a checked cloth and a bowl of flour frame a watercolour view of green hills."
+    }
+  }
+}

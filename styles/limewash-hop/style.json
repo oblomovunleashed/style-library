@@ -1,0 +1,90 @@
+{
+  "id": "limewash-hop",
+  "name": "Limewash Hop",
+  "version": "v001",
+  "family": "High-key dance musical",
+  "tagline": "Two crossed lines spring apart in a burst of colour against white stone.",
+  "tags": [
+    "India",
+    "Indian",
+    "Tamil",
+    "Tamil Nadu",
+    "live action",
+    "music video",
+    "dance",
+    "musical",
+    "comedy",
+    "high key",
+    "choreography",
+    "bright",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Limewash",
+      "hex": "#F9ECE2"
+    },
+    {
+      "name": "Paving",
+      "hex": "#C6B9AF"
+    },
+    {
+      "name": "Hibiscus",
+      "hex": "#D51866"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#F7D342"
+    },
+    {
+      "name": "Gilt",
+      "hex": "#C48938"
+    },
+    {
+      "name": "Palm",
+      "hex": "#455537"
+    }
+  ],
+  "look": {
+    "line": "Use clean, brightly lit real surfaces with soft, short shadows. Hold the head sharp and let only the fastest extremity soften at the height of a step.",
+    "shape": "Set a crossed pair of diagonals against broad white curves. Spring them open into an asymmetrical fan. Repeat the angle in a figure further away.",
+    "colour": "Cover most of the view in pale cream and chalk white. Make a few vivid shapes of fuchsia and lemon and let glints of gold punctuate the turn. Keep a bright set even after dark.",
+    "space": "Leave visible ground below the feet. Frame the central action between low, rounded openings with space for secondary performers to answer on either side."
+  },
+  "motion": {
+    "performance": "Cross one foot over the other. Compress the knees, flick the elbows away from the ribs and land with feet apart. Tip the head towards the partner as the body rebounds.",
+    "camera": "Use a lightly wide frontal view with room for sideways travel. Match the pace of a travelling step and stop before the rebound.",
+    "timing": "Spend a brief suspended instant in the crossed pose. Open in a quick burst, land and give the answer a small delay."
+  },
+  "avoid": [
+    "Muddy shadows",
+    "Large competing blocks of dark wardrobe",
+    "A cut that hides the landing",
+    "Rigid symmetry in the final pose"
+  ],
+  "test": "Can the eye follow the crossing and opening of the limbs from head to foot even with several people joining in?",
+  "suitable": "Flirtation, comic challenges, ensemble dance and buoyant product films.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a red paper boat in a courtyard pool as dancers leap between white arches and pink flowers."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat crosses a wet terrace in one long step, trailing a pink scarf beside a glowing streetlamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer in bright pink and white raises her mallet as the brass band rounds a moonlit corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Two dancers leap on a flowered terrace as a whale surfaces beside a tiny lantern-lit boat in the moonlit bay."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands with gold bangles and pink cuffs pull a warm loaf apart over a bright courtyard, crumbs flying."
+    }
+  }
+}

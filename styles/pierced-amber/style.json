@@ -1,0 +1,91 @@
+{
+  "id": "pierced-amber",
+  "name": "Pierced Amber",
+  "version": "v001",
+  "family": "Jointed leather shadow theatre",
+  "tagline": "Light passes through tiny cuts in the costume and turns dark where two pieces cross.",
+  "tags": [
+    "China",
+    "Chinese",
+    "puppetry",
+    "shadow theatre",
+    "traditional",
+    "handmade",
+    "silhouette",
+    "translucent",
+    "cutwork",
+    "articulated",
+    "pierced leather",
+    "backlit",
+    "performance",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Silk",
+      "hex": "#FFF4D9"
+    },
+    {
+      "name": "Honey",
+      "hex": "#D59B38"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#A74127"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#722321"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#4F6A39"
+    },
+    {
+      "name": "Dark hide",
+      "hex": "#301D18"
+    }
+  ],
+  "look": {
+    "line": "Cut one sharp outside contour, then pierce dots, slits and curls into selected panels. Show a small dark pin at the joint and allow a fine rod shadow near the base.",
+    "shape": "Build every articulated figure from a rigid trunk, separate hinged segments and a tapered profile. Keep the face nearly clear against a densely worked cuff or collar.",
+    "colour": "Shine warm light through ivory silk. Dye thin parts honey, garnet and leaf green. Deepen the colour where the layers cross and leave the perforations luminous.",
+    "space": "Press the main pose close to the screen. Lift a trailing element a little farther away to soften its shadow. Separate the moving pieces with clear stretches of lit cloth."
+  },
+  "motion": {
+    "performance": "Brace the torso. Swing the upper arm from its pin, let the forearm snap straight, then fold it down past the body. Free the tip to wobble as it settles.",
+    "camera": "Look straight at the screen. Hold a steady medium view that includes both extremes of the sweep and the darkening at the overlap.",
+    "timing": "Prepare with a short lift. Make the extension fast, hold the silhouette just long enough to read, then let the return swing take longer."
+  },
+  "avoid": [
+    "Solid black throughout",
+    "Flexible rubber joints",
+    "A free orbit around the puppet",
+    "Intricate cutting on every surface"
+  ],
+  "test": "Can you locate the pivot and see both the clear holes and the darkening overlap during the swing?",
+  "suitable": "Legend, witty confrontations, ceremonial entrances and stories told on a small stage.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An ivory egret puppet with a pierced wing and pinned neck touches a ruby paper boat on cut green waves."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A jointed running figure in a translucent amber raincoat raises a hand towards a filigree lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A red shadow puppet leads the musicians with an amber drum, its pierced rim shining on the screen."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark pierced whale rises through green waves above a tiny red craft under a luminous round moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Amber puppet hands in pierced cuffs break a dark loaf apart beneath two intricate spirals of steam."
+    }
+  }
+}

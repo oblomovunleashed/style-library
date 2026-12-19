@@ -1,0 +1,92 @@
+{
+  "id": "prism-impact",
+  "name": "Prism Impact",
+  "version": "v001",
+  "family": "Geometric action anime",
+  "tagline": "A dark shape races straight at you and the light splinters around it.",
+  "tags": [
+    "Japan",
+    "Japanese",
+    "animation",
+    "anime",
+    "action",
+    "geometric",
+    "2D",
+    "3D",
+    "hybrid",
+    "facets",
+    "neon",
+    "angular",
+    "fast",
+    "foreshortening",
+    "East Asia"
+  ],
+  "palette": [
+    {
+      "name": "Midnight pine",
+      "hex": "#092522"
+    },
+    {
+      "name": "Blue violet",
+      "hex": "#51497A"
+    },
+    {
+      "name": "Arc blue",
+      "hex": "#6FDDFB"
+    },
+    {
+      "name": "Glacier",
+      "hex": "#A2FADF"
+    },
+    {
+      "name": "Shock pink",
+      "hex": "#FA63CA"
+    },
+    {
+      "name": "Flash",
+      "hex": "#F1FFF8"
+    }
+  ],
+  "look": {
+    "line": "Use a hard boundary between colour planes. Define a corner with two fine slivers of light and allow a single unbroken curve to cut across all the straight edges.",
+    "shape": "Push one limb or leading plane very close to the lens. Narrow the trailing shape into a sharp wedge and let the width of the shoulders reach both margins.",
+    "colour": "Place a deep green-black silhouette against bright mint with a second violet shadow. Strike the leading edge with icy white and send one hot pink accent the other way.",
+    "space": "Aim converging edges past the viewer. Keep the point of contact clear against a broad, luminous space, then allow one form to fill almost the whole field."
+  },
+  "motion": {
+    "performance": "Draw back, spread wide and launch with the whole torso. Release the narrowest extremity last and draw a long, curved trace through the direction of travel.",
+    "camera": "Start on the line of approach. Let the figure pass so close that the extremities leave the frame. Pick up its progress in a wider profile with the trajectory still visible.",
+    "timing": "Hold for a sliver of time before launching. Accelerate hard, briefly obscure the view, then give the arc a longer moment to fade."
+  },
+  "avoid": [
+    "Uniform tiny shards filling every gap",
+    "Broad glowing halos that dissolve the corners",
+    "A constant middle distance",
+    "Slow, even approach"
+  ],
+  "test": "Does the advancing shape become almost unreadably large just before the curve explains where it went?",
+  "suitable": "Races, impossible leaps, feats of speed and moments when a decision changes everything.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret sweeps a pointed golden bill towards a red paper boat amid sharp wedges of mint, white and violet."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman glances back above the huge yellow collar of her raincoat, a pink streetlamp reflected in the road."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A woman raises a mallet that draws a bright arc above a huge bass drum, with musicians and a cheering crowd behind her."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale launches above the bow of a tiny fishing boat in a crescent of pink spray and shards of mint light."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Sharp violet shadows mark the knuckles of two hands pulling a loaf apart as angular golden crumbs fly upwards."
+    }
+  }
+}

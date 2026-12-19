@@ -1,0 +1,46 @@
+# Working with the Style Library
+
+The [gallery](index.html) and [catalogue](CATALOG.md) work without setup. If someone wants to browse, point them to the collection or a few relevant entries. If they name a direction, go straight to its folder.
+
+## Choose a direction
+
+Start with what the viewer should notice and feel. For an open brief, use `medium`, `family`, `tags` and `suitable` to find two or three candidates. Compare the **same study** in each. Recommend one and explain the choice in terms of the user's scene. For a moment of hesitation, would the audience notice a shifting eye or a pause in a repeated pattern?
+
+## Read the five studies
+
+Open `styles/<id>/style.json`. Resolve `studies.<scene>.file` relative to that folder. Its `README.md` shows the five images together, as in [Black and Bone](styles/black-and-bone/README.md).
+
+| Study | What to look for |
+| --- | --- |
+| Egret | Follow the contour into empty space. Find the smallest colour accent. |
+| Traveller | Check how the face, clothing and light direct the eye. |
+| Parade | Trace the main gesture through the crowd. What detail disappears at a distance? |
+| Whale | See what happens to edges, shadow and texture on a much larger form. |
+| Bread | Inspect the point of contact up close. How few marks describe the material? |
+
+View all five together, then open the extremes of scale at full size. If you only have text access, use the rules and captions and say which visual checks remain open.
+
+## Apply the rules
+
+Keep the user's characters, setting and action. Translate `look` into specific decisions about edges, shapes, colour placement and depth. Treat the palette as a guide. Carry over the relationships that recur across the studies. Leave their props and compositions behind.
+
+Record `id@version` and the chosen rules in the project brief. If a requested version is missing, flag the mismatch before substituting another. For moving work, use `motion` to describe what moves first, where the camera sits and how long the reaction lasts.
+
+If pairing styles, name both revisions and assign each a role. Explain how you will resolve any conflict. For example, keep the photographed setting of **Painted Double** and borrow the delayed third beat of **Wax Interval**. The painted figure pauses while the street behind it keeps moving.
+
+### Example · Black and Bone
+
+> **black-and-bone@v002** · A conductor hears the wrong note. Merge the orchestra into one black mass. Leave a bone-white profile above it and one vermilion cuff button. Keep grey in a distant patch of charcoal. Hold the shoulders still. The pupils shift left, one brow rises, then the baton stops.
+
+Check the result against `avoid` and `test`. Here, the wide view and the close-up should both read as two flat inks and a single accent at thumbnail size. If the close-up gains grey shading, take it out and compare again. Verify timing on moving footage. With stills alone, describe the motion as a proposal.
+
+## Optional command line
+
+From the repository root with Python 3.9 or later, try these read-only commands.
+
+```sh
+python3 library.py list ink
+python3 library.py show black-and-bone@v002
+python3 library.py brief black-and-bone@v002
+python3 library.py brief painted-double@v001 --motion wax-interval@v001
+```

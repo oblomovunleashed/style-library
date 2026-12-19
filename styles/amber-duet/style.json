@@ -1,0 +1,93 @@
+{
+  "id": "amber-duet",
+  "name": "Amber Duet",
+  "version": "v001",
+  "family": "Single-spot performance cinema",
+  "tagline": "Two forms share a small island of light, taking turns to catch its brightest edge.",
+  "tags": [
+    "Latin America",
+    "Latin American",
+    "Puerto Rico",
+    "Puerto Rican",
+    "Caribbean",
+    "live action",
+    "cinematography",
+    "music video",
+    "salsa",
+    "dance",
+    "backlight",
+    "theatrical",
+    "black",
+    "amber",
+    "romantic",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Void",
+      "hex": "#09090D"
+    },
+    {
+      "name": "Velvet",
+      "hex": "#2A1B1A"
+    },
+    {
+      "name": "Mahogany",
+      "hex": "#673521"
+    },
+    {
+      "name": "Caramel",
+      "hex": "#AF622F"
+    },
+    {
+      "name": "Glitter",
+      "hex": "#E5AB57"
+    },
+    {
+      "name": "Satin",
+      "hex": "#F8E7C5"
+    }
+  ],
+  "look": {
+    "line": "Let a high backlight pick out a thin halo and a handful of sparkling points. Preserve the softness of moving edges and a restrained glow around the hottest highlights.",
+    "shape": "Pair one open, curving silhouette with a more compact form. Keep a slim opening between them until the gesture brings them together.",
+    "colour": "Place one pale ivory surface beside one that breaks gold into tiny flashes. Let all remaining colour sink gradually through copper to black.",
+    "space": "Light a small oval low in an otherwise empty frame. Long diagonal shadows describe the floor. In close view keep the far side of each form lost in black."
+  },
+  "motion": {
+    "performance": "Move one partner forward as the other yields. Shift the balance through the point where they meet. Let the second shape arc back up into the light.",
+    "camera": "Establish the full pool of light, then move close enough to read a transfer of weight. Pass a little to one side as the pair turn.",
+    "timing": "Lead with a short step, make the shared turn more fluid and linger at the farthest point of the bend. Let the return land cleanly."
+  },
+  "avoid": [
+    "Multiple equally strong coloured lights",
+    "Revealing the entire room",
+    "Glitter at the same intensity everywhere",
+    "Losing the supporting figure during a turn"
+  ],
+  "test": "Can we tell which partner is supporting the other from the shifting outline of gold alone?",
+  "suitable": "A dance of attraction, a reunion, a performance portrait or a delicate exchange between objects.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A single pool of amber light outlines a white egret leaning towards a red paper boat on a black flooded stage."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a flowing yellow raincoat glances at a solitary streetlamp as raindrops sparkle against the darkness."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "An ivory-clad drummer turns into amber light, his raised mallet casting a shadow across the drum as the band follows."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A fisherman reaches out to a whale from a little wooden boat, both edged in gold beneath a shaft of moonlight."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "In a dark room a beam of amber light picks out two hands and the steaming strands of a freshly parted loaf."
+    }
+  }
+}

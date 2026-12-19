@@ -1,0 +1,94 @@
+{
+  "id": "object-play",
+  "name": "Object Play",
+  "version": "v001",
+  "family": "Found-object animation",
+  "tagline": "Everyday things change jobs in the instant they touch.",
+  "tags": [
+    "found objects",
+    "object animation",
+    "stop motion",
+    "replacement",
+    "practical",
+    "still life",
+    "playful",
+    "miniature",
+    "wit",
+    "tactile",
+    "tabletop",
+    "visual pun",
+    "transformation",
+    "surprise",
+    "quick",
+    "surreal",
+    "crisp"
+  ],
+  "palette": [
+    {
+      "name": "Pearl",
+      "hex": "#F4E3C9"
+    },
+    {
+      "name": "Brass",
+      "hex": "#D99D3D"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#754020"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#1C1716"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#007D86"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#CD1019"
+    }
+  ],
+  "look": {
+    "line": "Use the real edges of ordinary objects. Keep a familiar seam, scratch or fastening visible so the viewer can recognise each piece after reading the larger picture.",
+    "shape": "Choose two different things with a shared profile. Assemble a larger silhouette from the fewest pieces that make its gesture clear, with room between them for the next change.",
+    "colour": "Match one colour or reflective quality across an exchange. Give each surface its own sheen. Light from one side so that contact shadows tie the pieces to a common ground.",
+    "space": "Stage the event on a single tactile surface. Leave an open area on the side where new pieces will land. Let one familiar object communicate the scale."
+  },
+  "motion": {
+    "performance": "Approach with an ordinary physical action. At contact, replace one part with a different object of matching size or an equivalent cluster. Let each piece settle according to its mass and shape.",
+    "camera": "Hold a close, slightly elevated or overhead view with the contact in clear focus. Keep the work surface and the direction of light steady across the substitution.",
+    "timing": "Give the first arrangement time to read. Make the exchange in a single beat and allow the result to register. Repeat faster once the viewer knows where to look."
+  },
+  "avoid": [
+    "Blending the objects through a soft dissolve",
+    "Unmotivated swaps away from the contact",
+    "Clutter that hides the silhouette",
+    "Floating pieces with disconnected shadows"
+  ],
+  "test": "At the moment of exchange, does the physical action continue cleanly while the viewer recognises a second use for the new object?",
+  "suitable": "Visual jokes, wordless demonstrations and surprising transformations that reward a second viewing.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A spool, pearl buttons and a curling cord form an egret with a needle for a bill. A red paper boat rests on teal ribbon amid rings of blue beads."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with a thread bob, button hands and hairpin legs runs along a zip in a yellow raincoat. She looks back at a safety-pin streetlamp through falling silver pins."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A peg beats a jar lid with a matchstick as a bottle opener and a key play a thimble and a brass funnel."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue kettle becomes a whale, spouting threads beside a little glowing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fingers made from wooden clothes pegs break a spongy loaf. Metal springs gleam beside the crust."
+    }
+  }
+}

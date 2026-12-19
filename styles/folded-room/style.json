@@ -1,0 +1,89 @@
+{
+  "id": "folded-room",
+  "name": "Folded Room",
+  "version": "v001",
+  "family": "Ink and paper puppets",
+  "tagline": "A crease becomes a joint. One real texture slips inside the drawing.",
+  "tags": [
+    "Iran",
+    "Middle Eastern",
+    "Middle East",
+    "Handmade",
+    "Iranian",
+    "stop motion",
+    "mixed media",
+    "miniature",
+    "cardstock",
+    "cloth",
+    "ink",
+    "forced perspective",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EEDBC0"
+    },
+    {
+      "name": "Paperboard",
+      "hex": "#B69A7D"
+    },
+    {
+      "name": "Nib",
+      "hex": "#271D19"
+    },
+    {
+      "name": "Gingham",
+      "hex": "#738EA4"
+    },
+    {
+      "name": "Cloth",
+      "hex": "#C2862B"
+    },
+    {
+      "name": "Fold",
+      "hex": "#AC2D1A"
+    }
+  ],
+  "look": {
+    "line": "Double a thin hand-drawn line at a cut edge. Keep small ticks and hinges visible at natural breaks.",
+    "shape": "Score flat planes along joints. Bend them just enough to cast a narrow real shadow across a drawing.",
+    "colour": "Keep the construction in warm paper and black ink. Give one piece of coloured fabric or metal a real surface to catch light.",
+    "space": "Run an imperfect floor grid towards an off-centre vanishing point. Let a sheet curl up into the next plane."
+  },
+  "motion": {
+    "performance": "Swing a stiff segment from its pin. Let the loose, softer material overshoot and slide back against the paper.",
+    "camera": "Skim at the level of the joins. Let a quick turn send the grid sliding across the frame before the camera settles on a small object.",
+    "timing": "Hold the end of the swing for two beats. Give the insert time to settle on the second."
+  },
+  "avoid": [
+    "Seamless moulded corners",
+    "Simulating paper with a flat texture over the finished image",
+    "Giving every surface a different material"
+  ],
+  "test": "On a freeze, can you see the hinge and tell which surface would feel different to touch?",
+  "suitable": "An inventive domestic comedy, a story about making things or an unreliable memory.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A jointed card egret leans over a red paper boat beneath an inked bridge."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A cloth coat lifts behind a cut-paper woman on a wet gridded street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A hinged drummer passes a patch of gingham with a glint of real brass behind him."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A paper whale rises above gridded waves and a tiny lantern-lit fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Card fingers with brass pins tear open a steaming real loaf."
+    }
+  }
+}

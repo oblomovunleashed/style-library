@@ -1,0 +1,94 @@
+{
+  "id": "ribbon-rush",
+  "name": "Ribbon Rush",
+  "version": "v001",
+  "family": "Wide-angle 3D slapstick",
+  "tagline": "The nearest hand looms enormous. Just beyond it, two worried eyes follow the smallest mistake.",
+  "tags": [
+    "Christmas",
+    "digital",
+    "3D animation",
+    "family film",
+    "chase",
+    "action",
+    "comedy",
+    "foreshortening",
+    "ribbon",
+    "dynamic",
+    "snow",
+    "knitted",
+    "village",
+    "blue hour",
+    "adventure",
+    "character animation",
+    "feature animation"
+  ],
+  "palette": [
+    {
+      "name": "Postbox",
+      "hex": "#DA4334"
+    },
+    {
+      "name": "Spruce",
+      "hex": "#27574A"
+    },
+    {
+      "name": "Steel",
+      "hex": "#849AB0"
+    },
+    {
+      "name": "Slate",
+      "hex": "#344D6A"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#C6D0DB"
+    },
+    {
+      "name": "Cloud",
+      "hex": "#F0F2EF"
+    }
+  ],
+  "look": {
+    "line": "Keep the working edge sharply defined. Soften passing shapes into short streaks and save a few silver glints for the place where two surfaces meet.",
+    "shape": "Set a large round end on a long tapering limb. Put a smaller, rounder shape beside it and give the two conflicting tasks. Leave a gap through which the audience can see the mistake.",
+    "colour": "Let one bright red or green carry a moving figure through a field of slate and pale grey. Echo it in a tiny patterned accent close to the action.",
+    "space": "Look up from just below the point of contact. Put that point close enough to fill a corner, then send the surroundings receding along a steep diagonal."
+  },
+  "motion": {
+    "performance": "Keep the body travelling while one arm tries to perform a delicate task. Let the eyes find the problem, fold the elbow high and send a single finger down to correct it.",
+    "camera": "Track alongside the moving figure. Drop low enough to see the action between passing limbs. Cut closer for the correction, then come back up to catch the reaction.",
+    "timing": "Set a brisk, even pace underneath. Break the hand action into a hesitant lift, one fast jab and a short pause while the world keeps rushing by."
+  },
+  "avoid": [
+    "General blur across the contact point",
+    "Limbs that hide the expression",
+    "A background moving at the same speed as the subject",
+    "A cut before the correction lands"
+  ],
+  "test": "Can you see the precise instant of contact and feel the body still hurtling forward?",
+  "suitable": "Christmas deliveries, comic escapes, races against time and elaborate jobs attempted on the move.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret lunges with one foot lifted after a red paper boat trailing a striped green ribbon through a tumbling stream."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A freckled woman looks back past her bright yellow sleeve towards a lamp tied with a red bow, her green scarf streaming behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Seen from the pavement, a drummer in a red coat raises one boot and a mallet high over a huge drum as the crowd cheers him on."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises through the spray behind a small fishing boat with a lantern, a determined rower and a striped ribbon whipping in the wind."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in striped cuffs tear a loaf in two, sending crumbs flying against a blur of snowy rooftops."
+    }
+  }
+}

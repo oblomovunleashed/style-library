@@ -1,0 +1,90 @@
+{
+  "id": "marker-pulse",
+  "name": "Marker Pulse",
+  "version": "v001",
+  "family": "Pictogram animation",
+  "tagline": "A whole body leans into the beat, with three little marks to show where it lands.",
+  "tags": [
+    "pictograms",
+    "marker pen",
+    "dance",
+    "pop art",
+    "thick lines",
+    "rhythmic",
+    "playful",
+    "graphic",
+    "kinetic",
+    "flat colour",
+    "teamwork",
+    "primary colours",
+    "silhouettes"
+  ],
+  "palette": [
+    {
+      "name": "Marker",
+      "hex": "#100B15"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#FCEA1C"
+    },
+    {
+      "name": "Pool",
+      "hex": "#33AAF0"
+    },
+    {
+      "name": "Plum",
+      "hex": "#96305C"
+    },
+    {
+      "name": "Tangerine",
+      "hex": "#FF761B"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#102FCE"
+    }
+  ],
+  "look": {
+    "line": "Use a broad black marker with a rounded tip. Take it around each shape in a single confident sweep. Stop the stroke just short of closing a joint when a bend would otherwise disappear.",
+    "shape": "Make a head a rounded knob and bend the limbs at decisive angles. Let the body take a striking position even in response to a tiny event. Add two or three short radiating strokes at the accent.",
+    "colour": "Flood the background with one strong colour and divide the rest into saturated, unshaded patches. Keep the same dark edge around each patch where they meet.",
+    "space": "Set the action over a low, lightly patterned strip. Contrast one huge shape with smaller moving bodies. Preserve the open wedges between the limbs so every change of balance reads."
+  },
+  "motion": {
+    "performance": "Press down, brace and push off. Send the weight through the next point of support and let the free limbs swing wide in reply. Keep the supporting foot fixed until the weight has passed.",
+    "camera": "Hold a straight-on view wide enough to show every point of support. Allow the centre of attention to travel from one side to the other without moving the frame.",
+    "timing": "Gather the limbs on a short upbeat, extend them on contact and let them rebound in alternation. Flash the short accent strokes only on the strongest beat."
+  },
+  "avoid": [
+    "Modelling the forms with light",
+    "Details inside the face that compete with the posture",
+    "Overlapping hands with no visible grip",
+    "Constant motion marks"
+  ],
+  "test": "If the face is blank, can you still see who pushes, what moves and where the weight lands?",
+  "suitable": "Dance, group effort, public information films, physical comedy and musical interludes.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret outlined in broad black marker reaches for a red folded paper boat on a strip of blue water. Three short strokes rise above the fold."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat runs past a glowing orange streetlamp. Three black strokes mark the turn of her shoulder against a cobalt downpour."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A running drummer and horn players are reduced to bold black outlines and bright blocks of colour."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A lamp on a bright orange boat faces a blue pictogram whale with a yellow plume."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Heavy black lines trace orange hands and a yellow loaf on bright blue. Three short strokes mark the moment the crust breaks."
+    }
+  }
+}

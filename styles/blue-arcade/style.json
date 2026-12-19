@@ -1,0 +1,91 @@
+{
+  "id": "blue-arcade",
+  "name": "Blue Arcade",
+  "version": "v001",
+  "family": "Night street cinematography",
+  "tagline": "A tunnel of cobalt lights opens just enough to reveal a warm face.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "photorealistic",
+    "urban",
+    "winter",
+    "electric",
+    "blue",
+    "holiday",
+    "lights",
+    "street",
+    "night",
+    "immersion",
+    "long",
+    "perspective"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#060922"
+    },
+    {
+      "name": "Navy",
+      "hex": "#0F174C"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#153BDF"
+    },
+    {
+      "name": "Neon",
+      "hex": "#416CFF"
+    },
+    {
+      "name": "Ice",
+      "hex": "#B6D7FF"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#F5AD52"
+    }
+  ],
+  "look": {
+    "line": "Resolve tiny practical lights along the contours of real objects. Keep a little dark material visible between the points of light.",
+    "shape": "Build a receding arch from repeated uprights. Allow one large dark silhouette to break the rhythm at the edge.",
+    "colour": "Let saturated blue spill onto surrounding surfaces. Use a single patch of warm light at eye height as the destination.",
+    "space": "Keep the lens at the level of someone walking in a crowd. Align the near rows so they narrow into one luminous passage."
+  },
+  "motion": {
+    "performance": "Travel with the flow until a foreground shape slips across the view. Reveal a slower figure turning in the gap and let the crowd pass on both sides.",
+    "camera": "Walk forward steadily and let nearby supports slide out of frame much faster than the far lights. Drift sideways only to uncover a new line of sight.",
+    "timing": "Use the repeated uprights as a walking pulse. Miss one beat when the warm detail comes into view, then continue."
+  },
+  "avoid": [
+    "A flat wall of blue",
+    "Random floating particles",
+    "Uniformly bright blue faces",
+    "A perfectly empty foreground"
+  ],
+  "test": "Does each near shape pass the lens while the distant pool of warm light stays almost in place?",
+  "suitable": "Night walks, crowds parting for a reunion and a private discovery in the middle of a spectacle.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret and a tiny red paper boat catch warm light on a canal beneath a tunnel of cobalt Christmas lights."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat glances over her shoulder beneath a warm lamp on a blue-lit avenue."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in a peaked cap lifts his mallet under blue-lit trees. A small lantern glows beside him."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Blue branches frame a moonlit bay where a whale rises beside the tiny glow of a fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands pull apart a steaming loaf at a stall, with blue reflections stretching down the wet street behind."
+    }
+  }
+}

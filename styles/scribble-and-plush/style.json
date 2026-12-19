@@ -1,0 +1,90 @@
+{
+  "id": "scribble-and-plush",
+  "name": "Scribble and Plush",
+  "version": "v001",
+  "family": "Pen expressions on rounded CG figures",
+  "tagline": "A crooked ink dash can change a whole expression without making a dent in the cheek.",
+  "tags": [
+    "CG",
+    "pen",
+    "comic strip",
+    "hybrid",
+    "round",
+    "soft",
+    "plush",
+    "expression",
+    "linework",
+    "three dimensional",
+    "playful",
+    "tactile",
+    "comedy"
+  ],
+  "palette": [
+    {
+      "name": "Peach",
+      "hex": "#F0BDA9"
+    },
+    {
+      "name": "Pen",
+      "hex": "#342532"
+    },
+    {
+      "name": "Powder blue",
+      "hex": "#A6C9E5"
+    },
+    {
+      "name": "Violet",
+      "hex": "#9891BB"
+    },
+    {
+      "name": "Butter",
+      "hex": "#FFDA62"
+    },
+    {
+      "name": "Milk",
+      "hex": "#F7F4EE"
+    }
+  ],
+  "look": {
+    "line": "Leave the outer edge free of ink. Draw two or three irregular strokes across the smoothest part of a rounded volume, with no relief or cast shadow. Allow the ends to taper.",
+    "shape": "Build a broad dome above a small chin. Bring out one feature in shallow relief and leave enough uninterrupted surface around it to change a line expression completely.",
+    "colour": "Use large sources of reflected light to round the forms. Keep the darkest ink crisp against a softly warmed surface and put the finest fibres in the adjacent material.",
+    "space": "Arrange a close exchange around two overlapping round shapes. Hold fine detail on the near expression and let the next plane soften enough to leave the pen marks clear."
+  },
+  "motion": {
+    "performance": "Turn the head as a solid object. Redraw the small marks at the new angle and change their spacing in a single beat. Keep the larger forms still as the new expression lands.",
+    "camera": "Set the lens near eye height with a soft shoulder at one edge. Follow the head only far enough to keep the marks on the visible cheek.",
+    "timing": "Let the volume move smoothly into place. Hold, switch the ink expression quickly, then allow one delayed shift in weight."
+  },
+  "avoid": [
+    "Grooves carved into the face",
+    "A thick ink outline around the model",
+    "Long naturalistic eyelashes",
+    "Specular plastic skin"
+  ],
+  "test": "If the sculpted features stay still, can changing just two strokes turn surprise into embarrassment?",
+  "suitable": "Dry comedy, tender misunderstandings and short reaction shots with a clear emotional turn.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A soft white egret with a hand-drawn brow and a knitted blue scarf touches a red paper boat with its bill."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Flat black pen marks give a worried look to the rounded face of a dark-haired woman glancing back in a yellow coat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A round-faced drummer with inky curved eyes smiles as he leads a soft-edged procession."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A round blue whale with little inked eyebrows gazes at a fisher leaning over the bow of a violet boat. Peach moonlight spills across soft waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Fine pen strokes mark the creases in two rounded hands with lavender knitted cuffs. Golden crumbs fall from the torn loaf between them."
+    }
+  }
+}

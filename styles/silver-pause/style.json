@@ -1,0 +1,91 @@
+{
+  "id": "silver-pause",
+  "name": "Silver Pause",
+  "version": "v001",
+  "family": "Black-and-white photo montage",
+  "tagline": "The sun stays still through a long pause, then shrinks in one cut.",
+  "tags": [
+    "photo montage",
+    "photo-roman",
+    "silver gelatin",
+    "black and white",
+    "still photography",
+    "monochrome",
+    "analogue",
+    "grain",
+    "high contrast",
+    "memory",
+    "freeze frame",
+    "held poses",
+    "realism",
+    "cinematic"
+  ],
+  "palette": [
+    {
+      "name": "Print black",
+      "hex": "#0C0D10"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#343538"
+    },
+    {
+      "name": "Lead",
+      "hex": "#646568"
+    },
+    {
+      "name": "Silver",
+      "hex": "#9C9C9A"
+    },
+    {
+      "name": "Mist",
+      "hex": "#CCCCCA"
+    },
+    {
+      "name": "Paper",
+      "hex": "#F4F3ED"
+    }
+  ],
+  "look": {
+    "line": "Set a sharply resolved edge beside a luminous patch with almost no detail. Let small irregular clusters of grain appear most clearly in the middle greys.",
+    "shape": "Compose each pose as a complete photograph. Give one shadow the weight of a solid black cutout and leave enough fine detail to identify the surface beside it.",
+    "colour": "Work from deep print black to soft paper white. Save the longest run of middle values for a face or a stretch of atmosphere. Keep the highest contrast local.",
+    "space": "Choose a landmark that can appear in both a tight crop and an open view. Change its scale drastically while preserving the angle of light."
+  },
+  "motion": {
+    "performance": "Choose two decisive poses on opposite sides of a gesture. Let a change in the position of one small detail tell the viewer what happened during the missing interval.",
+    "camera": "Lock the view for each exposure. Cut from the close detail to a second, wider photograph with the same landmark off centre. Return to a different detail.",
+    "timing": "Hold the first photograph past the instant of recognition. Shorten the next hold, then give the consequence time to sink in. Keep each exposure entirely still."
+  },
+  "avoid": [
+    "Continuous digital push-ins",
+    "Dissolves that smear every change",
+    "Mid-grey blacks",
+    "Interpolated movement between every pose"
+  ],
+  "test": "Can the viewer infer an entire action from the change between two still photographs?",
+  "suitable": "Memory, documentary fiction, interrupted journeys and stories in which a small repeated detail acquires new meaning.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends across a grainy monochrome photograph towards a tiny paper boat tinted red."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman glances back in a black-and-white street photograph, her raincoat picked out in yellow."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a turquoise ribbon looks up in a grainy monochrome street photograph."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A wet, dark whale fills the left side of a grainy black-and-white photograph. A fishing boat stands in a patch of silver mist across the moonlit waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "In a grainy black-and-white photograph, two hands pull a steaming loaf apart. Beyond the right hand, a tidal channel winds towards a distant abbey."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "clear-passage",
+  "name": "Clear Passage",
+  "version": "v001",
+  "family": "Clear-line adventure animation",
+  "tagline": "A crisp, simple gesture stands out in a place drawn down to its last hinge.",
+  "tags": [
+    "ligne claire",
+    "clear line",
+    "cel animation",
+    "European comics",
+    "travel",
+    "architectural",
+    "crisp",
+    "perspective",
+    "discovery",
+    "adventure",
+    "humour",
+    "gouache"
+  ],
+  "palette": [
+    {
+      "name": "India ink",
+      "hex": "#2C2628"
+    },
+    {
+      "name": "Parchment",
+      "hex": "#FAEED0"
+    },
+    {
+      "name": "Tile",
+      "hex": "#CC7340"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#2861AD"
+    },
+    {
+      "name": "Periwinkle",
+      "hex": "#A6B8DF"
+    },
+    {
+      "name": "Sea glass",
+      "hex": "#509A85"
+    }
+  ],
+  "look": {
+    "line": "Use a dark fine nib of almost constant width. Close the contours on the moving shapes. Let the strokes on distant textures break as they approach the light.",
+    "shape": "Build expression from a dot, an angle and a change of posture. Give fixed structures plausible proportions, right down to the fastenings and seams.",
+    "colour": "Keep the moving subject in clear, broad blocks of colour. Use a muted variation of those colours in the painted surroundings and let a strong blue or warm ochre separate the action.",
+    "space": "Survey the location with care. Put an arch, curve or diagonal at the edge of frame. Leave a quiet plane of contrasting value behind the moving silhouette."
+  },
+  "motion": {
+    "performance": "Make a character register the surprise in a change of stance. Bend at the waist, brace the feet and throw the shoulders or arms clear of the body. Have a companion respond a fraction later.",
+    "camera": "Hold a wide, legible view through the beat of discovery. Cut closer for the consequence, keeping the major architectural lines consistent.",
+    "timing": "Start with an ordinary movement. Break its rhythm with a short, emphatic reversal. Hold the reaction just long enough for the viewer to search the setting for its cause."
+  },
+  "avoid": [
+    "Dense hatching on the figure",
+    "Soft focus across carefully drawn landmarks",
+    "Competing facial details at small scale",
+    "Shaky framing that hides the change of posture"
+  ],
+  "test": "Can the viewer follow a small change of stance and still point to the exact place where it happened?",
+  "suitable": "Journeys, mysteries, gently comic chases and discoveries in unfamiliar places.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends over a red paper boat under a stone arch. A sunlit shed with blue shutters stands across green water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat turns back towards a glowing streetlamp. Steps descend between blue shutters and apricot walls to a harbour in the rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Three crisply outlined musicians march past a turquoise shopfront and pink flowers."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A crisply drawn whale blows a white plume over a blue sea and a little fishing vessel."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A baker in buttoned blue cuffs breaks bread in the light of an arched window overlooking red roofs."
+    }
+  }
+}

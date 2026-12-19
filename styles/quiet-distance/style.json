@@ -1,0 +1,94 @@
+{
+  "id": "quiet-distance",
+  "name": "Quiet Distance",
+  "version": "v001",
+  "family": "Sepia ink & wash",
+  "tagline": "An immense sky, a narrow strip of ground and a gesture barely large enough to see.",
+  "tags": [
+    "minimalist",
+    "minimal",
+    "landscape",
+    "wide",
+    "negative space",
+    "sepia",
+    "ink",
+    "silhouette",
+    "watercolour",
+    "stillness",
+    "slow",
+    "time",
+    "memory",
+    "longing",
+    "lonely",
+    "contemplative",
+    "quiet",
+    "distance"
+  ],
+  "palette": [
+    {
+      "name": "Linen",
+      "hex": "#EAE0D0"
+    },
+    {
+      "name": "Haze",
+      "hex": "#CEC2B4"
+    },
+    {
+      "name": "Clay",
+      "hex": "#B69C7F"
+    },
+    {
+      "name": "Raw umber",
+      "hex": "#8C6343"
+    },
+    {
+      "name": "Walnut ink",
+      "hex": "#35241B"
+    },
+    {
+      "name": "Lacquer red",
+      "hex": "#A72D22"
+    }
+  ],
+  "look": {
+    "line": "Draw one slightly wavering ground line. Drag the side of a dry brush across the larger masses. Give the smallest forms one or two precise pen marks.",
+    "shape": "Make the figure small enough that posture has to do the work. Test the lean, the distance between two forms and the direction of a single long shadow.",
+    "colour": "Use a narrow range of earth washes and nearly black ink on pale paper. If a colour accent is needed, keep it tiny enough to discover on a second look.",
+    "space": "Leave most of the picture open. Place the gesture away from centre on a thin horizontal band. Balance it with one far-off mass or a long cast shadow."
+  },
+  "motion": {
+    "performance": "Express effort by tipping the entire silhouette against an opposing force. Let the figure straighten, hesitate or reverse without relying on a facial close-up.",
+    "camera": "Choose a distant, fixed vantage. Return to the same framing as circumstances change. Keep one landmark and the horizon in register.",
+    "timing": "Establish a repeatable pace across the frame. Break it with a single pause. Allow the same view to remain for a beat after the movement ends."
+  },
+  "avoid": [
+    "Pushing in to explain a feeling",
+    "Filling empty sky with incident",
+    "Tiny gestures that disappear at viewing size"
+  ],
+  "test": "From across the room, can you tell when the small figure changes its mind without the camera moving closer?",
+  "suitable": "Long absences, a return to a familiar place, the passage of years.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A very small white egret bends towards a red paper boat beneath an immense sepia sky. A long dark shadow reaches back across the tidal flat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A small yellow figure hurries away from a single lamp beneath a vast sepia sky, trailing a long shadow."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A very small band marches from the left into a wide expanse of sepia haze."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A humpback’s long back stretches across a low horizon in sepia wash. A fisher bends over a tiny boat beneath an expanse of pale moonlit sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands break a loaf low on the left of a nearly empty sheet of paper. A long wash of sepia shadow stretches to the right."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tinsel-tape",
+  "name": "Tinsel Tape",
+  "version": "v001",
+  "family": "Candid family camcorder",
+  "tagline": "A sleeve brushes the lens and suddenly you are part of the celebration.",
+  "tags": [
+    "Christmas",
+    "live action",
+    "photorealistic",
+    "home",
+    "video",
+    "family",
+    "handheld",
+    "intimate",
+    "candid",
+    "mixed",
+    "light",
+    "camcorder",
+    "nostalgic"
+  ],
+  "palette": [
+    {
+      "name": "Snow",
+      "hex": "#D5E4F0"
+    },
+    {
+      "name": "Sage",
+      "hex": "#91A193"
+    },
+    {
+      "name": "Cream",
+      "hex": "#F4E6CC"
+    },
+    {
+      "name": "Rose",
+      "hex": "#E39492"
+    },
+    {
+      "name": "Scarlet",
+      "hex": "#B4393D"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#43332E"
+    }
+  ],
+  "look": {
+    "line": "Keep soft grain in the shadows, a little colour bleeding around bright bulbs and one unexpectedly crisp edge close to the camera.",
+    "shape": "Let overlapping arms or a shoulder take up a corner. Crop loosely enough for an unplanned expression to enter from the side.",
+    "colour": "Keep mixed household colours intact. Let the nearest practical light tint a cheek or sleeve while cool light holds the distance.",
+    "space": "Put the lens among the participants at sitting height. Leave a sliver of space beside the main action for the next arrival."
+  },
+  "motion": {
+    "performance": "Let one person lean in just as someone else reaches across the view. Catch the reaction after contact, even if part of the frame is briefly blocked.",
+    "camera": "Start near the action with a short, hand-held view. Follow a fraction late, correct the framing once and settle on the reaction.",
+    "timing": "Keep a stumble or shared glance in real time. Allow one quick, overlapping movement to interrupt an otherwise unhurried moment."
+  },
+  "avoid": [
+    "A fake date stamp",
+    "Heavy tracking damage",
+    "Perfectly even light on every face",
+    "Constant nervous shaking"
+  ],
+  "test": "Does the moment feel caught in passing while the important expression remains legible?",
+  "suitable": "Family memories, warm ensemble scenes and intimate glimpses of a crowded celebration.",
+  "medium": "Live action",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A red mitten intrudes into the view of a white egret inspecting a red paper boat among the ducks."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat turns and smiles close to the camera. A bright lamp and Christmas lights shine behind."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A grinning drummer in a Christmas hat lifts his mallet, framed tightly between a crowd and the gleaming bell of a horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale surfaces between a lit pier and a fishing boat. Coloured bulbs and a red sleeve edge the frame."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands tear apart a fresh loaf at a crowded table among colourful sleeves and Christmas lights."
+    }
+  }
+}

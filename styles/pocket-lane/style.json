@@ -1,0 +1,90 @@
+{
+  "id": "pocket-lane",
+  "name": "Pocket Lane",
+  "version": "v001",
+  "family": "Clay and cloth miniature cinema",
+  "tagline": "A whole street flashes past a small bent shoulder.",
+  "tags": [
+    "India",
+    "Indian",
+    "Mumbai",
+    "Maharashtra",
+    "stop motion",
+    "clay animation",
+    "miniatures",
+    "puppets",
+    "cotton",
+    "street life",
+    "macro",
+    "realism",
+    "World Collection"
+  ],
+  "palette": [
+    {
+      "name": "Umber",
+      "hex": "#332520"
+    },
+    {
+      "name": "Brick",
+      "hex": "#AB3F35"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#D7A344"
+    },
+    {
+      "name": "Ecru",
+      "hex": "#E9D1A8"
+    },
+    {
+      "name": "Patina",
+      "hex": "#347377"
+    },
+    {
+      "name": "Slate",
+      "hex": "#43505A"
+    }
+  ],
+  "look": {
+    "line": "Pinch soft edges into jointed forms and dress them in fine woven cloth. Leave a loose fibre, a rubbed edge and a thread of real hardware in the sharp plane.",
+    "shape": "Exaggerate the head slightly and keep the shoulders narrow. Give each fingertip a blunt end that visibly presses against a hard edge.",
+    "colour": "Pool honey light around the point of contact. Put a smaller patch of teal deeper in the set and keep one strong red among the worn browns.",
+    "space": "Build a convincing world just a few inches deep. Hold one narrow strip in focus. Let a near shape briefly obscure it and make the distant clutter softer still."
+  },
+  "motion": {
+    "performance": "Let the smallest figure carry a held weight. Tip a shoulder a fraction under the load while a much wider object crosses in front.",
+    "camera": "Find a gap between near pieces of set dressing. Keep the lens there, close to the height of the object in focus, through the obstruction and reveal.",
+    "timing": "Give the figure time to settle, sweep the foreground across quickly and wait for the viewer to rediscover the pose."
+  },
+  "avoid": [
+    "Glossy moulded plastic",
+    "Perfectly smooth cloth",
+    "Uniform sharpness across the whole set",
+    "Every figure moving at the same pace"
+  ],
+  "test": "Can the eye return straight to the weight-bearing shoulder after an object passes, with a seam still visible beside it?",
+  "suitable": "Intimate urban stories, a keepsake changing hands, a small errand in a large town.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white clay egret balances on a miniature jetty to inspect a red paper boat while a small puppet watches."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A curly-haired puppet in a stitched yellow raincoat strides past an open repair shop, glancing back along a wet lane."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A clay drummer in a sewn waistcoat raises his padded mallet above a rope-laced drum, with brass behind."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A sculpted teal whale with an incised pale throat surfaces beside a tiny lantern-lit fishing boat under a paper moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Clay hands in check cotton cuffs draw two steaming halves of a miniature loaf apart over a tin tray."
+    }
+  }
+}

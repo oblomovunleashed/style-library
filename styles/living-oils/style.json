@@ -1,0 +1,92 @@
+{
+  "id": "living-oils",
+  "name": "Living Oils",
+  "version": "v001",
+  "family": "Oil painting",
+  "tagline": "Thick strokes catch the light while the smallest glance stays precise.",
+  "tags": [
+    "oil",
+    "impasto",
+    "painting",
+    "painterly",
+    "brushwork",
+    "directional",
+    "textured",
+    "hand-painted",
+    "expressive",
+    "rich",
+    "vivid",
+    "shimmer",
+    "portrait",
+    "intimate",
+    "natural motion",
+    "luminous"
+  ],
+  "palette": [
+    {
+      "name": "Buttercream",
+      "hex": "#F5D891"
+    },
+    {
+      "name": "Gold ochre",
+      "hex": "#D89D36"
+    },
+    {
+      "name": "Brick",
+      "hex": "#B64B31"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#659880"
+    },
+    {
+      "name": "Prussian blue",
+      "hex": "#184266"
+    },
+    {
+      "name": "Blue black",
+      "hex": "#151D2C"
+    }
+  ],
+  "look": {
+    "line": "Drag dark paint along selected edges. Press short ridges of lighter colour into the wet paint beside them. Leave a few bristle tracks visible inside each large stroke.",
+    "shape": "Lay long strokes along receding planes and curl shorter marks around a turning form. Narrow the brush for the few features that carry an expression.",
+    "colour": "Set warm ochres against blue shadows. Nest a cool stroke inside each broad warm area. Build bright light from broken dabs of cream and gold that radiate from a centre.",
+    "space": "Let the direction of the marks describe depth. Send long strokes towards the vanishing point and let a nearer, darker mass overlap one side of the action."
+  },
+  "motion": {
+    "performance": "Anchor the gaze and the point of contact. Let the eyes shift before the head turns. Repaint the surrounding planes as their angle to the light changes.",
+    "camera": "Settle into a view with a few fixed edges. Keep these aligned as the painted surface changes, especially across a small shift of expression.",
+    "timing": "Allow a gesture to unfold at a natural pace. Vary small clusters of paint during the hold, keeping the brightest accents and the overall silhouette steady."
+  },
+  "avoid": [
+    "A uniform swirl across unrelated surfaces",
+    "Flicker in the eyes or supporting edges",
+    "A static brush texture sliding over a moving body"
+  ],
+  "test": "Can you follow a change of gaze while individual dabs of colour shift inside the larger shapes?",
+  "suitable": "An intimate conversation, a charged interior, a moment of recognition.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Thick strokes of cream and blue form an egret bending towards a red paper boat amid broken gold reflections on a cobalt river."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Thick strokes of yellow oil paint follow a woman’s coat and collect in reflections along a dark cobalt avenue."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A bearded drummer leads the band over cobblestones streaked with thick gold paint."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Thick gold brush marks trace the whale’s brow and the reflection of a boat lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Thick strokes of ochre and cream oil paint follow the baker's knuckles and the ridges of the breaking crust."
+    }
+  }
+}

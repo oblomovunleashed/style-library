@@ -1,0 +1,90 @@
+{
+  "id": "petal-pivot",
+  "name": "Petal Pivot",
+  "version": "v001",
+  "family": "Geometric musical cutouts",
+  "tagline": "A round joint swings like a bead on a string while the rest of the pose holds.",
+  "tags": [
+    "vector",
+    "musical",
+    "cutout",
+    "jointed",
+    "geometric",
+    "ornamental",
+    "circles",
+    "pivot",
+    "eyes",
+    "radial",
+    "dance",
+    "flat",
+    "colourful"
+  ],
+  "palette": [
+    {
+      "name": "Peony",
+      "hex": "#EF958B"
+    },
+    {
+      "name": "Mint",
+      "hex": "#92DBCD"
+    },
+    {
+      "name": "Olive",
+      "hex": "#838746"
+    },
+    {
+      "name": "Butter",
+      "hex": "#E7C64B"
+    },
+    {
+      "name": "Violet",
+      "hex": "#594588"
+    },
+    {
+      "name": "Night",
+      "hex": "#161428"
+    }
+  ],
+  "look": {
+    "line": "Draw each component with a thin curve just darker than the fill. Let short strings of small circles trace the most important seams. Keep the edges smooth even at very small scales.",
+    "shape": "Alternate a circle and a taper along each limb. Build folds from a fan of narrow wedges sharing one point. Give the eyes enough white for a tiny movement of the pupil to read.",
+    "colour": "Pair bright pink or turquoise with a quieter olive or violet ground. Keep the performer flat and confine soft changes of value to the more distant decorative shapes.",
+    "space": "Arrange the action side by side along a level strip. Repeat selected curves in the setting at a different scale. Where a reflection appears, keep its axis closely aligned to the contact point."
+  },
+  "motion": {
+    "performance": "Swing one limb in an arc around a round joint. Counter it with a small tilt of the head. Hold the torso briefly while the other limb and the radiating folds catch up.",
+    "camera": "Face the strip squarely and keep both ends of a gesture in view. Travel sideways only when the movement carries the whole figure away from its starting mark.",
+    "timing": "Set up two even beats, leave the third nearly still and flick a small joint into place just before the fourth. Let the eyes react on the pause."
+  },
+  "avoid": [
+    "Brushed or torn edges",
+    "Bulky modelled joints",
+    "Randomly spaced pleats",
+    "Every part bouncing on the same beat"
+  ],
+  "test": "Can the viewer find the centre of a swing from the fan of shapes around it, then read the pause in the eyes?",
+  "suitable": "Playful songs, comic duets, little dances and arguments staged in full figure.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A round-eyed geometric egret with a fan of white feathers studies a red folded boat on teal water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with a swinging dark ponytail looks back at a round lamp, her yellow raincoat flaring into precise pleats."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer turns back to the trumpeter as the geometric trio passes a glowing shop window."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A mint-green whale with a fan of pink and yellow petals under its chin spouts circles beside a fishing boat. Both reflect in a flat violet sea under a pinwheel moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Jointed pink fingers pull two golden fans of crust apart. Three curls of steam rise against layers of purple and olive cutouts."
+    }
+  }
+}

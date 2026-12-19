@@ -1,0 +1,89 @@
+{
+  "id": "snowline-stage",
+  "name": "Snowline Stage",
+  "version": "v001",
+  "family": "Drawn figures on a miniature set",
+  "tagline": "A pencil line walks across real little drifts of snow.",
+  "tags": [
+    "Christmas",
+    "winter",
+    "miniature",
+    "model set",
+    "woodland",
+    "cutouts",
+    "hand drawn",
+    "cel animation",
+    "shallow focus",
+    "gentle",
+    "stop motion",
+    "snow"
+  ],
+  "palette": [
+    {
+      "name": "Bone",
+      "hex": "#F3EDE2"
+    },
+    {
+      "name": "Frost",
+      "hex": "#DAE2F0"
+    },
+    {
+      "name": "Blue shadow",
+      "hex": "#8597B7"
+    },
+    {
+      "name": "Lichen",
+      "hex": "#657168"
+    },
+    {
+      "name": "Umber",
+      "hex": "#614640"
+    },
+    {
+      "name": "Rowan",
+      "hex": "#BD4030"
+    }
+  ],
+  "look": {
+    "line": "Use a fine umber contour on the players, breaking it into a few tapered creases at the joints. Let light and physical texture describe every edge of the set.",
+    "shape": "Draw the whole pose on one flat plane. Leave clear gaps between moving limbs and keep small details at the point of contact. Put that drawing against ground rough enough to cast a hundred tiny shadows.",
+    "colour": "Give each drawn surface a matte fill and one quiet shadow shape. Tint the entire drawing with the colour of the air and let a single warm accent cross a pale blue field.",
+    "space": "Set the lens just above the ground. Keep the playing strip in sharp focus, with soft shapes brushing the lens and falling away beyond. A short cast shadow should start precisely where the drawing touches the set."
+  },
+  "motion": {
+    "performance": "Stage a distinct change of silhouette. Gather the weight low, stretch into a long step and rise into stillness with one extremity pointing towards the next action. Give the supporting players smaller errands of their own.",
+    "camera": "Hold the set steady for a crossing. Let an out-of-focus player arrive in the near plane while the activity farther back stays sharp.",
+    "timing": "Space the steps generously. Let the lead settle into a readable pose while a small movement elsewhere completes its arc."
+  },
+  "avoid": [
+    "A white border around the cutouts",
+    "Sculpted volume on the drawn players",
+    "Soft, slipping contact with the ground",
+    "Every layer in equal focus"
+  ],
+  "test": "When the drawing plants a foot, can you see both the unbroken flat colour of the leg and the tiny uneven shadow it casts on the ground?",
+  "suitable": "Quiet Christmas adventures, miniature natural histories and stories with small discoveries happening in the distance.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A finely outlined egret leans towards a red paper boat between frosted banks beneath a tiny bridge with a Christmas wreath."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A drawn woman strides past a snowy toy shop in a yellow raincoat and looks back at a wreath under a streetlamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A red-coated drummer leads a line of flat illustrated musicians past a snowy corner and a cluster of glowing lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue whale exhales a plume of silver spray beside a lantern-lit red boat under snowy cliffs."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two fine-lined hands pull a steaming loaf apart on a flour-dusted wooden board beside a sprig of holly."
+    }
+  }
+}
