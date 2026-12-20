@@ -97,6 +97,14 @@ def main():
     data = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     outputs["gallery/data.js"] = "const catalogue = " + data + ";"
     outputs["CATALOG.md"] = catalogue(cards)
+    # Keep the landing pages in step with the catalogue, even before JS runs.
+    count = str(len(cards))
+    front = (root / "README.md").read_text(encoding="utf-8")
+    front = re.sub(r"Browse all [0-9,]+ styles", f"Browse all {count} styles", front)
+    outputs["README.md"] = re.sub(r"[0-9,]+ art directions", f"{count} art directions", front)
+    page = (root / "index.html").read_text(encoding="utf-8")
+    page = re.sub(r'(?<=id="ways">)[0-9,]+', count, page)
+    outputs["index.html"] = re.sub(r'(?<=id="size">)[0-9,]+', f"{len(cards) * len(scenes):,}", page)
     for name, body in outputs.items():
         dest = root / name
         content = body.rstrip() + "\n"

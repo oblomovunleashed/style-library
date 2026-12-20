@@ -1,6 +1,6 @@
 # Style Library
 
-**[Browse all 200 styles](CATALOG.md)　·　[Use with an agent](AGENTS.md)　·　[Download the offline gallery](https://github.com/oblomovunleashed/style-library/archive/refs/heads/main.zip)**
+**[Browse all 200 styles](CATALOG.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
 
 A white egret bends towards a red paper boat. What happens to the same brushstroke when the bird becomes a whale?
 
@@ -15,7 +15,7 @@ Five scenes recur across **200 art directions**. Start with the Egret for silhou
 
 **On GitHub**, open the [illustrated catalogue](CATALOG.md). Choose an image to see the five studies together. Select any study for the full-size image.
 
-**On your computer**, unzip the download or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
+**On your computer**, choose **Code → Download ZIP** on the repository home page and unzip it, or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
 
 ## Take it into a project
 
