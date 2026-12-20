@@ -1,0 +1,91 @@
+{
+  "id": "patchwork-pulleys",
+  "name": "Patchwork Pulleys",
+  "version": "v001",
+  "family": "Stuffed cloth on a wooden track",
+  "tagline": "A heavy seam slides over worn wood. The shape reaches the bottom before its stuffing settles.",
+  "tags": [
+    "Video Games",
+    "textile",
+    "puppet",
+    "physics",
+    "theatre",
+    "cork",
+    "wool",
+    "blanket stitch",
+    "patchwork",
+    "cutout",
+    "platform",
+    "wood",
+    "silhouette",
+    "momentum",
+    "Craft and models"
+  ],
+  "palette": [
+    {
+      "name": "Mahogany",
+      "hex": "#4C2B1F"
+    },
+    {
+      "name": "Cork",
+      "hex": "#AF7746"
+    },
+    {
+      "name": "Dull brass",
+      "hex": "#CB9B44"
+    },
+    {
+      "name": "Moss",
+      "hex": "#626F35"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#1A4D55"
+    },
+    {
+      "name": "Linen",
+      "hex": "#F4E0B8"
+    }
+  ],
+  "look": {
+    "line": "Sew the edge with widely spaced, light blanket stitches. Show the grain on the hard surface beneath. Keep a shallow, dark line of contact where the two meet.",
+    "shape": "Curve a thick slab into a ramp or hollow. Set a softer, slightly overfilled form against that arc. One blunt brass pin should explain how a loose part pivots.",
+    "colour": "Warm the cork and worn timber with light from the side. Give the cloth a deep petrol or moss base and one faded red patch. Let brass catch the finest light.",
+    "space": "Build a side view in three lanes. A dark sawn edge frames a sharp strip of action. Leave a gap that lets much paler, hazier scenery show through at the back."
+  },
+  "motion": {
+    "performance": "Tip the weight past the point of balance. Let gravity carry it along the curve. On landing, flatten the lowest seam and swing the top past centre once.",
+    "camera": "Travel parallel to the track, showing its dip in advance. Keep both the pin and the turning piece visible when the weight swings through.",
+    "timing": "Allow a hesitant start and a quick run downhill. Spend the longest beat watching the last uneven rebound."
+  },
+  "avoid": [
+    "Fabric as a printed pattern without thickness",
+    "Heavy objects changing direction with no loss of speed",
+    "An evenly lit background as sharp as the platform"
+  ],
+  "test": "When the weight lands, do the changing seam and the contact shadow tell you exactly what is taking the load?",
+  "suitable": "A precarious balancing act, a short mechanical comedy or a character learning to handle an awkward burden.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Inside a carved wooden arch, a cream tweed egret bends above stitched waves and a red paper boat. A pulley hangs from the right."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired cloth woman in a yellow patchwork coat glances towards a lamp as she climbs a wet wooden slope beside a pulley."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A sewn drummer strides under a carved arch with a mallet raised above a broad stitched drum. A tuba player follows past watching villagers."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A stitched blue whale with a brass pin in its flipper rises near a lantern boat. A round cloth moon hangs above the layered fabric waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two mitten-like tweed hands in embroidered cuffs open a loaf over a wooden counter. Thin wisps rise against a painted valley."
+    }
+  }
+}

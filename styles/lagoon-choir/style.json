@@ -1,0 +1,92 @@
+{
+  "id": "lagoon-choir",
+  "name": "Lagoon Choir",
+  "version": "v001",
+  "family": "Faceted colour in suspended light",
+  "tagline": "A bright wake holds the shape of a turn long after its maker has vanished.",
+  "tags": [
+    "Video Games",
+    "stylised 3D",
+    "cel shading",
+    "turquoise",
+    "aquatic",
+    "floating",
+    "canopy",
+    "buoyant",
+    "shafts",
+    "foliage",
+    "coral",
+    "low poly",
+    "playful",
+    "groups",
+    "Light and space"
+  ],
+  "palette": [
+    {
+      "name": "Deep",
+      "hex": "#084D8B"
+    },
+    {
+      "name": "Reef",
+      "hex": "#008CB9"
+    },
+    {
+      "name": "Current",
+      "hex": "#00D1D1"
+    },
+    {
+      "name": "Mint",
+      "hex": "#95F5DE"
+    },
+    {
+      "name": "Frond",
+      "hex": "#8BDA28"
+    },
+    {
+      "name": "Coral",
+      "hex": "#FF7775"
+    }
+  ],
+  "look": {
+    "line": "Cut crisp planes of local colour without an outline. Fold a narrow form once to expose a lighter face. Break the sweep of a trailing edge into little angular glints.",
+    "shape": "Frame one clean open curve with tall, twisting ribbons. Gather many very small shapes into a second curve that bends around the first.",
+    "colour": "Light turquoise from above and deepen it into cobalt below. Turn the near ribbons from emerald to lime in the light. Balance that cool field with a few small chips of coral.",
+    "space": "Preserve an open channel through the middle. Run translucent shafts down across several levels of detail. Let the nearest ribbons pass close enough to hide a sliver of the action."
+  },
+  "motion": {
+    "performance": "Build speed with a compact thrust and extend through the turn. Let the small surrounding forms part in sequence and carry the curve on after the leader leaves.",
+    "camera": "Begin below the action, looking up into the bright opening. Glide a little way with the lead shape and linger on the luminous path after it passes.",
+    "timing": "Give the first curve a quick release and a long coast. Allow a short delay before the trailing points separate and vanish."
+  },
+  "avoid": [
+    "Dark outlines around every facet",
+    "A uniformly noisy cloud of dots",
+    "Parallel movement of every small form",
+    "Filling the central channel with scenery"
+  ],
+  "test": "Can the eye retrace a turn from the arrangement of the little shapes after the leading form has left?",
+  "suitable": "A first swim, a buoyant procession or a discovery that briefly suspends the usual pull of gravity.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white faceted egret bends over a red paper boat in turquoise shallows. Small pink fish pass beneath them between tall ribbons of green."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat looks back as she runs beneath a glass arcade. A single golden lamp breaks the cool turquoise reflections on the floor."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in coral pink leads a marching band past bright lanterns and cheering onlookers. Long leaves twist against a turquoise sky."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A great blue whale surfaces beside a tiny lantern boat. A pale school of fish traces an arc around them beneath the moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands with aquamarine shadows split a warm loaf between tall green fronds. Steam coils up through a shaft of light."
+    }
+  }
+}

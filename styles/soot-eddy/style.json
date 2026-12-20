@@ -1,0 +1,90 @@
+{
+  "id": "soot-eddy",
+  "name": "Soot Eddy",
+  "version": "v001",
+  "family": "Calligraphic contours on faceted volumes",
+  "tagline": "A brushful of black pins the weight to the ground. Pale curls lift away from it.",
+  "tags": [
+    "Video Games",
+    "cel shading",
+    "ink",
+    "brush",
+    "facets",
+    "calligraphy",
+    "wind",
+    "action",
+    "stylised 3D",
+    "perspective",
+    "mulberry paper",
+    "spirals",
+    "recoil",
+    "Ink and paper"
+  ],
+  "palette": [
+    {
+      "name": "Soot",
+      "hex": "#171317"
+    },
+    {
+      "name": "Rice paper",
+      "hex": "#F2DBAD"
+    },
+    {
+      "name": "Moss",
+      "hex": "#849059"
+    },
+    {
+      "name": "Gamboge",
+      "hex": "#E7A746"
+    },
+    {
+      "name": "Plum",
+      "hex": "#764965"
+    },
+    {
+      "name": "Storm",
+      "hex": "#43506B"
+    }
+  ],
+  "look": {
+    "line": "Load the brush before turning the outside of a form. Drag a broad broken stroke across the weight bearing edge, then lift to a single hair. Keep most interior edges much finer.",
+    "shape": "Turn each solid through a small number of angular planes. Place a pool of solid black directly under a contact. Let one or two pale coils escape the nearest corner of that dark shape.",
+    "colour": "Stain a fibrous ground with moss and lamp yellow. Turn the shadows towards plum and slate. Save a flash of brighter colour for the fastest part of the movement.",
+    "space": "Tip the floor into view so shadows can describe depth. Let the closest edge swell against the lens. Compress the far distance into a few softer sweeps."
+  },
+  "motion": {
+    "performance": "Drive a small angular mass towards the viewer. Fold its joints on arrival. Let a larger, softer curl open at the point of impact, split into neighbours and drift away.",
+    "camera": "Follow low on a diagonal and check the move just short of contact. Leave the dark landing point in view as the lighter marks spread out.",
+    "timing": "Set up the approach clearly. Take the weight in one quick compression and let the curls unfold in two successively slower waves."
+  },
+  "avoid": [
+    "Uniform tubular strokes round every contour",
+    "Soft airbrushed ambient shadows at the contacts",
+    "Placing floating marks where nothing has moved"
+  ],
+  "test": "Does the strongest black touch the point that bears the weight while the palest mark travels away from it?",
+  "suitable": "A sudden gust, a contest of strength or a movement that should feel big without a long run-up.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a red paper boat with its bill. A black pool gathers around its legs while a purple curl trails over the mountains."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A traveller runs down a wet road. Her yellow coat flies out as she twists to look back at the amber lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer lifts his mallet towards the moon. Brass players march behind him past glowing paper lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A broad grey whale rolls through purple coils and gold spray, dwarfing a little boat lit by one lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in purple sleeves tear open a hot loaf above a winding valley. Its steam seems to join the wind."
+    }
+  }
+}

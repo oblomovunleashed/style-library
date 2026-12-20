@@ -1,0 +1,87 @@
+{
+  "id": "lantern-depth",
+  "name": "Lantern Depth",
+  "version": "v001",
+  "family": "Pixel sprites in miniature space",
+  "tagline": "A square of gold catches on a sleeve. The light spreads across the paving long after the figure stops.",
+  "tags": [
+    "HD-2D",
+    "role playing",
+    "sprite",
+    "focus",
+    "depth of field",
+    "enchanted",
+    "diorama",
+    "pixel art",
+    "night",
+    "Video Games",
+    "Screen effects"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#0E1426"
+    },
+    {
+      "name": "Canal",
+      "hex": "#17344A"
+    },
+    {
+      "name": "Sapphire",
+      "hex": "#2857A2"
+    },
+    {
+      "name": "Ice",
+      "hex": "#83E7F5"
+    },
+    {
+      "name": "Brass",
+      "hex": "#C9863B"
+    },
+    {
+      "name": "Window",
+      "hex": "#FFE2A0"
+    }
+  ],
+  "look": {
+    "line": "Build the moving silhouette on a square grid. Draw a dark outside stair, a half tone and a single cluster of light facing the brightest lamp.",
+    "shape": "Keep the moving parts almost flat, like painted scenery standing on edge. Give the supporting ground real thickness and a small pool of contact shadow.",
+    "colour": "Set honey points of light into a predominantly sapphire and teal world. Let light spill across nearby edges without dissolving the steps in the silhouette.",
+    "space": "Look slightly down onto a narrow band of sharp detail. Blur both the near edge and the last few layers. Let the crisp subject interrupt this blur."
+  },
+  "motion": {
+    "performance": "Pivot the torso in two or three distinct views. Let a loose edge lag behind the turn, then let light cross it once the body has stopped.",
+    "camera": "Follow sideways at a constant height. Hold focus at the feet as nearer objects drift past out of focus.",
+    "timing": "Leave the arrival pose on screen while the pool of light continues to widen. Start the next step only when the glow recedes."
+  },
+  "avoid": [
+    "Softening the central silhouette",
+    "Giving every layer equal sharpness",
+    "Replacing discrete turns with rubbery bending"
+  ],
+  "test": "Can you count steps in the sharp outline even as the nearest and furthest lights blur to discs?",
+  "suitable": "A homecoming, a small piece of magic or a journey that moves from one inhabited pool of light to another.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white pixel egret bends over a red paper boat between flower-covered stone steps and a softly lit arched bridge."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow coat glances back mid-stride. A lamp, windows and a blue bridge reflect in the wet cobbles."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A white-gloved drummer leads a brass band past a canal railing, framed by soft flowers, warm windows and a tall arch."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A great blue whale surfaces beside a tiny lantern boat under a full moon, with a bright line of windows along the canal."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two stepped hands tear a round loaf apart above wet, lamplit paving. Three bright crumbs fall between the halves."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "downbeat-blue",
+  "name": "Downbeat Blue",
+  "version": "v001",
+  "family": "Hard cel light and comic accents",
+  "tagline": "The pose lands with a snap. Even the nearest piece of scenery seems to keep time.",
+  "tags": [
+    "cel shading",
+    "action",
+    "rhythm",
+    "graphic",
+    "halftone",
+    "comic",
+    "beat",
+    "foreshortening",
+    "punchy",
+    "Video Games",
+    "Screen effects"
+  ],
+  "palette": [
+    {
+      "name": "Outline",
+      "hex": "#101028"
+    },
+    {
+      "name": "Night",
+      "hex": "#202457"
+    },
+    {
+      "name": "Steel",
+      "hex": "#405386"
+    },
+    {
+      "name": "Ice",
+      "hex": "#95F8FC"
+    },
+    {
+      "name": "Citrus",
+      "hex": "#FFAF27"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#FFF6DB"
+    }
+  ],
+  "look": {
+    "line": "Wrap the nearest volume in a firm ink edge. Taper the lines along seams and let a few fine dots gather on one shadow plane.",
+    "shape": "Push the leading joint towards the lens. Exaggerate the difference between the part reaching forward and the part still planted.",
+    "colour": "Set hot citrus and white against a scaffold of dark blues. Draw one decisive shade boundary, with a second smaller plane for reflected light.",
+    "space": "Let converging seams measure the distance to the action. Leave a clean margin around the silhouette so short graphic strokes can point to it."
+  },
+  "motion": {
+    "performance": "Load one side of the body and drive the other side through. Let a secondary piece whip past and fold back as the pose locks.",
+    "camera": "Track just below the main joint. On the strongest beat push close, then widen to show the distance travelled.",
+    "timing": "Give the preparation two equal pulses. Make contact abrupt, hold it for one, then let a small surrounding detail answer."
+  },
+  "avoid": [
+    "Smudging the shadow break",
+    "Keeping every limb parallel to the camera",
+    "Drawing impact marks on every beat"
+  ],
+  "test": "Does the strongest action register in silhouette before the accent strokes appear?",
+  "suitable": "A physical joke, a musical entrance or a chase that takes its rhythm from the surroundings.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A long white beak almost touches a folded red boat amid sharp white splashes and the blue silhouettes of cranes."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman runs towards the camera, looking back at a lamp. A sharp white splash rises behind her shoe on the blue dock."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drum and raised mallet fill the foreground. Bright brass and white gloves catch the harbour lights further back."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue whale surges over a small lit fishing boat. White spray, orange streaks and dark cranes cut into the sky."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands pull apart a golden loaf under angular white marks. Blue girders and yellow railings cross the background."
+    }
+  }
+}

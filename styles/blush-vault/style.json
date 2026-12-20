@@ -1,0 +1,90 @@
+{
+  "id": "blush-vault",
+  "name": "Blush Vault",
+  "version": "v001",
+  "family": "Geometric watercolour and suspended movement",
+  "tagline": "A tiny gesture crosses an enormous arc. Loose flecks of colour take their time falling behind it.",
+  "tags": [
+    "Video Games",
+    "negative space",
+    "watercolour",
+    "geometry",
+    "translucent",
+    "wistful",
+    "gravity",
+    "floating",
+    "wash",
+    "side scrolling",
+    "adventure",
+    "airy",
+    "delicate",
+    "Ink and paper"
+  ],
+  "palette": [
+    {
+      "name": "Porcelain",
+      "hex": "#FFF5E9"
+    },
+    {
+      "name": "Rosewater",
+      "hex": "#F9C7CC"
+    },
+    {
+      "name": "Geranium",
+      "hex": "#D55977"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#89183D"
+    },
+    {
+      "name": "Periwinkle",
+      "hex": "#C6B6E9"
+    },
+    {
+      "name": "Pansy",
+      "hex": "#635399"
+    }
+  ],
+  "look": {
+    "line": "Use a ruler or compass to set the edge of a wash. Let pigment pool freely inside it. Draw the thinnest possible straight supports between the arches. Keep the moving contour free of a heavy outline.",
+    "shape": "Find a single long curve in the gesture and taper both ends. Back it with a much larger arc. Give weight to one angular shape below and repeat it further away in diluted pigment.",
+    "colour": "Let the ivory ground light every layer. Overlap transparent sheets of pink and blue violet. Give the point of action a small opaque garnet mark. Leave a few loose flecks in the air behind.",
+    "space": "Place the important movement just below centre. Keep the opening around it much larger than the shape itself, even when only a small detail is in frame."
+  },
+  "motion": {
+    "performance": "Lift a narrow leading point through the open space. At the top of the flight let a long attached shape keep rising as the leading point starts down. Release a line of small particles.",
+    "camera": "Follow sideways. Keep the arc of the moving shape clear of the largest background curve. Let a narrow support pass behind to show the distance travelled.",
+    "timing": "Accelerate through the first half of the rise, hang for a fraction, then fall with increasing weight. Allow the last particle to drift on after the arrival."
+  },
+  "avoid": [
+    "A loose wash that eats away every crisp edge",
+    "Filling the opening with scenery or ornament",
+    "Letting every trailing shape fall at the same speed"
+  ],
+  "test": "Does the change from rising to falling read in the shape alone, even with the drifting flecks hidden?",
+  "suitable": "A quiet leap of faith, the first signs of recovery or a moment when the body feels lighter than it should.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches the point of a red paper boat between overlapping pink arcs, with their reflections stretching towards the foreground."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat looks back at a single lamp as her trailing hair crosses a sweep of pink and lilac rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer and three long-legged musicians stride under three lanterns. A golden tuba balances the great pink drum against a pale arch."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale in washes of garnet and violet glides towards a tiny boat carrying a round lantern beneath a pale moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Pink hands pull apart a warm loaf while two thin ribbons of steam rise through circles of translucent pink and lavender."
+    }
+  }
+}

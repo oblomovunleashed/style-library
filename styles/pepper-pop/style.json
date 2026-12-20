@@ -1,0 +1,90 @@
+{
+  "id": "pepper-pop",
+  "name": "Pepper Pop",
+  "version": "v001",
+  "family": "Elastic cel animation over soft gouache",
+  "tagline": "Everything bends until the instant of contact. A white puff takes the place of the collision.",
+  "tags": [
+    "Video Games",
+    "cel animation",
+    "rubber hose",
+    "hand inked",
+    "vintage",
+    "comic",
+    "arcade",
+    "gouache",
+    "elastic",
+    "slapstick",
+    "recoil",
+    "action",
+    "side view",
+    "Ink and paper"
+  ],
+  "palette": [
+    {
+      "name": "Lampblack",
+      "hex": "#22202A"
+    },
+    {
+      "name": "Custard",
+      "hex": "#F9E9B8"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#D84A35"
+    },
+    {
+      "name": "Butter",
+      "hex": "#F6BB47"
+    },
+    {
+      "name": "Cornflower",
+      "hex": "#5781B4"
+    },
+    {
+      "name": "Pea",
+      "hex": "#9EAF7C"
+    }
+  ],
+  "look": {
+    "line": "Close the foreground shapes with a thin, confident black line. Carry a curve through its bend without changing weight. Let the edges of the painted scenery feather into one another.",
+    "shape": "Hang a row of rounded shapes on a single bent axis. Tighten the curve in preparation, stretch it on release and leave a brief burst of scalloped white at the point of effort.",
+    "colour": "Paint the moving layer with solid scarlet, butter yellow, black and cream. Wash the set in muted blue, green and peach. Use pinpoints of bright white when a gesture changes direction.",
+    "space": "Stage the clearest action along a wide horizontal strip. Leave room ahead for the snap. Layer two softer planes of scenery behind and let a nearer shape briefly cut into the strip."
+  },
+  "motion": {
+    "performance": "Wind the flexible parts the wrong way first. Snap the largest shape forwards and leave the smallest part wobbling on its old course. Pop a few white marks into the space just vacated.",
+    "camera": "Hold a level side view through the quickest gesture. Follow only once the direction is clear, with the far set drifting slower than the nearer edges.",
+    "timing": "Bounce to a regular pulse twice. Break that pulse with a very fast stretch, a flash and an extra moment on the surprised recovery."
+  },
+  "avoid": [
+    "Airbrushed highlights painted across the moving layer",
+    "Replacing the pose with a long blur",
+    "Adding so many puffs that the contact disappears"
+  ],
+  "test": "If the sound cuts out, do the bend, snap and little white burst still tell you where the beat lands?",
+  "suitable": "A comic chase, a near miss, a musical interruption or a character trying to keep up appearances.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A cream-white egret with long lashes bends towards a red paper boat. Two white puffs hang above the fold."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A wide-eyed woman with a red hair bow leaps into a puddle in her yellow coat, looking back at a glowing lamp."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A curly-haired drummer in red leads a brass band past cheering villagers. His yellow boots kick up a puff of dust."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A smiling scarlet whale blows a cloud of foam beside a lantern on a tiny boat, with the full moon glowing behind them."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Cream cartoon gloves tug a hot loaf apart. Loose crumbs fall towards three white puffs as steam twists upwards."
+    }
+  }
+}

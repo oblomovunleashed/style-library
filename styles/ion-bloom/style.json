@@ -1,0 +1,87 @@
+{
+  "id": "ion-bloom",
+  "name": "Ion Bloom",
+  "version": "v001",
+  "family": "Volumetric points of light",
+  "tagline": "A thousand lights agree on a silhouette, then the outermost ones lose their grip.",
+  "tags": [
+    "particle",
+    "point cloud",
+    "light sculpture",
+    "abstract",
+    "ethereal",
+    "luminous",
+    "immersive",
+    "rhythm",
+    "glow",
+    "Video Games",
+    "Screen effects"
+  ],
+  "palette": [
+    {
+      "name": "Vacuum",
+      "hex": "#020208"
+    },
+    {
+      "name": "Depth",
+      "hex": "#0B1956"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#254DF8"
+    },
+    {
+      "name": "Aqua",
+      "hex": "#6FE1F4"
+    },
+    {
+      "name": "Core",
+      "hex": "#E7FFFF"
+    },
+    {
+      "name": "Alloy",
+      "hex": "#F7BC4A"
+    }
+  ],
+  "look": {
+    "line": "Use separate points of light to suggest the contour. Pull a few points into fine arcs and leave openings through which the far side is visible.",
+    "shape": "Build translucent envelopes of varying density around a compact bright centre. Let the surface come apart at the trailing edge.",
+    "colour": "Keep most of the picture black. Give the brightest edge an almost white cyan core, its wake a deeper blue and the point of contact a contrasting hot colour.",
+    "space": "Use sparse near and far point fields for parallax. Give the viewer long uninterrupted intervals of black between clusters."
+  },
+  "motion": {
+    "performance": "Start the motion at the dense core. Let the outer points stretch away and slip loose as the core changes direction.",
+    "camera": "Glide behind and a little to the side. Give the trail room to describe a curve across the image before following the turn.",
+    "timing": "Snap into a clear shape at the instant of contact. Let the loose particles disperse much more slowly than the main action."
+  },
+  "avoid": [
+    "Filling silhouettes with opaque surfaces",
+    "Giving every point the same glow",
+    "Covering empty space with a decorative star field"
+  ],
+  "test": "Can the eye complete a volume from scattered points and read its path from the thinning edge?",
+  "suitable": "A memory assembling, a musical interlude or a moment when a tangible thing slips beyond reach.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Thousands of ice-blue points describe a translucent egret above a glowing red folded boat and rings of light."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A bright yellow coat streams behind a woman built of blue points. A single streetlamp illuminates rain in the dark."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A column of musicians emerges from the dark in strings of pale blue light, led by a bright round drum and a raised mallet."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue whale rises in a wake of luminous particles beside a tiny golden boat under a pinprick moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two translucent blue hands pull a glowing loaf apart. A stream of gold points falls into the black gap below."
+    }
+  }
+}

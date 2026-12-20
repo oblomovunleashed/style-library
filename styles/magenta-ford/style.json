@@ -1,0 +1,87 @@
+{
+  "id": "magenta-ford",
+  "name": "Magenta Ford",
+  "version": "v001",
+  "family": "High-angle colour-block pixels",
+  "tagline": "A tiny figure crosses a strip of still blue. One pale fleck stays behind on the path.",
+  "tags": [
+    "pixel art",
+    "overhead",
+    "action",
+    "map",
+    "16-bit",
+    "neon",
+    "exploration",
+    "geometric",
+    "colour blocking",
+    "Video Games",
+    "Screen effects"
+  ],
+  "palette": [
+    {
+      "name": "Abyss",
+      "hex": "#11103D"
+    },
+    {
+      "name": "Petrol",
+      "hex": "#16485E"
+    },
+    {
+      "name": "Midnight",
+      "hex": "#2B3684"
+    },
+    {
+      "name": "Berry",
+      "hex": "#B42E6F"
+    },
+    {
+      "name": "Pulse",
+      "hex": "#F55D92"
+    },
+    {
+      "name": "Mint",
+      "hex": "#91F5E7"
+    }
+  ],
+  "look": {
+    "line": "Draw the edge in deliberate runs of square cells. Break the larger steps with one tiny notch on the lit side. Keep the grid size uniform.",
+    "shape": "Carve a navigable diagonal through two blocks of uneven silhouettes. Separate the smallest moving form from neighbouring colour by a clear gap.",
+    "colour": "Mass the deep blue and petrol planes first. Interrupt the edges with raspberry, then touch the route with a handful of mint pixels.",
+    "space": "Raise the viewpoint until the ground fills the whole image. Make elevation legible with stacked edges, short shadows and overlaps."
+  },
+  "motion": {
+    "performance": "Start with a planted pose. Tip into the diagonal, cross the gap in a burst, then turn the upper body before moving off again.",
+    "camera": "Keep the axes fixed. Scroll the field only when the subject reaches the last third of the lane.",
+    "timing": "Follow the rush with a long enough halt to see a single pale mark fade behind the moving form."
+  },
+  "avoid": [
+    "Fine texture sprinkled over every plane",
+    "Smoothing the staircase at the edges",
+    "Dropping the viewpoint to reveal a horizon"
+  ],
+  "test": "Squint at the frame. Is there still a single traversable path, and can you tell which end the subject came from?",
+  "suitable": "An escape through open space, an overhead chase or an encounter where the last few steps carry the tension.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "From high above, a white egret and its upside-down reflection face a red folded boat. Bright pink branches edge the blue channel."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A small figure in yellow runs through blue rain beside a lamp and a yellow reflection, under blocks of magenta leaves."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer lifts a mallet at the bend in a midnight road. Two brass bells punctuate the pink canopy behind."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale swims diagonally between pink treetops and tiled roofs. A tiny wooden boat carries a bright lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands rendered in clusters of warm square pixels pull bread apart over an expanse of dark blue."
+    }
+  }
+}

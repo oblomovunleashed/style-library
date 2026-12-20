@@ -1,0 +1,92 @@
+{
+  "id": "signal-run",
+  "name": "Signal Run",
+  "version": "v001",
+  "family": "First-person geometry in primary colour",
+  "tagline": "A flash of red at arm’s length points to the next flash across the gap.",
+  "tags": [
+    "Video Games",
+    "first person",
+    "architecture",
+    "speed",
+    "urban",
+    "white",
+    "blue",
+    "red",
+    "kinetic",
+    "glass",
+    "high key",
+    "wide angle",
+    "perspective",
+    "action",
+    "Light and space"
+  ],
+  "palette": [
+    {
+      "name": "Glare",
+      "hex": "#F9FCFF"
+    },
+    {
+      "name": "Ice",
+      "hex": "#BFD7F4"
+    },
+    {
+      "name": "Azure",
+      "hex": "#218CF2"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#0956A2"
+    },
+    {
+      "name": "Steel",
+      "hex": "#122D49"
+    },
+    {
+      "name": "Lacquer",
+      "hex": "#E61225"
+    }
+  ],
+  "look": {
+    "line": "Use hard panel seams and narrow edges that remain crisp at the point of aim. Let the silhouette soften only where it rushes past the side of the lens.",
+    "shape": "Set broad rectangular planes against a single foreshortened diagonal. Repeat one small shape at the far end of that diagonal to give the eye a destination.",
+    "colour": "Bleach exposed surfaces nearly white and drive reflected shadow towards cobalt. Reserve vivid red for the immediate point of contact and a smaller echo along the route.",
+    "space": "Push a near edge close to the lens. Converge the surrounding lines sharply on a clear opening and bank the horizon slightly as the body turns."
+  },
+  "motion": {
+    "performance": "Let the gaze pick a destination before the body commits. Reach in from below, take weight briefly and release into the next movement.",
+    "camera": "Carry the lens at head height. Dip sharply towards the nearest foothold or grip, recover past it and find the next coloured mark before the rest of the view steadies.",
+    "timing": "Alternate a short, fast approach with a tiny check at contact. Use the recovery to bring the next destination into focus."
+  },
+  "avoid": [
+    "Coloured trim on every available edge",
+    "Blurring the intended contact",
+    "A level floating view that ignores changes in weight",
+    "Explanatory arrows or interface graphics"
+  ],
+  "test": "Could someone point to the next destination before the camera has finished recovering?",
+  "suitable": "A pursuit, a difficult climb or a task in which choosing the next grip matters more than seeing the whole route.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret leans over a red paper boat on a high reflecting pool. A scarlet stripe recedes between white walls and blue glass."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Two hands reach forward beside a red rail. A woman in yellow glances back towards the streetlamp as she runs down a wet walkway between white buildings."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A bass drummer in red and white strides towards the viewer. A bright line on the pavement points straight at his boot as a brass band follows him round the corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A hand reaches along a tilted white quay towards a red stripe. Beyond the quay a huge whale rises from the blue water beside a tiny boat carrying a lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands split a steaming loaf on a white tiled surface. A red stripe runs through the gap towards the blue glass ahead."
+    }
+  }
+}

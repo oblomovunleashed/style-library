@@ -1,0 +1,89 @@
+{
+  "id": "margin-walk",
+  "name": "Margin Walk",
+  "version": "v001",
+  "family": "Vellum and coloured woodcut",
+  "tagline": "A foot hurries along a pale strip of ground. Above it, the lifted eyebrow seems to have all the time in the world.",
+  "tags": [
+    "Video Games",
+    "manuscript",
+    "early print",
+    "ink",
+    "tempera",
+    "side view",
+    "tableau",
+    "profile",
+    "period",
+    "wry",
+    "side scrolling",
+    "social drama",
+    "Ink and paper"
+  ],
+  "palette": [
+    {
+      "name": "Vellum",
+      "hex": "#E7D6B6"
+    },
+    {
+      "name": "Sepia",
+      "hex": "#362725"
+    },
+    {
+      "name": "Rose madder",
+      "hex": "#B86655"
+    },
+    {
+      "name": "Weld",
+      "hex": "#D7A756"
+    },
+    {
+      "name": "Moss",
+      "hex": "#92916D"
+    },
+    {
+      "name": "Slate",
+      "hex": "#667987"
+    }
+  ],
+  "look": {
+    "line": "Run a fine uneven brown nib around each solid shape. Double the line on the dark side of a joint and lay a few short parallel hooks into the fold. Spend the smallest marks on brows and knuckles.",
+    "shape": "Set the body in a stiff side view. Break the action into small closed shapes with a pointed end for each change of direction. Tilt the top of a flat surface towards the viewer to show what it carries.",
+    "colour": "Brush quiet earth colours over warm vellum, leaving a little unpainted light at the rim. Reserve a stronger madder or yellow patch for the moving figure. Place a single darker wash along one edge.",
+    "space": "Lay a continuous light ground across the lower third. Give the backdrop a frontal elevation, then interrupt the row with small dark recesses. Keep each profile legible against one light or dark block."
+  },
+  "motion": {
+    "performance": "Hold the upper body surprisingly upright while the feet hurry. Let a glance run against the direction of travel. For a reaction, narrow the eyes before changing the set of the shoulders.",
+    "camera": "Track beside the action at a fixed height. Keep the moving figure near the same place in the frame and reveal a second story in the openings behind it.",
+    "timing": "Repeat a short alternating stride. Let a face stay almost still for two strides, then change its expression in a single new drawing."
+  },
+  "avoid": [
+    "Carving every surface into dense parallel scratches",
+    "Photographic depth and long cast shadows",
+    "Bobbing the head on every footfall"
+  ],
+  "test": "Can you read both the direction of travel and a private second thought in the same profile?",
+  "suitable": "An errand, a rumour or a misunderstanding playing out in full view of other people.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a red paper boat beneath a line of red-tiled houses and pollarded trees. Rings of gold circle its feet."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat glances at a glowing streetlamp. Rain slants across a row of red-tiled houses."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in red slashed sleeves and a feathered cap raises a mallet. A golden tuba fills the gap between the drum and the horn players."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A vast slate-blue whale rises through rows of curling waves beside the lantern of a tiny wooden boat. A village sits below the sea like a second scene."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands with patterned red and blue cuffs pull a steaming brown loaf apart in front of two paths through a village."
+    }
+  }
+}

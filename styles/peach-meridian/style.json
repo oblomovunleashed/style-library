@@ -1,0 +1,87 @@
+{
+  "id": "peach-meridian",
+  "name": "Peach Meridian",
+  "version": "v001",
+  "family": "Pastel planes in fine pen",
+  "tagline": "Miles of air fit between a hairline near the eye and an almost identical one on the horizon.",
+  "tags": [
+    "clear line",
+    "pastel",
+    "exploration",
+    "fine pen",
+    "architecture",
+    "open space",
+    "travel",
+    "desert",
+    "quiet",
+    "Video Games",
+    "Screen effects"
+  ],
+  "palette": [
+    {
+      "name": "Plum",
+      "hex": "#564359"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#F3B075"
+    },
+    {
+      "name": "Clay",
+      "hex": "#DD9684"
+    },
+    {
+      "name": "Shell",
+      "hex": "#F6DEDA"
+    },
+    {
+      "name": "Lilac",
+      "hex": "#CDBEDD"
+    },
+    {
+      "name": "Mint",
+      "hex": "#C6FBF1"
+    }
+  ],
+  "look": {
+    "line": "Keep the pen almost the same fine weight from the closest edge to the horizon. Group a few dots and nicks at joins and leave the rest untouched.",
+    "shape": "Give large forms broad uninterrupted faces and a few very small seams. Set one slightly irregular outline against a straight edge.",
+    "colour": "Lay apricot and shell pink against pale mint. Put a single dusty violet shape on the side turned from the light. Cool all three planes together at dusk.",
+    "space": "Open a great interval of bare ground between a near mark and a fine distant one. Use the crossing of two outlines to measure depth."
+  },
+  "motion": {
+    "performance": "Let the weight lead a long glide. Leave one angular trace that narrows after a turn. Save short staccato steps for moments of hesitation.",
+    "camera": "Travel gently along the surface. Allow a large near form to pass across the field while the distant marks barely shift.",
+    "timing": "Hold a line of travel through several beats. Make one small correction, then wait for the viewer to discover a distant detail."
+  },
+  "avoid": [
+    "Varying pen weight to imitate depth",
+    "Airbrushing a rounded highlight onto every form",
+    "Filling an open plane with scattered decoration"
+  ],
+  "test": "Cover the nearest object. Do the finer marks further away still describe the size of the interval?",
+  "suitable": "Quiet exploration, an unhurried crossing or the first sight of a structure whose purpose is unclear.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A delicately outlined egret leans towards a red paper boat. A pale arched structure spans apricot hills beyond the water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in yellow looks back across a wet street. Fine rain marks cross a distant line of pale pink terraces."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A pale drum and looping horn lead a lantern parade under a green sky, with pink rock and architecture in the distance."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A shell-pink whale rises above a tiny lantern boat against a deep teal sea and a pale moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two fine-lined hands split a round loaf against a mint sky. Fine crumbs hang beneath the torn edges."
+    }
+  }
+}

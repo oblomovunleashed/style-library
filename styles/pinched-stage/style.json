@@ -1,0 +1,90 @@
+{
+  "id": "pinched-stage",
+  "name": "Pinched Stage",
+  "version": "v001",
+  "family": "Clay animation in a black void",
+  "tagline": "Light rakes the torn underside of a tiny world. A stretched limb takes up half the remaining space.",
+  "tags": [
+    "Video Games",
+    "stop motion",
+    "plasticine",
+    "clay",
+    "sculpted",
+    "void",
+    "black",
+    "grotesque",
+    "handmade",
+    "theatrical",
+    "absurd",
+    "physical comedy",
+    "negative space",
+    "Craft and models"
+  ],
+  "palette": [
+    {
+      "name": "Void",
+      "hex": "#090708"
+    },
+    {
+      "name": "Coral clay",
+      "hex": "#D17C6A"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#913A30"
+    },
+    {
+      "name": "Bone",
+      "hex": "#EBD4B7"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#CF932B"
+    },
+    {
+      "name": "Slate",
+      "hex": "#344458"
+    }
+  ],
+  "look": {
+    "line": "Drag a thumb across the large planes and leave the scrape behind. Pinch the extremities to an uneven thin edge. Tear away the underside of the base in blunt chunks.",
+    "shape": "Make an irregular shelf just large enough to hold the action. Stretch narrow joints between swollen ends so that a gesture can open a surprising gap of black.",
+    "colour": "Work mainly in salmon clay, dark oxide and ivory. Give one small action a dirty yellow accent. A single raking lamp picks up each tool mark and cuts a black shadow behind it.",
+    "space": "Stage in profile with just enough height to see the top and the ragged underside of the shelf. Leave the space beyond it completely black. Resist the urge to explain what supports it."
+  },
+  "motion": {
+    "performance": "Plant the feet wide and lean the torso away from the destination. Send one long limb ahead. Follow with a sudden whole body turn, then stretch into an oversized step.",
+    "camera": "Keep the camera locked to the shelf so the body draws a new pattern in the dark with every reach. Cut closer only when the important change fits between two fingers.",
+    "timing": "Let the held, strained pose become a little ridiculous. Break it on a short turn and land in an equally clear silhouette."
+  },
+  "avoid": [
+    "Soft ambient fill that reveals a room",
+    "Symmetric, freshly smoothed modelling",
+    "Little decorative objects filling each hole in the silhouette"
+  ],
+  "test": "Can you read the stretch from the change in the black gap alone, with the supporting ledge staying perfectly still?",
+  "suitable": "A wordless physical gag, an awkward discovery or a fable about the limits of reach.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret with a pinched clay neck leans towards a red paper boat in a puddle on a ragged terracotta ledge against black."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A long-limbed clay woman in a yellow coat looks back as she runs across a wet clay ledge. A crooked streetlamp shines in the black space behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A long-legged clay drummer takes an enormous stride across a torn red shelf. Two horn players and onlookers stand beneath black space."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A vast ivory clay whale rises beside a small lantern boat. A pale moon hangs in black above a strip of slate clay waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Distorted ivory clay fingers pinch and pull a loaf open. Two curls of steam rise against black above a torn strip of red clay."
+    }
+  }
+}
