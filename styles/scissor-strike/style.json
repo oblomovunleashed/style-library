@@ -1,0 +1,88 @@
+{
+  "id": "scissor-strike",
+  "name": "Scissor Strike",
+  "version": "v001",
+  "family": "Scarlet fields with black ink and cel contours",
+  "tagline": "A clean white arc takes the eye through a shower of ink. The figure changes direction halfway across.",
+  "tags": [
+    "Video Games",
+    "paste-up",
+    "ink",
+    "cel animation",
+    "scarlet",
+    "foreshortening",
+    "high contrast",
+    "graphic",
+    "urban",
+    "diagonal",
+    "kinetic",
+    "Graphic impact"
+  ],
+  "palette": [
+    {
+      "hex": "#030305",
+      "name": "Wet ink"
+    },
+    {
+      "hex": "#202024",
+      "name": "Dry ink"
+    },
+    {
+      "hex": "#535258",
+      "name": "Smoke"
+    },
+    {
+      "hex": "#FFFFFF",
+      "name": "Paper"
+    },
+    {
+      "hex": "#F5080B",
+      "name": "Scarlet"
+    },
+    {
+      "hex": "#FCE247",
+      "name": "Lemon"
+    }
+  ],
+  "look": {
+    "line": "Vary the contour from the finest tapered nib to a broad brush shape. Drag a few inky drips across a clean boundary and leave small flecks scattered near one edge.",
+    "shape": "Design a large white arc under a black sawtooth skyline. Pull the nearest limb or leading edge towards the viewer. Keep the rest of the action a compact, slanted silhouette.",
+    "colour": "Give flat scarlet a large uninterrupted field. Place white against solid black to describe the gesture. Permit one small yellow interruption when a second cue is essential.",
+    "space": "Push a curved ground up from the near corners. Narrow its edges rapidly into the distance. Cut the side of the view with two flat black shapes at opposing angles."
+  },
+  "motion": {
+    "performance": "Slide along a broad curve, plant the leading point and turn sharply across the line of travel. Send a thin spray of ink onward along the original curve.",
+    "camera": "Start close enough to crop a trailing edge. Pull back as the shape turns until its whole angle reads against the white arc.",
+    "timing": "Let the approach flow. Snap into the change of direction and hold the new pose while the last black marks settle."
+  },
+  "avoid": [
+    "Shading the large flat fields with gradients",
+    "Spreading the ink spots evenly across the whole picture",
+    "Hiding the change of direction in a cut"
+  ],
+  "test": "Can the eye distinguish the old path from the new one just by following the scattered ink?",
+  "suitable": "An audacious escape, a quick reversal of fortune or a playful challenge.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret casts a black sliver of shadow towards a red paper boat beneath a scarlet sky."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat looks back towards a streetlamp, her black boots cutting across the white pavement."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a huge white drum leads brass players towards the foreground under a flat red sky."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A black whale breaks white water beside a tiny skiff carrying a red light, with a scarlet sky behind the arches."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "White hands in dark cuffs break an ink-black loaf, sending curls of white steam through the scarlet space between them."
+    }
+  }
+}

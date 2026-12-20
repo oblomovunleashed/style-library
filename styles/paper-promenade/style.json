@@ -1,0 +1,89 @@
+{
+  "id": "paper-promenade",
+  "name": "Paper Promenade",
+  "version": "v001",
+  "family": "Printed card figures on a folded set",
+  "tagline": "The performer is as thin as a postcard. The shadows under the scenery tell you exactly how high the next step is.",
+  "tags": [
+    "Video Games",
+    "paper craft",
+    "die cut",
+    "cardboard",
+    "diorama",
+    "printed figures",
+    "miniature",
+    "cast shadows",
+    "tactile",
+    "folded paper",
+    "playful",
+    "bright",
+    "Paper and fibre"
+  ],
+  "palette": [
+    {
+      "name": "Cut edge",
+      "hex": "#FFF9E5"
+    },
+    {
+      "name": "Black ink",
+      "hex": "#191E2B"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#26BDB9"
+    },
+    {
+      "name": "Tangerine",
+      "hex": "#FF513D"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#FFE343"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#154EDD"
+    }
+  ],
+  "look": {
+    "line": "Ink the active shapes in black and leave a continuous white rim outside each silhouette. Cut all the way around that rim. Give the scenery a raw paper edge in place of the printed outline.",
+    "shape": "Stand the flat pieces upright. Show every important part in profile or three-quarter view on a single plane. Reserve rolled, folded and torn volumes for the world that supports them.",
+    "colour": "Print solid pools of turquoise, tangerine and lemon. Give one narrow crease a strong cobalt shadow. Keep the white cut edge unprinted and let the substrate show at torn edges.",
+    "space": "Tilt down just enough to see the tops of the steps. Build the ground from overlapping levels. Light from high on one side so each raised edge leaves a small angular shadow on the next."
+  },
+  "motion": {
+    "performance": "Let a rigid printed figure rock forward and tip with the ground. Swap its drawing for a new pose at the turn. Lift a handful of stiff little pieces around the point of contact.",
+    "camera": "Follow diagonally across the set at a low enough angle to read the printed face. Let the level changes pass underneath it. Keep a slice of the cast shadow visible.",
+    "timing": "Hold for a moment on each contact. Cross the next gap in a single buoyant movement and let the little cut pieces settle separately."
+  },
+  "avoid": [
+    "A white rim around every piece of scenery",
+    "Rounding the printed figure into a plastic toy",
+    "A soft airbrushed shadow attached to the figure instead of the floor"
+  ],
+  "test": "Can you tell which pieces would disappear if they turned edge-on and which ones would still have volume?",
+  "suitable": "A playful expedition, a miniature adventure or a surprise built from a change of level.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A cutout white egret touches a red paper boat with its beak. Orange flowers and turquoise steps surround the pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A printed woman in a yellow raincoat runs past a streetlamp. Paper tabs hold her upright on the rain-slick street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A smiling drummer with a flower in her hair leads a line of cutout musicians along a turquoise street."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A white-edged blue whale rises through layers of torn paper waves beside a little red boat with a lantern."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two printed hands pull a loaf apart. Four crumbs cast tiny shadows on the turquoise card beneath."
+    }
+  }
+}

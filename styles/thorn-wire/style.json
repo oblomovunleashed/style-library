@@ -1,0 +1,89 @@
+{
+  "id": "thorn-wire",
+  "name": "Thorn Wire",
+  "version": "v001",
+  "family": "Scratchy pen cartoon on rubbed charcoal",
+  "tagline": "Two fine black legs rush to carry a shape far too large for them. The face is still deciding whether to run.",
+  "tags": [
+    "Video Games",
+    "ink",
+    "charcoal",
+    "nervous",
+    "gothic",
+    "cartoon",
+    "crosshatching",
+    "lilac",
+    "survival",
+    "pursuit",
+    "spindly",
+    "high angle",
+    "Linework"
+  ],
+  "palette": [
+    {
+      "name": "Pitch",
+      "hex": "#18121F"
+    },
+    {
+      "name": "Thistle",
+      "hex": "#61516E"
+    },
+    {
+      "name": "Lilac ash",
+      "hex": "#99819E"
+    },
+    {
+      "name": "Bone",
+      "hex": "#E9DCE0"
+    },
+    {
+      "name": "Flint",
+      "hex": "#443746"
+    },
+    {
+      "name": "Hot coal",
+      "hex": "#DD4B3A"
+    }
+  ],
+  "look": {
+    "line": "Redraw the outside edge two or three times with a nervous nib. Let the strokes cross and overshoot. Scratch small pale cuts into broad darks. Leave a patch of smooth paper where the expression goes.",
+    "shape": "Balance a pale oval or tapering wedge on narrow bent supports. Make the smallest joint a conspicuous kink. Use a single pair of dark strokes to change the expression.",
+    "colour": "Rub dusty violet over the whole scene. Pull the lightest area back to bone white. Give one small patch a warm ember colour and let it catch the nearest edge.",
+    "space": "Look down on open ground with no visible horizon. Anchor each shape with a few tangled loops. Let pointed, much darker shapes enter from the corners."
+  },
+  "motion": {
+    "performance": "Keep the heaviest part facing us as the supports kick out to alternating sides. Delay its reaction until the support is already moving back. Flick one loose end in the opposite direction.",
+    "camera": "Retreat at almost the speed of the central figure. Let a thin vertical at the side slip upwards, revealing what has been gaining ground behind.",
+    "timing": "Alternate a tiny planted pause with a surprisingly wide kick. Run the two halves of the cycle a little faster when something approaches. Keep the small light on an independent flicker."
+  },
+  "avoid": [
+    "A clean, unbroken contour",
+    "Filling the ground with detailed texture",
+    "Making upper and lower halves equally frantic"
+  ],
+  "test": "Can you see the top trying to stay composed while the little supports give away its panic?",
+  "suitable": "A close call, a wary inspection or a pursuit that is funny until the distance starts to close.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A wide-eyed white egret holds its bill just above a red paper boat. Scratched black ripples cross the purple pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat splashes through a puddle, looking back at a crooked lamp in the rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A spindly drummer in plum tails grins with his eyes shut. A wide-eyed tuba player follows past three orange lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A worried whale bends over a tiny fishing boat. Its lamp makes a warm ripple among the purple waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two bony hands break a steaming brown loaf. Pale crumbs fall towards a scribbled shadow."
+    }
+  }
+}

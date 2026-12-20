@@ -1,0 +1,89 @@
+{
+  "id": "mountain-fold",
+  "name": "Mountain Fold",
+  "version": "v001",
+  "family": "Three-dimensional paper ravines and curling paths",
+  "tagline": "A wall peels open. Its pale reverse becomes a path.",
+  "tags": [
+    "Video Games",
+    "papercraft",
+    "folded",
+    "origami",
+    "paper sculpture",
+    "curled",
+    "angular",
+    "torn edge",
+    "depth",
+    "fantasy",
+    "layered",
+    "exploration",
+    "Paper and fibre"
+  ],
+  "palette": [
+    {
+      "name": "Slate",
+      "hex": "#596B84"
+    },
+    {
+      "name": "Plum",
+      "hex": "#392B4B"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#9781A9"
+    },
+    {
+      "name": "Shell",
+      "hex": "#DFB9B2"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#F3E8D8"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#E54B40"
+    }
+  ],
+  "look": {
+    "line": "Give each cut a crisp rim and each torn section a fine irregular fringe. Let the shadow of one sheet on the next become a hairline drawing.",
+    "shape": "Build the largest forms from broad folded planes. Give the same sheet a long smooth curl at one end so the paper has two distinct ways to bend.",
+    "colour": "Layer slate blue, dusty mauve and peach. Reveal a lighter underside at each roll and limit the strongest colour to a single moving part.",
+    "space": "Look into a narrow valley between tall folded walls. Turn the route away into shadow, leaving a lit gap under the closest peeled edge."
+  },
+  "motion": {
+    "performance": "Set the first fold moving along its scored edge. Pass the bend into a slower curl and shake a few tiny scraps free near the end.",
+    "camera": "Follow into the gap at shoulder height, then rise and tip down to show how the path bends round the back of a raised sheet.",
+    "timing": "Give the crease a quick snap, the roll a slower turn and the last scrap enough time for a single flutter."
+  },
+  "avoid": [
+    "Rounded stuffed figures or chunky corrugated edges",
+    "A frontal stack of flat silhouettes",
+    "Even ambient light that fills every seam"
+  ],
+  "test": "Can you see where the sheet would lie if the curl unrolled?",
+  "suitable": "A hidden route through a changing landscape or an intimate reveal inside a folded object.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A folded white egret approaches a red boat in a narrow blue river between curling sheets of mauve paper."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman with a sharp yellow paper coat looks back at a folded lamp as she hurries along a winding wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with a red strap lifts a mallet beside a huge curled paper horn. A lantern glows on the folded street corner."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A dark purple paper whale rises through curled waves near a small fishing boat with an amber lantern beneath a pale moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two folded peach hands break a paper loaf into jagged layers. Thin ribbons of white steam curl up against the purple sheets."
+    }
+  }
+}

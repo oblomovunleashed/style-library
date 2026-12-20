@@ -1,0 +1,89 @@
+{
+  "id": "kerb-light",
+  "name": "Kerb Light",
+  "version": "v001",
+  "family": "Low-angle urban realism in reflected light",
+  "tagline": "A single tube of cold light turns the underside of a shelf into a skyline.",
+  "tags": [
+    "Video Games",
+    "cinematic",
+    "realism",
+    "3D",
+    "urban",
+    "weathered",
+    "ground level",
+    "wet",
+    "low light",
+    "cables",
+    "industrial",
+    "atmospheric",
+    "After dark"
+  ],
+  "palette": [
+    {
+      "name": "Underpass",
+      "hex": "#0F1924"
+    },
+    {
+      "name": "Wet slate",
+      "hex": "#273F5A"
+    },
+    {
+      "name": "Enamel",
+      "hex": "#49686B"
+    },
+    {
+      "name": "Vapour",
+      "hex": "#93D8C8"
+    },
+    {
+      "name": "Tube",
+      "hex": "#CDF8EC"
+    },
+    {
+      "name": "Sodium",
+      "hex": "#E99E57"
+    }
+  ],
+  "look": {
+    "line": "Let a chipped lip, a wire or a bent grille interrupt the nearest edge. Keep the fine detail just where the light grazes a surface.",
+    "shape": "Use plain stacked rectangles with patches of damage at the corners. Thread loose cables through them. Leave a low, clear strip just wide enough to cross.",
+    "colour": "Set a cold light low in the scene. Bounce it off worn metal or damp concrete, keeping one isolated warm cue and a deep pocket of true black.",
+    "space": "Lower the camera to the height of the nearest ledge. Frame through a gap and give the viewer a second, higher route to discover through the haze."
+  },
+  "motion": {
+    "performance": "Test a surface with a small shift of weight. Commit to the crossing in one fluid movement. Leave something nearby stirring in the wake.",
+    "camera": "Keep pace along the edge where it catches light. Ease back and rise when the next level comes into view, then settle low again.",
+    "timing": "Pause in shelter, travel quickly through the exposed patch and hold long enough to see the last glint fade."
+  },
+  "avoid": [
+    "An evenly lit skyline of signs",
+    "Pristine surfaces without use or wear",
+    "A constant adult eye level"
+  ],
+  "test": "Does a route through the space become visible just from the light reflected under things?",
+  "suitable": "A quiet urban pursuit or a familiar work space seen from a much smaller point of view.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret watches a folded red boat drift through shallow rainwater beside a drainpipe. A low fluorescent tube lights its white feathers."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow slicker looks back at an amber streetlamp above coils of cable and a rain-slicked drain grate."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A brass band comes round a corner between crates. Cold light catches the drumhead and an amber lantern illuminates the spectators."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A moonlit whale rises beside a small fishing boat with an amber lamp, framed by cables and a weathered sea wall."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two flour-dusted hands tear a loaf over a damp metal counter. A fluorescent tube turns the steam blue above its golden crust."
+    }
+  }
+}

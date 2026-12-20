@@ -1,0 +1,88 @@
+{
+  "id": "ruby-fracture",
+  "name": "Ruby Fracture",
+  "version": "v001",
+  "family": "Faceted crystal in diffuse white light",
+  "tagline": "A hard edge touches a red surface. A handful of sharp facets stop in the air.",
+  "tags": [
+    "Video Games",
+    "crystal",
+    "low poly",
+    "suspended",
+    "red",
+    "monochrome",
+    "time",
+    "3D",
+    "minimal",
+    "fracture",
+    "contrast",
+    "Spatial puzzles"
+  ],
+  "palette": [
+    {
+      "hex": "#F6F8F9",
+      "name": "Frost"
+    },
+    {
+      "hex": "#DCE3E9",
+      "name": "Ash"
+    },
+    {
+      "hex": "#A1AAB3",
+      "name": "Flint"
+    },
+    {
+      "hex": "#0E121A",
+      "name": "Jet"
+    },
+    {
+      "hex": "#CE0718",
+      "name": "Ruby"
+    },
+    {
+      "hex": "#650719",
+      "name": "Garnet"
+    }
+  ],
+  "look": {
+    "line": "Make each facet broad enough to carry a single reflection. Turn a contour with a short flat edge and leave a single deep glint beside it. Remove surface texture.",
+    "shape": "Pair one large dark wedge with a carmine mass. Let just one edge of the red mass separate into airborne triangles that retain the angles of its original surface.",
+    "colour": "Flood the environment with cool white. Keep the darks almost black and the one concentrated area of red lucid enough to hold a much darker internal plane.",
+    "space": "Use a close, low viewpoint. Put the dark wedge within reach, reserve empty air around the contact and let a few wide pale planes carry the eye into the distance."
+  },
+  "motion": {
+    "performance": "Approach slowly, touch a single edge and send out a fan of angular pieces. Arrest them at different distances. Let one piece finish a half turn as movement resumes.",
+    "camera": "Travel a short distance across the suspended shapes. Check that the foreground passes the more distant fragments before they begin to fall.",
+    "timing": "Let anticipation take longer than the break. Stop on the first readable spread, drift through it, then drop the pieces in a rush."
+  },
+  "avoid": [
+    "Turning the red into a general light wash",
+    "Smoothing the planes into soft curves",
+    "Giving every fragment the same path"
+  ],
+  "test": "Can the place where the pieces parted still be found by following their angles back to the solid?",
+  "suitable": "An instant of contact, the cost of a rash choice or a second stretched out by surprise.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A faceted white egret lowers its black bill to a ruby-red paper boat trailing tiny suspended triangles."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a faceted yellow coat turns towards a lamp as red crystal rain splashes behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Black angular musicians follow a drummer whose bright ruby drum sheds triangular splinters."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A faceted black whale rises beside a small red fishing boat under a white moon, with red triangles suspended above the waves."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Black faceted hands pull a ruby-coloured loaf apart, exposing a bright white centre and suspended shards."
+    }
+  }
+}

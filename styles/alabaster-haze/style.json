@@ -1,0 +1,88 @@
+{
+  "id": "alabaster-haze",
+  "name": "Alabaster Haze",
+  "version": "v001",
+  "family": "Weathered stone and pale depth in 3D",
+  "tagline": "The nearest grass rushes past. A pale cliff ahead barely moves.",
+  "tags": [
+    "Video Games",
+    "limestone",
+    "epic",
+    "landscape",
+    "atmospheric",
+    "3D",
+    "scale",
+    "bloom",
+    "olive",
+    "outdoors",
+    "solitude",
+    "Open horizons"
+  ],
+  "palette": [
+    {
+      "hex": "#32382A",
+      "name": "Lichen"
+    },
+    {
+      "hex": "#737055",
+      "name": "Olive"
+    },
+    {
+      "hex": "#90877A",
+      "name": "Rock"
+    },
+    {
+      "hex": "#B3B6A9",
+      "name": "Silver sage"
+    },
+    {
+      "hex": "#E6DECF",
+      "name": "Alabaster"
+    },
+    {
+      "hex": "#F4F4ED",
+      "name": "Pearl"
+    }
+  ],
+  "look": {
+    "line": "Give the nearest edge the texture of worn stone, rough fibres and windblown tufts. Lose the finest detail into a soft pale bloom as each plane recedes.",
+    "shape": "Build two heavy irregular shoulders with a deep gap between them. Place a fine, recognisable detail against the larger shape to make its height felt.",
+    "colour": "Use a narrow range of moss, weathered grey and warm chalk. Mute the farthest ridge to pearl. Hold back the strongest warmth for the point of effort.",
+    "space": "See the ground from low down. Overlap a crisp foreground, a dark middle shape and a high pale wall that continues beyond the view. Repeat the shape of the gap in close detail."
+  },
+  "motion": {
+    "performance": "Settle the weight low, gather force and surge through a narrowing gap. Let a flexible edge flick back on the crest, then sink as the weight lands.",
+    "camera": "Follow just above the ground. Keep the far opening steady while nearby textures race across the lower edge. Lift gently as the space opens.",
+    "timing": "Use a steady, heavy pulse for the approach. Let the longest interval fall just after the crest, with a slower glide at the end."
+  },
+  "avoid": [
+    "Adding a golden sunset to every view",
+    "Giving the horizon the same sharpness as the near edge",
+    "Hurrying past the first clear sense of scale"
+  ],
+  "test": "If the central shape pauses, does the difference between the passing weeds and the distant wall still describe a great distance?",
+  "suitable": "A difficult ascent, a solitary crossing or a small task that feels momentous.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches the point of a red paper boat as pale cliffs rise from a misty gorge."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a mustard raincoat turns towards a lamp on a wet stone road high among cliffs."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a brass band past the edge of a moonlit cliff, with a line of warm lights winding into the distance."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale surfaces beside a tiny lantern boat in a gorge of pale cliffs under a misty moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Rough hands pull a loaf apart over mossy rock, with pale cliffs and distant trees beyond the drifting crumbs."
+    }
+  }
+}

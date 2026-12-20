@@ -1,0 +1,89 @@
+{
+  "id": "deadpan-dots",
+  "name": "Deadpan Dots",
+  "version": "v001",
+  "family": "Minimal vector comedy with jointed strokes",
+  "tagline": "Two dots keep a perfectly straight face while the knees do all the talking.",
+  "tags": [
+    "Video Games",
+    "vector",
+    "flat",
+    "cut shapes",
+    "minimal",
+    "side view",
+    "awkward",
+    "comedy",
+    "negative space",
+    "geometric",
+    "dry humour",
+    "dot eyes",
+    "Graphic impact"
+  ],
+  "palette": [
+    {
+      "name": "Powder",
+      "hex": "#BCDDF1"
+    },
+    {
+      "name": "Pea",
+      "hex": "#749E50"
+    },
+    {
+      "name": "Brick",
+      "hex": "#9C584B"
+    },
+    {
+      "name": "Poppy",
+      "hex": "#E24B31"
+    },
+    {
+      "name": "Butter",
+      "hex": "#FFD352"
+    },
+    {
+      "name": "Night",
+      "hex": "#283153"
+    }
+  ],
+  "look": {
+    "line": "Use a sharp meeting of solid fills for every edge. Reserve the thinnest strokes for bendable limbs and the two darkest dots for a glance.",
+    "shape": "Clip the corners off a block or join three discs into a lobe. Keep the body almost absurdly simple. Place the bend in a supporting stroke a little too far from the centre.",
+    "colour": "Give most of the picture to two quiet, flat colours. A single loud fill takes the leading role. Repeat a smaller contrast three times at most.",
+    "space": "See everything in profile across a ruler-straight baseline. Leave an inconveniently large interval between the gesture and its destination."
+  },
+  "motion": {
+    "performance": "Keep the face blank. Shift the weight past one straight support, fold both knees suddenly and let the body follow a fraction late.",
+    "camera": "Pan only when a clear stretch of empty ground has been used up. Stop early enough for the final wobble to happen in a fixed frame.",
+    "timing": "Hold a ridiculous balance just too long. Give the slip one fast beat and the landing three tiny flecks that vanish together."
+  },
+  "avoid": [
+    "Paint texture or modelled shadows",
+    "A face that acts out every emotion",
+    "Perspective lines converging on the central figure"
+  ],
+  "test": "Does the joke still land if the expression stays exactly the same?",
+  "suitable": "Dry physical humour, awkward encounters and the surprising effort of an everyday task.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A small white egret stretches its long neck off a flat green bank towards a red paper boat. A single round tree stands at the left."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow triangular coat hurries across a brick-red street, looking back towards a round lamp reflected in a puddle."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A red drummer and two pale horn players approach a blue house. A large yellow ring forms the bell of one horn."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Three white droplets hover above a huge pale blue whale with a dot eye. A tiny boat and lamp float under a round moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two peach hands pull a golden loaf into jagged halves. Pale crumbs and two white curls of steam stand out against blue."
+    }
+  }
+}

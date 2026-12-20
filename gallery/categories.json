@@ -11,6 +11,18 @@
     ],
     "movement": "Beat and bounce"
   },
+  "alabaster-haze": {
+    "chapter": "Open horizons",
+    "collection": "Video Games",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Sculpted 3D"
+    ],
+    "movement": "Flow and glide"
+  },
   "amber-duet": {
     "chapter": "Latin America",
     "collection": "World collection",
@@ -116,6 +128,19 @@
     ],
     "movement": "Fast action"
   },
+  "bayou-static": {
+    "chapter": "Pixels",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
   "bitter-bloom": {
     "chapter": "",
     "collection": "",
@@ -139,6 +164,20 @@
       "Paint and wash"
     ],
     "movement": "Quiet holds"
+  },
+  "bloom-tide": {
+    "chapter": "Brushwork",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
   },
   "blue-arcade": {
     "chapter": "Live action",
@@ -246,6 +285,20 @@
       "Ink and pencil"
     ],
     "movement": "Stepped poses"
+  },
+  "brass-swing": {
+    "chapter": "Character",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
   },
   "brick-ballet": {
     "chapter": "",
@@ -423,6 +476,34 @@
     ],
     "movement": "Stepped poses"
   },
+  "circuit-rust": {
+    "chapter": "After dark",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Teal"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Sculpted 3D"
+    ],
+    "movement": "Fast action"
+  },
+  "circuit-terrace": {
+    "chapter": "Model worlds",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft",
+      "Paper and collage"
+    ],
+    "movement": "Stepped poses"
+  },
   "clear-passage": {
     "chapter": "",
     "collection": "",
@@ -502,6 +583,36 @@
     ],
     "movement": "Flow and glide"
   },
+  "cord-and-cloth": {
+    "chapter": "Paper and fibre",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "corkscrew-cabaret": {
+    "chapter": "Character",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
   "courtyard-measure": {
     "chapter": "China",
     "collection": "East Asia",
@@ -569,6 +680,20 @@
     ],
     "movement": "Stepped poses"
   },
+  "deadpan-dots": {
+    "chapter": "Graphic impact",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
   "dithered-ink": {
     "chapter": "",
     "collection": "",
@@ -621,6 +746,21 @@
     ],
     "looks": [
       "Paper and collage",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "ember-cut": {
+    "chapter": "Graphic impact",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Cel and cartoon",
       "Graphic shapes"
     ],
     "movement": "Fast action"
@@ -748,6 +888,20 @@
     ],
     "movement": "Stepped poses"
   },
+  "fjord-line": {
+    "chapter": "Linework",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Cel and cartoon"
+    ],
+    "movement": "Flow and glide"
+  },
   "folded-room": {
     "chapter": "Middle East",
     "collection": "World collection",
@@ -778,6 +932,17 @@
       "Paint and wash"
     ],
     "movement": "Beat and bounce"
+  },
+  "fractured-oil": {
+    "chapter": "Brushwork",
+    "collection": "Video Games",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
   },
   "frost-and-ember": {
     "chapter": "",
@@ -859,6 +1024,19 @@
       "Light and shadow"
     ],
     "movement": "Flow and glide"
+  },
+  "graphite-valves": {
+    "chapter": "Linework",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
   },
   "heat-trace": {
     "chapter": "",
@@ -1043,6 +1221,22 @@
     ],
     "movement": "Beat and bounce"
   },
+  "jumble-parade": {
+    "chapter": "Model worlds",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
   "kaleidoscope-pop": {
     "chapter": "",
     "collection": "",
@@ -1054,6 +1248,20 @@
     "looks": [
       "Graphic shapes",
       "Print and pattern"
+    ],
+    "movement": "Flow and glide"
+  },
+  "kerb-light": {
+    "chapter": "After dark",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Sculpted 3D"
     ],
     "movement": "Flow and glide"
   },
@@ -1287,6 +1495,21 @@
     ],
     "movement": "Beat and bounce"
   },
+  "marker-tide": {
+    "chapter": "Character",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Graphic shapes"
+    ],
+    "movement": "Transformation"
+  },
   "midnight-marionette": {
     "chapter": "",
     "collection": "",
@@ -1372,6 +1595,35 @@
     ],
     "movement": "Flow and glide"
   },
+  "moss-pocket": {
+    "chapter": "Linework",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "mountain-fold": {
+    "chapter": "Paper and fibre",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Blue",
+      "Violet"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Models and craft"
+    ],
+    "movement": "Transformation"
+  },
   "moving-pigment": {
     "chapter": "",
     "collection": "",
@@ -1423,6 +1675,21 @@
       "Print and pattern"
     ],
     "movement": "Quiet holds"
+  },
+  "nested-mile": {
+    "chapter": "Spatial puzzles",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paper and collage"
+    ],
+    "movement": "Transformation"
   },
   "night-stitch": {
     "chapter": "",
@@ -1522,6 +1789,21 @@
     ],
     "movement": "Quiet holds"
   },
+  "paper-promenade": {
+    "chapter": "Paper and fibre",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Cel and cartoon"
+    ],
+    "movement": "Stepped poses"
+  },
   "paper-spring": {
     "chapter": "",
     "collection": "",
@@ -1535,6 +1817,20 @@
       "Models and craft"
     ],
     "movement": "Beat and bounce"
+  },
+  "paper-threshold": {
+    "chapter": "Spatial puzzles",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Optical effects",
+      "Sculpted 3D"
+    ],
+    "movement": "Transformation"
   },
   "parol-night": {
     "chapter": "Originals",
@@ -2185,6 +2481,18 @@
     ],
     "movement": "Beat and bounce"
   },
+  "ruby-fracture": {
+    "chapter": "Spatial puzzles",
+    "collection": "Video Games",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
   "saffron-step": {
     "chapter": "China",
     "collection": "East Asia",
@@ -2279,6 +2587,19 @@
     ],
     "movement": "Transformation"
   },
+  "scissor-strike": {
+    "chapter": "Graphic impact",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Paper and collage"
+    ],
+    "movement": "Fast action"
+  },
   "scratch-beat": {
     "chapter": "",
     "collection": "",
@@ -2362,6 +2683,19 @@
     "collection": "Video Games",
     "colours": [
       "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Graphic shapes"
+    ],
+    "movement": "Quiet holds"
+  },
+  "sidelight-stage": {
+    "chapter": "After dark",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
       "Blue"
     ],
     "looks": [
@@ -2576,6 +2910,20 @@
     ],
     "movement": "Flow and glide"
   },
+  "splash-league": {
+    "chapter": "Graphic impact",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
   "split-depth": {
     "chapter": "",
     "collection": "",
@@ -2587,6 +2935,20 @@
       "Optical effects"
     ],
     "movement": "Flow and glide"
+  },
+  "spore-pocket": {
+    "chapter": "Pixels",
+    "collection": "Video Games",
+    "colours": [
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
   },
   "spring-loaded": {
     "chapter": "Africa",
@@ -2685,6 +3047,21 @@
     ],
     "movement": "Stepped poses"
   },
+  "sunken-stairs": {
+    "chapter": "Model worlds",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal",
+      "Violet"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
   "sunlit-facets": {
     "chapter": "",
     "collection": "",
@@ -2737,6 +3114,18 @@
     "looks": [
       "Pixels and voxels",
       "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
+  "thorn-wire": {
+    "chapter": "Linework",
+    "collection": "Video Games",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Print and pattern"
     ],
     "movement": "Stepped poses"
   },
@@ -2878,6 +3267,20 @@
     ],
     "movement": "Stepped poses"
   },
+  "verdigris-vault": {
+    "chapter": "After dark",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
   "vermilion-gale": {
     "chapter": "China",
     "collection": "East Asia",
@@ -2903,6 +3306,20 @@
       "Light and shadow"
     ],
     "movement": "Quiet holds"
+  },
+  "violet-velocity": {
+    "chapter": "Graphic impact",
+    "collection": "Video Games",
+    "colours": [
+      "Teal",
+      "Violet",
+      "Pink"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
   },
   "wall-echo": {
     "chapter": "",

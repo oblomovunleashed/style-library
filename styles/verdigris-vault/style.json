@@ -1,0 +1,88 @@
+{
+  "id": "verdigris-vault",
+  "name": "Verdigris Vault",
+  "version": "v001",
+  "family": "Waterlogged Art Deco in bronze and sea green",
+  "tagline": "Thin gold edges gleam in a drowned hall. The nearest arch slips past to reveal a second city.",
+  "tags": [
+    "Video Games",
+    "art deco",
+    "submerged",
+    "verdigris",
+    "bronze",
+    "spires",
+    "sea green",
+    "atmospheric",
+    "ruin",
+    "3D",
+    "mystery",
+    "After dark"
+  ],
+  "palette": [
+    {
+      "hex": "#061612",
+      "name": "Deep water"
+    },
+    {
+      "hex": "#163A2E",
+      "name": "Kelp"
+    },
+    {
+      "hex": "#28725F",
+      "name": "Patina"
+    },
+    {
+      "hex": "#90D9AC",
+      "name": "Sea glass"
+    },
+    {
+      "hex": "#905D27",
+      "name": "Tarnish"
+    },
+    {
+      "hex": "#FFCE76",
+      "name": "Amber"
+    }
+  ],
+  "look": {
+    "line": "Give the nearest edge a fluted profile. Scar the metal with islands of dull green. Let narrow threads of reflected warmth skip the corroded parts.",
+    "shape": "Step broad vertical masses back towards blunt summits. Brace one heavy curved opening against these repeated uprights. Add a few flexible tendrils to show the current.",
+    "colour": "Set tarnished amber against deep bottle green. Keep the warmest glints close and light the depth with a cold shaft full of suspended specks.",
+    "space": "Look out from beneath the dark arch. Separate the nearest rib, a crossing span and the distant masses with successively paler veils of green. Let a few narrow strings of light carry the scale."
+  },
+  "motion": {
+    "performance": "Shift a heavy shape through the opening, tip it towards the light and let its loose edges drag behind. Send the smallest suspended specks back against its travel.",
+    "camera": "Glide sideways close to the near rib. Wait for the further span to appear between two uprights before moving ahead.",
+    "timing": "Sustain the glide. Delay the soft parts until the heavy shape has nearly stopped, then let the current turn them slowly back."
+  },
+  "avoid": [
+    "Gilding every surface equally",
+    "Replacing the water haze with electric blue neon",
+    "Moving every layer at the same speed"
+  ],
+  "test": "Does one glint run along the nearest rib while the far string of lights barely shifts?",
+  "suitable": "A lost city, a magnificent building going to seed or the slow return of a buried memory.",
+  "medium": "Atmospheric",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret bends over a red paper boat beneath an aged bronze arch, with green towers reflected in the water."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a flowing yellow coat looks back at a hanging amber lamp on an arched walkway above a green city."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a brass band past amber lamps, with steep green towers visible through a bronze arch."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A bronze arch frames a whale beneath a full moon and a small fishing boat carrying a single warm light."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands break a steaming loaf beneath a worn bronze arch, with narrow golden windows in the green distance."
+    }
+  }
+}

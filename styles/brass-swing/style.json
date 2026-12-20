@@ -1,0 +1,90 @@
+{
+  "id": "brass-swing",
+  "name": "Brass Swing",
+  "version": "v001",
+  "family": "Elastic action cels on a deco night stage",
+  "tagline": "A long curling gesture folds onto a single point of balance. A flash of yellow catches the change.",
+  "tags": [
+    "Video Games",
+    "art deco",
+    "noir",
+    "cel animation",
+    "fighting",
+    "jazz age",
+    "elastic",
+    "side view",
+    "theatrical",
+    "action",
+    "stylised",
+    "sparks",
+    "night",
+    "Character"
+  ],
+  "palette": [
+    {
+      "name": "Blackberry",
+      "hex": "#141222"
+    },
+    {
+      "name": "Velvet",
+      "hex": "#382943"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#344C86"
+    },
+    {
+      "name": "Wine",
+      "hex": "#9E314A"
+    },
+    {
+      "name": "Brass",
+      "hex": "#EFB449"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#FFF0CC"
+    }
+  ],
+  "look": {
+    "line": "Pull a clean black contour from the widest bend to a fine point. Give each glossy curve a hard white flick and a long, simple shadow underneath. Use thinner, softer lines in the set.",
+    "shape": "Build one sweeping S against a row of severe uprights. Stretch the far end of the gesture into a wide fan. Fold it back until the whole mass balances over one narrow support.",
+    "colour": "Push cobalt and blackberry into the lower half. Catch the vertical edges in pale brass and ivory. Give the moving layer a richer wine accent and save a few hot yellow slivers for the instant of contact.",
+    "space": "Keep the lower stage flat and reflective. Run the action across it in profile. Recede the tall stepped backdrop sharply towards a dark gap, with quieter figures at the sides."
+  },
+  "motion": {
+    "performance": "Unfold from a narrow base to full extension. Snap the widest points together behind a bright burst. Land in a compact, surprisingly elegant balance with one trailing curve still moving.",
+    "camera": "Hold low and level at the side. Give the extended pose room in both directions. Let the background drift a little through the turn and stop the instant the balance returns.",
+    "timing": "Hold the open silhouette just long enough to recognise it. Close in a blink, interrupt the contact with a short flash, then sustain the final pose for a full beat."
+  },
+  "avoid": [
+    "A moving camera that hides the point of balance",
+    "Soft shading across the entire action layer",
+    "Keeping the sparks alive through the recovery"
+  ],
+  "test": "Can you trace the change from wide extension to a single steady balance even if the contact is briefly hidden?",
+  "suitable": "A fast exchange, a confident entrance, a piece of comic bravado or movement with a syncopated pulse.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret stretches its neck to a red paper boat. Gold sparks fly from its bill against a city of lit towers."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a yellow raincoat looks back towards a streetlamp as one black shoe splashes through a puddle."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in black tails lifts his mallet high. Three musicians lean into a long dancing stride on a glossy floor."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A gleaming indigo whale arcs above a tiny lantern boat. A crescent moon hangs over a city of stepped golden towers."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Cuffs with brass buttons frame two hands tearing open a warm loaf. Golden crumbs catch the light against the blue city."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "fjord-line",
+  "name": "Fjord Line",
+  "version": "v001",
+  "family": "Panoramic gouache and long lateral tracks",
+  "tagline": "A warm line travels along a pale strip of land. Pull back until that line is a speck and it still holds the eye.",
+  "tags": [
+    "Video Games",
+    "panoramic",
+    "Nordic",
+    "hand painted",
+    "gouache",
+    "cel animation",
+    "parallax",
+    "travel",
+    "frieze",
+    "landscape",
+    "epic",
+    "winter",
+    "silhouette",
+    "Linework"
+  ],
+  "palette": [
+    {
+      "name": "Midnight",
+      "hex": "#091926"
+    },
+    {
+      "name": "Blue fir",
+      "hex": "#17354E"
+    },
+    {
+      "name": "Glacier",
+      "hex": "#99B5CC"
+    },
+    {
+      "name": "Lichen",
+      "hex": "#95A758"
+    },
+    {
+      "name": "Frost",
+      "hex": "#F1F4F4"
+    },
+    {
+      "name": "Rowan",
+      "hex": "#C1492B"
+    }
+  ],
+  "look": {
+    "line": "Use a dark fine nib for the moving profile. Finish its shadow with a clean angular cut. In the landscape, repeat a fine upright mark in ranks until the group reads as a single scalloped edge.",
+    "shape": "Stretch the scene into long low ribbons. Give each one a different slant. Plant an occasional very tall upright to measure the scale and break the procession of diagonals.",
+    "colour": "Build distance with deep navy, cold blue and frosty grey. Sweep a broad triangle of yellow-green light across the middle. Place one short red or gold accent against it.",
+    "space": "Run the action along a narrow sunlit band low in the frame. Let deep foreground shadows break across it in two places. Keep the distant terrain large enough to dwarf the moving profiles."
+  },
+  "motion": {
+    "performance": "Keep the travel at an unhurried, even stride. Let a brighter shape ripple horizontally just above the line of movement. Stagger the short repeated actions beneath it.",
+    "camera": "Track sideways as dark shapes pass close to the lens. Maintain the height of the moving band. Widen the view until the bright mark is the only immediate clue to its position.",
+    "timing": "Give the viewer several strides to find the rhythm. Pass a near upright quickly, then hold the next opening for long enough to sense the distance remaining."
+  },
+  "avoid": [
+    "A skyline busy with equally distinct peaks",
+    "Bringing the brightest green into the foreground",
+    "A vertical bob on every step"
+  ],
+  "test": "When the moving shape is reduced to a mark, can you still follow its path across the land?",
+  "suitable": "Migration, collective effort, a journey under pressure or the comfort of finding a light in the distance.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a tiny red paper boat on the fjord. Steep green slopes rise behind ranks of dark firs."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat runs along a wet mountain street. A streetlamp throws a long stripe of light towards her heels."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer leads a brass band past tall dark pines. His lifted mallet casts a sharp shadow on the drum."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "An enormous blue whale surfaces beside a tiny fishing boat. A single amber lantern lights the moonlit inlet."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands in red-trimmed cuffs pull open a warm loaf. Steam rises in front of a winding river and snowy hills."
+    }
+  }
+}

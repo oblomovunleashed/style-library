@@ -1,0 +1,90 @@
+{
+  "id": "moss-pocket",
+  "name": "Moss Pocket",
+  "version": "v001",
+  "family": "Botanical gouache with pale pencilled patterns",
+  "tagline": "The busiest part of the picture bends around an empty path. A few quick little steps fill it.",
+  "tags": [
+    "Video Games",
+    "botanical",
+    "folklore",
+    "layered",
+    "coloured pencil",
+    "gouache",
+    "overhead",
+    "woodland",
+    "dappled light",
+    "stippling",
+    "pattern",
+    "miniature",
+    "adventure",
+    "Linework"
+  ],
+  "palette": [
+    {
+      "name": "Chestnut",
+      "hex": "#352630"
+    },
+    {
+      "name": "Mulberry",
+      "hex": "#653F48"
+    },
+    {
+      "name": "Moss",
+      "hex": "#767849"
+    },
+    {
+      "name": "Pear",
+      "hex": "#BDC576"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#EC9858"
+    },
+    {
+      "name": "Firefly",
+      "hex": "#94F6DB"
+    }
+  ],
+  "look": {
+    "line": "Trace a pale thread around the light side of each small rounded form. Double it just inside the edge. Stipple into the shadow with a coloured pencil and scatter short branched marks in groups of three or five.",
+    "shape": "Build up low mounds, tall rounded fingers and tiny stars in repeated clusters. Keep a plain winding opening through them. Give the moving shapes a compact, slightly top-heavy profile.",
+    "colour": "Set warm mulberry against dry moss green. Pick out the smaller forms in pear, apricot and pale gold. Let a few bright blue-green specks travel through the scene independently.",
+    "space": "Tip the floor up so the route remains visible. Overlap its edges with clusters in three sizes. Put a dark, soft mass over part of the near view and let an oblique shaft of light cross the opening."
+  },
+  "motion": {
+    "performance": "Give the leader a quick, low step. Let the following shapes bunch up on the inside of a bend and spread into a looser group on the way out. Send a single bright speck across the flow.",
+    "camera": "Track from above. Slide a near dark layer against the action to narrow the visible path, then let the next clearing open out. Keep the floor at a constant angle.",
+    "timing": "Use a brisk irregular patter. Pause briefly where the light crosses the path. Let the last few movements arrive individually while the first shape waits."
+  },
+  "avoid": [
+    "Covering the path with decorative marks",
+    "Heavy black outlines around every small form",
+    "Locking an entire group to one repeated step"
+  ],
+  "test": "Does the empty route remain easy to follow even at the most densely patterned bend?",
+  "suitable": "Forest adventures, a gathering of unlikely allies or a busy scene with one quiet place to stop.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a red paper boat in a pool ringed with moss cushions, orange flower heads and tiny white stars."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A traveller in a yellow coat splashes through a puddle, looking back at a lamp among round flowering bushes."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer leads musicians past houses with moss roofs. Gold leaves decorate his drum and the lanterns."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "Gold sprigs run along a huge whale’s back as it surfaces beside a tiny lantern boat, seen through an arch of kelp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in embroidered sleeves tear open a steaming loaf over a path lined with small white flowers and round orange blooms."
+    }
+  }
+}

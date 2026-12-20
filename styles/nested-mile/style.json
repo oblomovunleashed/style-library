@@ -1,0 +1,89 @@
+{
+  "id": "nested-mile",
+  "name": "Nested Mile",
+  "version": "v001",
+  "family": "Nested perspectives in coloured pencil",
+  "tagline": "A line from here continues somewhere miles away. Move the opening a fraction and the two worlds come unstuck.",
+  "tags": [
+    "Video Games",
+    "coloured pencil",
+    "architectural",
+    "portals",
+    "optical illusion",
+    "engraving",
+    "puzzle",
+    "inset",
+    "forced perspective",
+    "scale",
+    "depth",
+    "hatching",
+    "Spatial puzzles"
+  ],
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#F3E9CC"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#383A3A"
+    },
+    {
+      "name": "Pewter",
+      "hex": "#697376"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#71988B"
+    },
+    {
+      "name": "Sandstone",
+      "hex": "#C8A975"
+    },
+    {
+      "name": "Ochre red",
+      "hex": "#A84B32"
+    }
+  ],
+  "look": {
+    "line": "Rule slender grey outlines in pairs around an opening. Add the bevel with a row of short parallel pencil strokes. Let the farthest contours become so fine they barely hold their colour.",
+    "shape": "Choose a prominent bend on the near side and give a much smaller object far away a matching bend. Position them so their tangents coincide. Repeat one simpler angle to help the eye find the join.",
+    "colour": "Work lightly in pewter, muted green and golden stone over an ivory ground. Give one near detail a spot of red or ochre. Leave a slim pale rim to separate adjacent surfaces.",
+    "space": "Place a square opening squarely within the drawing. Overlap one edge with the nearest subject. Carry its outline into a highly detailed, much smaller world on the far side."
+  },
+  "motion": {
+    "performance": "Keep the two views still while one narrow surround lifts off its surface, casts a shadow and moves sideways. A small action in the far view answers the alignment.",
+    "camera": "Face the opening square on. Stay still through the adjustment and only then move directly into the newly connected space.",
+    "timing": "Give the viewer time to find the potential join. Complete the slide in one clean move, let the shadow close to a line and hold for recognition."
+  },
+  "avoid": [
+    "Several competing visual tricks in one picture",
+    "Perspective that makes the join impossible to see",
+    "Blurring the far view until the line is lost"
+  ],
+  "test": "Does moving the surround a few millimetres turn one continuous line into two perfectly legible objects?",
+  "suitable": "A discovery hidden in plain sight, an impossible journey or a comparison between two very different scales.",
+  "medium": "Illustrated",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret touches a red paper boat beneath a stone opening. Its curved neck echoes a row of distant arches."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in yellow looks back through the rain. The iron arm of a nearby streetlamp becomes the span of a distant bridge."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer steps onto a stone sill as a curving brass shape reaches from his band to the roof of a distant dome."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises beside a lantern boat. Its dark back blends into a domed roof inside a square opening in the wall."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands break a loaf above a stone sill, framing a tall tower precisely in the space between the two steaming halves."
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "paper-threshold",
+  "name": "Paper Threshold",
+  "version": "v001",
+  "family": "Monochrome cuts through sunlit 3D space",
+  "tagline": "An edge passes through the world. The colour stops exactly there, but the ground keeps going.",
+  "tags": [
+    "Video Games",
+    "surreal",
+    "photographic",
+    "greyscale",
+    "perspective",
+    "portal",
+    "architectural",
+    "matte",
+    "cyan",
+    "sunlit",
+    "illusion",
+    "Spatial puzzles"
+  ],
+  "palette": [
+    {
+      "hex": "#E4E5E3",
+      "name": "Silver"
+    },
+    {
+      "hex": "#686D70",
+      "name": "Pencil"
+    },
+    {
+      "hex": "#FFF9EE",
+      "name": "Porcelain"
+    },
+    {
+      "hex": "#24C9F0",
+      "name": "Sky"
+    },
+    {
+      "hex": "#4F8D54",
+      "name": "Leaf"
+    },
+    {
+      "hex": "#E7462F",
+      "name": "Poppy"
+    }
+  ],
+  "look": {
+    "line": "Keep a single cut unnaturally straight and sharp. Give everything on either side softly rounded edges, subtle surface grain and clean contact shadows.",
+    "shape": "Construct a few simple solids with one small organic detail for scale. Run one continuous form through the cut so a change of finish interrupts an unbroken contour.",
+    "colour": "Desaturate the space on one side completely. On the other, use airy turquoise, chalk white and a little green, with a warm accent near the meeting point.",
+    "space": "Line up the perspective across the seam. Let a ledge project beyond the flat image that contains it. Preserve an open patch of sky to make the impossible depth easy to read."
+  },
+  "motion": {
+    "performance": "Bring a flat shape up until its far edge aligns with a solid. Ease a small weight over the join and make its shadow travel smoothly into the new space.",
+    "camera": "Keep the viewpoint at eye height. Move slightly sideways after the join so the nearer edge slips against what had seemed a flat plane.",
+    "timing": "Take time over the alignment. Switch the surface in an instant and leave a slow beat for the viewer to discover its depth."
+  },
+  "avoid": [
+    "Framing the monochrome area as a second picture",
+    "Softening the boundary with a dissolve",
+    "Changing the scale on either side of the join"
+  ],
+  "test": "Can the eye follow an unbroken edge from the grey area into colour and still believe it can be crossed?",
+  "suitable": "A memory becoming tangible, an architectural riddle or a passage into a different season.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret leans from a greyscale terrace into a turquoise pool to inspect a red paper boat."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat steps from a grey street onto a bright terrace, turning towards the lamp behind her."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A marching band emerges from greyscale into a bright courtyard as the drummer raises a mallet."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A whale rises through a sharp division between a grey terrace and blue moonlit water beside a small fishing boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "A diagonal line divides the monochrome left hand and loaf from the golden crust and bright terrace on the right."
+    }
+  }
+}

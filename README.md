@@ -1,6 +1,6 @@
 # Style Library
 
-**[Browse all 220 styles](CATALOG.md)　·　[Video Games (20)](GAMES.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
+**[Browse all 250 styles](CATALOG.md)　·　[Video Games (50)](GAMES.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
 
 A white egret bends towards a red paper boat. What happens to the same brushstroke when the bird becomes a whale?
 
@@ -9,7 +9,7 @@ A white egret bends towards a red paper boat. What happens to the same brushstro
 | [![An egret cut from white ink](styles/black-and-bone/thumbs/egret.jpg)](styles/black-and-bone/README.md) | [![A patterned bird in photographed reeds](styles/painted-double/thumbs/egret.jpg)](styles/painted-double/README.md) | [![An egret on a miniature wooden pier](styles/pocket-lane/thumbs/egret.jpg)](styles/pocket-lane/README.md) | [![A spotted wing against orange](styles/enamel-stride/thumbs/egret.jpg)](styles/enamel-stride/README.md) |
 | [![A bone-white whale in a black sea](styles/black-and-bone/thumbs/whale.jpg)](styles/black-and-bone/README.md) | [![A blue patterned whale beside a fishing boat](styles/painted-double/thumbs/whale.jpg)](styles/painted-double/README.md) | [![A tiny lantern illuminates the whale](styles/pocket-lane/thumbs/whale.jpg)](styles/pocket-lane/README.md) | [![A spotted whale on an orange sea](styles/enamel-stride/thumbs/whale.jpg)](styles/enamel-stride/README.md) |
 
-Five scenes recur across **220 art directions**. Start with the Egret for silhouette, the Traveller for expression, the Parade for crowds, the Whale for scale or Bread for a close study of touch. Each direction includes five original images, six colours, notes on drawing and movement, and a way to check the result.
+Five scenes recur across **250 art directions**. Start with the Egret for silhouette, the Traveller for expression, the Parade for crowds, the Whale for scale or Bread for a close study of touch. Each direction includes five original images, six colours, notes on drawing and movement, and a way to check the result.
 
 ## Find a look
 

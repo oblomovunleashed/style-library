@@ -1,0 +1,88 @@
+{
+  "id": "circuit-rust",
+  "name": "Circuit Rust",
+  "version": "v001",
+  "family": "Pixel textures on industrial 3D surfaces",
+  "tagline": "A stripe of cold light picks out every chip. A red flash compresses the space behind it.",
+  "tags": [
+    "Video Games",
+    "industrial",
+    "retro",
+    "3D",
+    "pixel textures",
+    "science fiction",
+    "metal",
+    "floodlight",
+    "cyan",
+    "red",
+    "claustrophobic",
+    "After dark"
+  ],
+  "palette": [
+    {
+      "hex": "#1C1424",
+      "name": "Plum"
+    },
+    {
+      "hex": "#3D3946",
+      "name": "Steel"
+    },
+    {
+      "hex": "#853832",
+      "name": "Rust"
+    },
+    {
+      "hex": "#FC412A",
+      "name": "Alarm"
+    },
+    {
+      "hex": "#13525B",
+      "name": "Oxide"
+    },
+    {
+      "hex": "#7BE4E9",
+      "name": "Strip"
+    }
+  ],
+  "look": {
+    "line": "Build bevels into the geometry. Map patches of square colour onto the solid so that they follow perspective. Keep the grime uneven and the long rim sharp.",
+    "shape": "Repeat thick slabs with clipped corners. Cut narrow recesses into the slabs and lead a bundle of curved lines across them. Leave a clean patch around the gesture.",
+    "colour": "Push one side towards hot red and the opposite rim towards cyan. Keep the midtones dark purple. Let small pale edges pick up whichever light they face.",
+    "space": "Set a broad plane close to a low lens. Separate near and far with alternating light strips and a few soft pockets of vapour. Keep the texture shrinking into the distance."
+  },
+  "motion": {
+    "performance": "Plant the weight against a heavy surface. Lever away, brush a loose fitting and let the fitting vibrate after the body clears it.",
+    "camera": "Travel low past the seams. Pitch up as the weight releases to expose a second line of light, then settle back behind the nearest edge.",
+    "timing": "Start with a slow load, move sharply through the brightest patch and leave a few uneven aftershocks in the smaller parts."
+  },
+  "avoid": [
+    "Applying a pixel grid over the entire view",
+    "Lighting the walls and the action equally",
+    "Polishing away the stepped patches of wear"
+  ],
+  "test": "Do the square marks shrink and turn with their surfaces when the camera travels past?",
+  "suitable": "A close escape through machinery, a failing power grid or a precarious repair.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret investigates a red paper boat on a flooded industrial dock between red floodlights and cyan strips."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow coat runs across a wet steel street, looking back towards a red lamp beneath heavy cables."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer with raised mallet leads brass players through a red and turquoise passage lined with pipes and vents."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A great whale surfaces between dock cranes beside a lantern boat, blue moonlight picking out its back."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands break a steaming loaf over a steel deck lit by red and cyan strips."
+    }
+  }
+}

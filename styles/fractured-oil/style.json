@@ -1,0 +1,90 @@
+{
+  "id": "fractured-oil",
+  "name": "Fractured Oil",
+  "version": "v001",
+  "family": "Oblique oil painting in isolated light",
+  "tagline": "Something moves in the one bright patch of a battered surface. The rest of the picture keeps its secrets.",
+  "tags": [
+    "Video Games",
+    "oil paint",
+    "palette knife",
+    "impasto",
+    "urban",
+    "expressionist",
+    "oblique",
+    "noir",
+    "overhead",
+    "nocturne",
+    "melancholy",
+    "drama",
+    "isometric",
+    "Brushwork"
+  ],
+  "palette": [
+    {
+      "name": "Spent black",
+      "hex": "#111719"
+    },
+    {
+      "name": "Slate",
+      "hex": "#3F515F"
+    },
+    {
+      "name": "Green grey",
+      "hex": "#737768"
+    },
+    {
+      "name": "Rust",
+      "hex": "#A35234"
+    },
+    {
+      "name": "Tungsten",
+      "hex": "#DC9E58"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#F0E9D1"
+    }
+  ],
+  "look": {
+    "line": "Make an edge by laying two loaded strokes side by side. Drag the knife across one end to break it. Reserve a few ruled, dark interruptions for hard structural edges that cross the paint.",
+    "shape": "Set a small, readable gesture inside a broken patch of light. Surround it with irregular slabs of tone. Let a few squared strokes carry on across the boundary between the body and its setting.",
+    "colour": "Start with a burnt earth ground. Scrape cool blue grey, olive and soot over it until the warm colour only shows through in slits. Build up rust and pale cream where the light catches.",
+    "space": "Look down at an angle that hides the horizon. Run parallel tracks from one corner to the opposite side. Obstruct part of the near field and make one lit patch do most of the work."
+  },
+  "motion": {
+    "performance": "Begin almost lost in a broad dark stroke. Turn one plane into the light, pause and let a smaller gesture pick up the same light a moment later. Allow the trailing edge to merge with the ground.",
+    "camera": "Hold a high, fixed three-quarter view. Leave enough distance to see the light before the moving shape reaches it. Follow only if the action starts to leave the light behind.",
+    "timing": "Give the approach an ordinary walking pace. Hold on the change of posture, with one small late movement and a longer period of stillness."
+  },
+  "avoid": [
+    "Even light across the whole picture",
+    "A uniform texture over the finished image",
+    "Detailing every dark structure as carefully as the lit gesture"
+  ],
+  "test": "Can you read the action in the small lit patch while the surrounding marks remain almost abstract?",
+  "suitable": "An overheard argument, an uncertain return or a moment when a neglected place comes into sharp focus.",
+  "medium": "Painterly",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "Seen from above, a white egret touches a red paper boat in a streak of gold light beside a rusted quay."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "Rain glints on a woman’s face as she looks back towards a streetlamp. Broad slabs of yellow paint trace her raincoat."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A laughing drummer lifts a mallet below an iron footbridge. A golden tuba shines in the shadows behind him."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "From a pier a huge whale can be seen surfacing alongside a tiny fishing boat. Its lantern lights the whale’s chin."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two work-worn hands break a steaming loaf over a scarred grey surface. Flakes of golden crust tumble into the light."
+    }
+  }
+}

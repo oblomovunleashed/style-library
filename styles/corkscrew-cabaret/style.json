@@ -1,0 +1,89 @@
+{
+  "id": "corkscrew-cabaret",
+  "name": "Corkscrew Cabaret",
+  "version": "v001",
+  "family": "Expressionist 3D caricature in a crooked set",
+  "tagline": "A suspicious eyebrow tilts. The whole staircase seems to share the doubt.",
+  "tags": [
+    "Video Games",
+    "3D",
+    "expressionist",
+    "caricature",
+    "distorted",
+    "painted texture",
+    "comedy",
+    "theatrical",
+    "exaggerated",
+    "tilted",
+    "perspective",
+    "suspense",
+    "Character"
+  ],
+  "palette": [
+    {
+      "name": "Peacock",
+      "hex": "#225C55"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#C29242"
+    },
+    {
+      "name": "Aubergine",
+      "hex": "#352336"
+    },
+    {
+      "name": "Glaze",
+      "hex": "#922E31"
+    },
+    {
+      "name": "Patina",
+      "hex": "#74B6A1"
+    },
+    {
+      "name": "Lamp",
+      "hex": "#F1C885"
+    }
+  ],
+  "look": {
+    "line": "Sculpt an uneven taper into the profile, then catch the longest curve with a thin green rim. Cut a sharp brow against a soft swollen cheek.",
+    "shape": "Give one volume too much weight and pinch the next down to a spindle. Repeat a curl or a crooked angle in the set on a much larger scale.",
+    "colour": "Wash the lit planes with yellow ochre, the turned planes with jade and the hollows with plum. Save a hard red glint for a small piece of lacquer.",
+    "space": "Lean a wide view slightly off level. Let a close gesture push towards the lens, with a run of bowed edges winding back into the room."
+  },
+  "motion": {
+    "performance": "Start with a glance and tip the brow across it. Drop the leading hand as the chin tilts up. Let the elbows or a loose curl catch up last.",
+    "camera": "Ease close on a shallow arc. Keep just enough of a warped vertical in the frame to make the shift in attitude visible.",
+    "timing": "Wind the pose up slowly, snap the eyes to the new mark, then let the rest settle at three different speeds."
+  },
+  "avoid": [
+    "Perfectly balanced round features",
+    "Straight architecture unrelated to the pose",
+    "A uniform glossy finish over skin and aged surfaces"
+  ],
+  "test": "Can you see the same nervous curve in the pose and in a piece of the room?",
+  "suitable": "A dubious welcome, a comic double take or a place that seems to have opinions of its own.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret with a curled crest and arched brow eyes a red paper boat in a pool below a twisting staircase."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A dark-haired woman in a flying yellow coat looks back as she runs. A crooked lamp leans towards her above the wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer arches back over a huge striped drum. A horn player bends into a looping tuba as spectators lean from a curved balcony."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A vast curling whale smiles down at a tiny boat with a lantern on a bent mast. A full moon gleams beyond it."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Long tapering fingers pull a loaf with spiral scores apart above a sloping counter. Curls of steam echo the rolled end of a wooden pin."
+    }
+  }
+}

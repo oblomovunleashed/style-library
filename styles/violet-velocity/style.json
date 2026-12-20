@@ -1,0 +1,88 @@
+{
+  "id": "violet-velocity",
+  "name": "Violet Velocity",
+  "version": "v001",
+  "family": "Banked vector silhouettes and converging colour",
+  "tagline": "The horizon tips. A pair of bright lines pulls the whole scene around a bend.",
+  "tags": [
+    "Video Games",
+    "speed",
+    "vector",
+    "synthpop",
+    "hot pink",
+    "violet",
+    "dance",
+    "chase",
+    "geometric",
+    "music",
+    "perspective",
+    "Graphic impact"
+  ],
+  "palette": [
+    {
+      "hex": "#200635",
+      "name": "Mulberry"
+    },
+    {
+      "hex": "#4F106C",
+      "name": "Grape"
+    },
+    {
+      "hex": "#B10987",
+      "name": "Fuchsia"
+    },
+    {
+      "hex": "#FF178A",
+      "name": "Pop"
+    },
+    {
+      "hex": "#57EBF2",
+      "name": "Glacier"
+    },
+    {
+      "hex": "#DCFFF4",
+      "name": "Mint"
+    }
+  ],
+  "look": {
+    "line": "Use clean unbroken edges. Pull one short strip of colour just beyond the main outline on the trailing side. Save the softest falloff for the distance.",
+    "shape": "Stretch the leading gesture into a flying wedge. Bend long bands past it and narrow them to fine points. Repeat a few small diamonds along the same path.",
+    "colour": "Flood the field with plum. Burn a patch of pink at the turn and run one icy stripe beside it. Cut the moving shape out in pale mint or a single contrasting flat hue.",
+    "space": "Bank the ground around a vanishing point well off centre. Set both a near band and a distant line on course for that same point."
+  },
+  "motion": {
+    "performance": "Lead with a tilt, gather the long trailing parts into a narrow shape, then fling them out on the opposite side as the weight changes direction.",
+    "camera": "Stay close to the moving centre, roll into the bend with it and let the nearest band slide out of frame much faster than the horizon.",
+    "timing": "Use an even pulse. Begin the tilt just before an accent, meet the turn on it and leave one held shape between turns."
+  },
+  "avoid": [
+    "Adding black contour lines to every surface",
+    "Building the route from random decorative streaks",
+    "Using motion blur to hide the pose"
+  ],
+  "test": "With the small accents hidden, do the bright bands still predict where the body will turn?",
+  "suitable": "A breathless pursuit, a dance break or a headlong rush of confidence.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A mint-white egret reaches towards a folded red boat as cyan and pink ribbons converge on a tilted horizon."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman looks back at a bright streetlamp, her yellow coat blowing into pointed ribbons over a violet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "Pale marching figures round a pink curve as a raised mallet trails an arc above the drum."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A turquoise whale rises across pink streaks of water beside a tiny lantern boat under a white moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Pale hands pull apart a hot pink loaf as two curls of steam cross converging stripes."
+    }
+  }
+}

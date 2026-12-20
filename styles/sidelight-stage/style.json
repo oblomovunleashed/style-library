@@ -1,0 +1,88 @@
+{
+  "id": "sidelight-stage",
+  "name": "Sidelight Stage",
+  "version": "v001",
+  "family": "Theatrical silhouettes in cut light",
+  "tagline": "A dark upright hides half the gesture. One step into the light makes the whole relationship clear.",
+  "tags": [
+    "Video Games",
+    "stage",
+    "silhouette",
+    "negative space",
+    "theatre",
+    "spare",
+    "blue grey",
+    "stillness",
+    "geometry",
+    "tableau",
+    "angular",
+    "After dark"
+  ],
+  "palette": [
+    {
+      "hex": "#020506",
+      "name": "Wing"
+    },
+    {
+      "hex": "#10191F",
+      "name": "Blackboard"
+    },
+    {
+      "hex": "#243642",
+      "name": "Slate"
+    },
+    {
+      "hex": "#486271",
+      "name": "Smoke"
+    },
+    {
+      "hex": "#98AAB0",
+      "name": "Scrim"
+    },
+    {
+      "hex": "#D5A45F",
+      "name": "Ember"
+    }
+  ],
+  "look": {
+    "line": "Join slightly unequal straight cuts at visible corners. Carve out a narrow gap between overlapping forms. Allow one thread of line where the large planes would feel too severe.",
+    "shape": "Build a profile with one characteristic angle at the joint. Frame it between tall black uprights and a level base. Reduce the backdrop to one opening.",
+    "colour": "Stack near black, slate and a pale blue grey. Keep the profile flat with at most two additional planes of tone. Let a tiny warm glint interrupt the cool opening.",
+    "space": "Look straight across a shallow stage. Hold an expanse of black at the sides. Give the middle opening enough air to show a slight change in the space between forms."
+  },
+  "motion": {
+    "performance": "Keep the lower half planted. Move one joint out of shadow, hold it clear of the vertical edge, then bring the weight after it. Let a second shape answer with the smallest inclination.",
+    "camera": "Stay square to the opening. Ease closer only when the two outlines separate, letting the nearest posts pull apart at the edges.",
+    "timing": "Begin with a long held picture. Give the first movement a deliberate stop and wait an extra beat before the answer."
+  },
+  "avoid": [
+    "Modelling every plane with a gradient",
+    "Relying on facial detail to convey intent",
+    "Filling the black wings with scenery"
+  ],
+  "test": "Can the relationship change with a single angle and a little more air between the profiles?",
+  "suitable": "A tense interview, an empty building after hours or a conversation carried by silence.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An angular ivory egret leans towards a red paper boat in a blue opening between black uprights."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in an ochre coat strides across a wet street, looking back towards a yellow lamp beneath sagging wires."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A black silhouette of a bass drummer leads brass players beneath suspended gold lanterns between slender posts."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A long dark whale surfaces behind slender posts as a small fishing boat crosses an angular reflection of the moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two black angular hands break a warm amber loaf, with smoke-blue steam rising through a gap between dark uprights."
+    }
+  }
+}

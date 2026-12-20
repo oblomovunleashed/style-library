@@ -1,0 +1,88 @@
+{
+  "id": "spore-pocket",
+  "name": "Spore Pocket",
+  "version": "v001",
+  "family": "Low-bit sprites in pockets of light",
+  "tagline": "In a chamber of black, one bright square is enough to start a chain of little movements.",
+  "tags": [
+    "Video Games",
+    "pixel art",
+    "terrarium",
+    "side view",
+    "dark",
+    "phosphor",
+    "miniature",
+    "glowing",
+    "underground",
+    "quiet",
+    "indigo",
+    "Pixels"
+  ],
+  "palette": [
+    {
+      "hex": "#030410",
+      "name": "Ink"
+    },
+    {
+      "hex": "#141B46",
+      "name": "Deep tile"
+    },
+    {
+      "hex": "#00505A",
+      "name": "Pool"
+    },
+    {
+      "hex": "#35D4CE",
+      "name": "Moss"
+    },
+    {
+      "hex": "#EA79A4",
+      "name": "Spore"
+    },
+    {
+      "hex": "#DFE8F9",
+      "name": "Dew"
+    }
+  ],
+  "look": {
+    "line": "Commit to a coarse square grid. Step even the smallest curve. Add one little fringe of light to a few bright pixels, leaving the neighbouring steps sharp.",
+    "shape": "Put the activity in a compact, easily counted cluster. Build heavy blind ledges at the sides. Break the undersides with thin threads of uneven length.",
+    "colour": "Fill most of the view with blue black. Let a low turquoise glow pick up a rim of indigo. Scatter coral pinpricks at the edges and reserve a pale patch for the moving shape.",
+    "space": "See straight into a shallow recess. Keep the centre almost bare and echo only a few of the brightest marks on the lower plane."
+  },
+  "motion": {
+    "performance": "Fold a bright tip into the body, spring it straight out and leave it hanging. As it draws back, send a small shiver along the nearest fringe.",
+    "camera": "Hold the whole recess still in profile. Let the moving shape cross an empty area before following it into the next pocket.",
+    "timing": "Wait long enough to spot one blinking square. Make the extension fast, hold the peak, then draw back in three smaller steps."
+  },
+  "avoid": [
+    "Blurring the grid across a whole object",
+    "Filling the dark centre with texture",
+    "Making every pinprick blink together"
+  ],
+  "test": "Can a single moving square turn the eye from the middle to an edge without a camera move?",
+  "suitable": "Finding a hidden mechanism, a small creature testing its reach or a secret signal in the dark.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A blocky white egret bends towards a red paper boat in a pool of teal light under hanging cave moss."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A small woman in a yellow coat runs through a dark cave street, glancing back at the warm lamp reflected in puddles."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A tiny pixel band marches under suspended lamps, with a bright round drum and a gold horn framed by violet cave walls."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A lavender outline traces a whale under a moonlit opening, dwarfing a fishing boat with a warm lamp."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Purple hands pull a glowing loaf apart beneath luminous cave moss as dark wisps of steam rise."
+    }
+  }
+}

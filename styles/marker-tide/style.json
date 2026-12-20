@@ -1,0 +1,90 @@
+{
+  "id": "marker-tide",
+  "name": "Marker Tide",
+  "version": "v001",
+  "family": "Felt-tip outlines and unfinished colour",
+  "tagline": "The lines know where everything belongs. A broad stroke of colour cheerfully overshoots them.",
+  "tags": [
+    "Video Games",
+    "felt tip",
+    "colouring book",
+    "doodle",
+    "flat",
+    "marker",
+    "naive",
+    "ink",
+    "fill",
+    "playful",
+    "halftone",
+    "unpainted",
+    "comic",
+    "Character"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "hex": "#171832"
+    },
+    {
+      "name": "Paper",
+      "hex": "#FFF9EE"
+    },
+    {
+      "name": "Lagoon",
+      "hex": "#26B8AF"
+    },
+    {
+      "name": "Apricot",
+      "hex": "#FFA45B"
+    },
+    {
+      "name": "Tomato",
+      "hex": "#F25C49"
+    },
+    {
+      "name": "Sunny",
+      "hex": "#FFD221"
+    }
+  ],
+  "look": {
+    "line": "Use one dark, blunt nib. Close the big shapes with a slightly wandering line. Repeat its weight for the smallest dots and dashes. Give the open areas a few simple loops.",
+    "shape": "Round the corners of everything. Let one or two wobbly shapes lean against a much larger one. Make the expression legible with two dots and the smallest change of angle.",
+    "colour": "Leave about half the page untouched. Fill a few enclosed shapes with peach, coral and sunflower. Drag one broad teal patch back and forth underneath, leaving little gaps and a few blots outside its intended edge.",
+    "space": "Tip the ground up towards the viewer. Keep every outline the same weight however far away it sits. Mark the outer limit with a small area of regular dots."
+  },
+  "motion": {
+    "performance": "Set one squat shape bobbing on tiny steps. Sweep a blunt patch of colour ahead of it. Keep the surrounding line drawing legible as the colour passes through and settles.",
+    "camera": "View the whole drawing straight on. Let the moving stroke reveal the route. Wait until it almost reaches the edge before sliding the entire drawing sideways.",
+    "timing": "Lay the first strip slowly, then double back in two quicker sweeps. Leave a small untouched gap and let the last dab arrive late."
+  },
+  "avoid": [
+    "Shaded volumes or soft cast shadows",
+    "Flooding every enclosed shape with colour",
+    "A stroke too clean to reveal its direction"
+  ],
+  "test": "If the colour stops halfway across, does the complete drawing still read and can you tell which way the stroke is going?",
+  "suitable": "An invitation to join in, a comic discovery or a world gradually waking up.",
+  "medium": "Graphic",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret lowers its yellow bill towards a red paper boat. A few broad teal marker strokes make a pool."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat turns towards a lamp on a teal street. Short dark dashes stand for rain."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A red-capped drummer leads a band past clapping onlookers. A teal scribble marks the path beneath their feet."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A smiling white whale surfaces under a yellow moon. Teal strokes colour the sea beneath a little lantern boat."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands with coral cuffs break a partly coloured yellow loaf above a patch of teal. Three dark lines curl upwards."
+    }
+  }
+}

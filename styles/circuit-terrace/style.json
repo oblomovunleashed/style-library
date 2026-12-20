@@ -1,0 +1,89 @@
+{
+  "id": "circuit-terrace",
+  "name": "Circuit Terrace",
+  "version": "v001",
+  "family": "Practical miniature architecture and wire mechanisms",
+  "tagline": "Follow a cable up the wall until a room the size of a matchbox lights up.",
+  "tags": [
+    "Video Games",
+    "physical model",
+    "macro",
+    "card",
+    "lighting",
+    "miniature",
+    "wire",
+    "ladder",
+    "puzzle",
+    "warm",
+    "focus",
+    "mechanical",
+    "Model worlds"
+  ],
+  "palette": [
+    {
+      "name": "Plaster",
+      "hex": "#F2D6AF"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#EAA03A"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#B55241"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#38958B"
+    },
+    {
+      "name": "Wire",
+      "hex": "#2E2928"
+    },
+    {
+      "name": "Tungsten",
+      "hex": "#FFD76E"
+    }
+  ],
+  "look": {
+    "line": "Show the thickness of the mountboard at a cut. Put a much finer painted metal rail in front and let its cast shadow describe the gap.",
+    "shape": "Stack plain boxes at different depths. Bridge them with rungs, shafts or narrow ledges. Keep the moving pieces thin and simply painted so their gestures read against the model.",
+    "colour": "Start with cream and sun-baked ochre. Use a little oxidised turquoise for the workings and a warmer point of filament light to signal a change.",
+    "space": "Look up past one dark cable. Keep the working ledge in tight focus and let the construction soften both above and below it."
+  },
+  "motion": {
+    "performance": "Have a flat figure feel for each step. An action can travel from one small crank through a visible wire to a different part of the structure.",
+    "camera": "Hold the model steady for the climb. Follow the connection with a slow tilt and a small change of focus when the destination matters.",
+    "timing": "Space the steps evenly, let the mechanism take up its slack and switch the light in a single beat."
+  },
+  "avoid": [
+    "Uniform focus from the closest cable to the skyline",
+    "Identical rounded plastic surfaces on every object",
+    "Decorative machinery that hides the way through"
+  ],
+  "test": "Can you trace a path across the ledges and guess which part will move next?",
+  "suitable": "A small puzzle in a tall place, a repair with far-reaching consequences or a patient ascent.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "An egret cut from white card bends on wire legs towards a folded red boat. Amber bulbs shine below model balconies and a red wheel."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A little cutout woman in yellow looks back towards a glowing bulb as she runs across a wet model walkway."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A flat drummer raises a mallet in front of glowing miniature buildings. A horn player follows beneath a red wheel."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A huge blue whale surfaces beside a tiny lantern boat in a model harbour with cables, ladders and a full moon."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two jointed cardboard hands pull apart a steaming loaf on a miniature counter. A wheel and glowing windows rise behind them."
+    }
+  }
+}

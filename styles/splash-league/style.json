@@ -1,0 +1,89 @@
+{
+  "id": "splash-league",
+  "name": "Splash League",
+  "version": "v001",
+  "family": "Kinetic 3D sport with viscous colour trails",
+  "tagline": "A bright stripe races across cold metal. The last few drops hang in the air.",
+  "tags": [
+    "Video Games",
+    "sport",
+    "kinetic",
+    "glossy",
+    "3D",
+    "fluid",
+    "pigment",
+    "street",
+    "motion trail",
+    "urban",
+    "industrial",
+    "graphic",
+    "Graphic impact"
+  ],
+  "palette": [
+    {
+      "name": "Lime",
+      "hex": "#BBF42B"
+    },
+    {
+      "name": "Slate",
+      "hex": "#66798D"
+    },
+    {
+      "name": "Rubber",
+      "hex": "#192542"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#EBF1FC"
+    },
+    {
+      "name": "Cobalt",
+      "hex": "#3544BD"
+    },
+    {
+      "name": "Punch",
+      "hex": "#F85842"
+    }
+  ],
+  "look": {
+    "line": "Cut an unmistakable silhouette against the ground. Break the wet edge into large rounded tongues and much smaller droplets, each with a little white glint.",
+    "shape": "Build the set from broad plates, mesh and rails. Make the moving parts chunky with an emphatic foot or sleeve. Sweep the brightest shape through the hard grid on a curve.",
+    "colour": "Keep most of the structure in slate, cool white and rubber blue. Pour one near-fluorescent hue across it and allow one contrasting warm accent.",
+    "space": "Push the nearest part towards a wide lens. Position the next landing surface just beyond it and let the fluorescent trail reveal the gap."
+  },
+  "motion": {
+    "performance": "Plant low and drive across the frame. The thickest mass follows the point of contact. Break the distant tip into beads and leave a continuous strip under the movement.",
+    "camera": "Track just off the shoulder, then tilt towards the ground to reveal the change the move has made. Hold the next destination in view.",
+    "timing": "Keep the approach short. Stretch out the moment the liquid leaves the surface, then let the beads arrive in quick succession."
+  },
+  "avoid": [
+    "Equally bright surfaces everywhere",
+    "Dry brush marks around the wet edge",
+    "Motion blur that erases the glints"
+  ],
+  "test": "Could someone point to the last contact and predict the next landing from the wet trail?",
+  "suitable": "Street sports, a chase with visible consequences or a musical burst that travels through a crowd.",
+  "medium": "Digital",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white egret stretches towards a red paper boat in a blue skate park channel. Neon green paint kicks up behind its foot."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a yellow raincoat and chunky trainers looks back mid-stride. A bright green arc of paint trails from her hand towards the wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A drummer in blue and black strides ahead of a brass band. Lime paint flies from the drum as spectators watch behind a fence."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A blue whale breaches through a crest of fluorescent green spray under a full moon. A fishing boat carries a single lamp beside the quay."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Hands in black fingerless gloves pull a steaming loaf apart beneath an arc of neon green paint."
+    }
+  }
+}

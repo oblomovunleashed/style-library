@@ -1,0 +1,89 @@
+{
+  "id": "graphite-valves",
+  "name": "Graphite Valves",
+  "version": "v001",
+  "family": "Mechanical pencil drawing with stained washes",
+  "tagline": "A tiny hinge clicks in the stillness of a room drawn down to its last dent.",
+  "tags": [
+    "Video Games",
+    "pencil",
+    "graphite",
+    "watercolour",
+    "mechanical",
+    "rust",
+    "crosshatching",
+    "quiet",
+    "puzzle",
+    "industrial",
+    "wobbly line",
+    "patina",
+    "Linework"
+  ],
+  "palette": [
+    {
+      "name": "Soot",
+      "hex": "#23251F"
+    },
+    {
+      "name": "Tarnish",
+      "hex": "#676A57"
+    },
+    {
+      "name": "Oxide",
+      "hex": "#925537"
+    },
+    {
+      "name": "Chalk",
+      "hex": "#DADDC8"
+    },
+    {
+      "name": "Verdigris",
+      "hex": "#6F968C"
+    },
+    {
+      "name": "Amber",
+      "hex": "#D99852"
+    }
+  ],
+  "look": {
+    "line": "Search for each edge with two or three fine graphite strokes. Loop a wire at the corner and darken only the screw head or the contact point.",
+    "shape": "Join lopsided metal shells with skinny hinges and rods. Allow one unreasonably small bearing to support a large, tired shape.",
+    "colour": "Drag a thin rust wash across rubbed grey board. Let green corrosion bloom in patches. Pick out a single working surface with chalky white or a dull ember.",
+    "space": "Draw a nearly frontal section. Keep the machinery around the outside of a quieter working area. Vary the density of hatching to push the far wall back."
+  },
+  "motion": {
+    "performance": "Shift one joint through its arc before the next rod can move. Leave a small loose part to travel on after the heavier assembly has stopped.",
+    "camera": "Hold a broad fixed view while the viewer discovers the connection. Move closer only when the change is too small to see.",
+    "timing": "Separate a cautious effort from a quick release, followed by two or three lighter taps with growing gaps."
+  },
+  "avoid": [
+    "Perfect drafting curves and equal line weight",
+    "Polished ornamental gears covering every surface",
+    "Constant camera drift over tiny moving parts"
+  ],
+  "test": "Can the eye pick out the single loose piece in a room full of scratches?",
+  "suitable": "A wordless repair, an unlikely mechanical friendship or a puzzle hidden in plain sight.",
+  "medium": "Handmade",
+  "studies": {
+    "egret": {
+      "file": "egret.jpg",
+      "alt": "A white mechanical egret bends its jointed neck to a red paper boat beside a rusted pipe, valve and ladder."
+    },
+    "traveller": {
+      "file": "traveller.jpg",
+      "alt": "A woman in a mustard coat looks back towards a glowing lamp in the rain. A large boiler and thin railings line the wet street."
+    },
+    "parade": {
+      "file": "parade.jpg",
+      "alt": "A jointed metal drummer lifts a mallet high. A walking brass horn follows below a thin curling stair rail and lamp."
+    },
+    "whale": {
+      "file": "whale.jpg",
+      "alt": "A vast whale of riveted metal plates sends steam through a pipe above a tiny lantern boat and a moonlit sea."
+    },
+    "bread": {
+      "file": "bread.jpg",
+      "alt": "Two hands made from hinged brass plates part a crusty golden loaf beneath a small light in a stained workshop."
+    }
+  }
+}
