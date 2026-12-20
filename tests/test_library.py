@@ -1,6 +1,7 @@
 """Exercise the CLI from outside the repository root using the shipped cards."""
 
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -53,6 +54,27 @@ class LibraryTests(unittest.TestCase):
         pixels = json.loads(self.cli("list", "--chapter", "Pixels", "--json"))
         self.assertIn("lantern-depth", {r["id"] for r in pixels})
         self.assertTrue(all(r["browse"]["chapter"] == "Pixels" for r in pixels))
+
+    def test_family_index(self):
+        labels = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        catalogue = (ROOT / "CATALOG.md").read_text(encoding="utf-8")
+        home = (ROOT / "README.md").read_text(encoding="utf-8")
+        covers = re.findall(r'data-look="([^"]+)" data-cover="([\w-]+)".*?<small>(\d+)</small>', html)
+        families = {name for card in labels.values() for name in card["looks"]}
+        self.assertTrue(families)
+        self.assertEqual(len(covers), len(families))
+        self.assertEqual({name for name, _, _ in covers}, families)
+        for name, cover, count in covers:
+            with self.subTest(family=name):
+                matches = {k for k, card in labels.items() if name in card["looks"]}
+                primary = {k for k in matches if labels[k]["looks"][0] == name}
+                self.assertIn(cover, matches)
+                self.assertEqual(int(count), len(matches))
+                if primary:
+                    section = catalogue.split("## " + name + "\n", 1)[1].split("\n## ", 1)[0]
+                    self.assertEqual(set(re.findall(r"styles/([\w-]+)/README\.md", section)), primary)
+                    self.assertIn("CATALOG.md#" + name.lower().replace(" ", "-"), home)
 
     def test_search(self):
         matches = self.cli("list", "Ink", "MONOCHROME")

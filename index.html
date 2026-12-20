@@ -30,17 +30,39 @@
       <div class="toolbar">
         <div id="scenes" role="group" aria-label="Study"></div>
         <div class="filters">
-          <button type="button" id="games" aria-pressed="false" hidden>Video Games</button>
-
-          <select id="sort" aria-label="Order"><option value="curated">Curated</option><option value="az">A to Z</option></select>
+          <select id="sort" aria-label="Order"><option value="family">By style family</option><option value="az">A to Z</option></select>
+          <button id="refine" aria-expanded="false" aria-controls="facets">Filters <span aria-hidden="true">+</span></button>
         </div>
       </div>
-      <div class="facets" role="group" aria-label="Refine styles">
-        <select id="collection" aria-label="Collection"><option value="">All collections</option></select>
-        <select id="chapter" aria-label="Chapter" hidden><option value="">All chapters</option></select>
-        <select id="looks" aria-label="Look"><option value="">Any look</option></select>
+      <div class="facets" id="facets" role="group" aria-label="Refine styles" hidden>
         <select id="movement" aria-label="Movement"><option value="">Any movement</option></select>
         <select id="colours" aria-label="Colour" title="Hue in the six suggested swatches"><option value="">Any colour</option></select>
+        <select id="collection" aria-label="Theme"><option value="">Any theme</option></select>
+        <select id="chapter" aria-label="Chapter" hidden><option value="">All chapters</option></select>
+      </div>
+      <details id="index" open>
+        <summary>Style families <span>Counts include styles that belong to two families.</span></summary>
+        <div id="families" role="group" aria-label="Style families">
+          <!-- family covers -->
+          <button data-look="Paint and wash" data-cover="ink-and-air"><img src="styles/ink-and-air/thumbs/egret.jpg" alt=""><span>Paint &amp; wash <small>39</small></span></button>
+          <button data-look="Ink and pencil" data-cover="black-and-bone"><img src="styles/black-and-bone/thumbs/egret.jpg" alt=""><span>Ink &amp; pencil <small>45</small></span></button>
+          <button data-look="Cel and cartoon" data-cover="pepper-pop"><img src="styles/pepper-pop/thumbs/egret.jpg" alt=""><span>Cel &amp; cartoon <small>31</small></span></button>
+          <button data-look="Graphic shapes" data-cover="jazz-angles"><img src="styles/jazz-angles/thumbs/egret.jpg" alt=""><span>Graphic shapes <small>46</small></span></button>
+          <button data-look="Print and pattern" data-cover="illuminated-folklore"><img src="styles/illuminated-folklore/thumbs/egret.jpg" alt=""><span>Print &amp; pattern <small>27</small></span></button>
+          <button data-look="Paper and collage" data-cover="paper-spring"><img src="styles/paper-spring/thumbs/egret.jpg" alt=""><span>Paper &amp; collage <small>18</small></span></button>
+          <button data-look="Models and craft" data-cover="patchwork-pulleys"><img src="styles/patchwork-pulleys/thumbs/egret.jpg" alt=""><span>Models &amp; craft <small>50</small></span></button>
+          <button data-look="Sculpted 3D" data-cover="pocket-chorus"><img src="styles/pocket-chorus/thumbs/egret.jpg" alt=""><span>Sculpted 3D <small>43</small></span></button>
+          <button data-look="Pixels and voxels" data-cover="tile-canopy"><img src="styles/tile-canopy/thumbs/egret.jpg" alt=""><span>Pixels &amp; voxels <small>12</small></span></button>
+          <button data-look="Light and shadow" data-cover="shutterwell"><img src="styles/shutterwell/thumbs/egret.jpg" alt=""><span>Light &amp; shadow <small>54</small></span></button>
+          <button data-look="Live action" data-cover="salt-distance"><img src="styles/salt-distance/thumbs/egret.jpg" alt=""><span>Live action <small>49</small></span></button>
+          <button data-look="Optical effects" data-cover="quicksilver"><img src="styles/quicksilver/thumbs/egret.jpg" alt=""><span>Optical effects <small>19</small></span></button>
+          <!-- end family covers -->
+        </div>
+      </details>
+      <div class="familyBar" hidden>
+        <button id="back" class="link">← All families</button>
+        <h2 id="familyTitle"></h2>
+        <span id="familyCount"></span>
       </div>
       <div class="results" hidden><span id="results"></span><button id="clear" class="link">Clear filters</button></div>
       <div id="grid" aria-label="Styles"></div>

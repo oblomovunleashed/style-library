@@ -4,9 +4,57 @@ import argparse
 import json
 import re
 from collections import defaultdict
+from html import escape
 
 root = Path(__file__).resolve().parents[1]
 scenes = ("egret", "traveller", "parade", "whale", "bread")
+family_covers = {
+    "Paint and wash": "ink-and-air",
+    "Ink and pencil": "black-and-bone",
+    "Cel and cartoon": "pepper-pop",
+    "Graphic shapes": "jazz-angles",
+    "Print and pattern": "illuminated-folklore",
+    "Paper and collage": "paper-spring",
+    "Models and craft": "patchwork-pulleys",
+    "Sculpted 3D": "pocket-chorus",
+    "Pixels and voxels": "tile-canopy",
+    "Light and shadow": "shutterwell",
+    "Live action": "salt-distance",
+    "Optical effects": "quicksilver",
+}
+
+
+def looks(card):
+    return card["browse"]["looks"] or [card["medium"]]
+
+
+def families(names):
+    return [name for name in family_covers if name in names] + sorted(set(names) - family_covers.keys())
+
+
+def link(name):
+    return name.lower().replace(" ", "-")
+
+
+def covers(cards):
+    """The catalogue lists each direction once. A gallery filter matches either family."""
+    buttons, tiles = [], []
+    for name in families({label for c in cards for label in looks(c)}):
+        matching = [c for c in cards if name in looks(c)]
+        primary = [c for c in matching if name == looks(c)[0]]
+        cover = next((c for c in matching if c["id"] == family_covers.get(name)), (primary or matching)[0])
+        image = f'styles/{cover["id"]}/thumbs/egret.jpg'
+        title = name.replace(" and ", " & ")
+        buttons.append(f'          <button data-look="{escape(name)}" data-cover="{cover["id"]}">'
+                       f'<img src="{image}" alt=""><span>{escape(title)} <small>{len(matching)}</small></span></button>')
+        if primary:
+            target = "CATALOG.md#" + link(name)
+            tiles.append((f"[{title} ({len(primary)})]({target})", f'[![{cover["name"]}]({image})]({target})'))
+    blocks = []
+    for start in range(0, len(tiles), 4):
+        row = tiles[start:start + 4]
+        blocks.extend(table(*zip(*row)) + [""])
+    return "\n".join(buttons), "\n".join(blocks)
 
 
 def read(path):
@@ -62,7 +110,7 @@ def catalogue(cards, games=False):
     groups = defaultdict(list)
     for c in cards:
         labels = c["browse"]
-        family = (labels["looks"] or [c["medium"]])[0]
+        family = looks(c)[0]
         groups[(labels["chapter"] if games else "") or family].append(c)
     title = "Video Games" if games else "Style Library"
     lines = ["# " + title, "", f"{len(cards)} directions · {len(cards) * len(scenes):,} original studies",
@@ -71,13 +119,10 @@ def catalogue(cards, games=False):
         lines += ["[All styles](CATALOG.md) · [Home](README.md)", "",
                   "Browse by chapter or open the offline gallery to combine a look, a movement and a palette colour. Try the parade for rhythm, the whale for distance and the bread for texture.", ""]
     else:
-        lines += ["Each style appears under its primary look. The offline gallery also finds secondary looks and lets you filter by collection, movement and colour.", ""]
-        count = sum("Video Games" in c["tags"] for c in cards)
-        if count:
-            lines += [f"**[Video Games ({count})](GAMES.md)**", ""]
-    link = lambda name: name.lower().replace(" ", "-")
-    lines += [" · ".join(f"[{name} ({len(groups[name])})](#{link(name)})" for name in sorted(groups)), ""]
-    for name in sorted(groups):
+        lines += ["Each style appears once in its primary family. The offline gallery includes secondary matches and optional filters for movement, colour and theme.", ""]
+    order = sorted(groups) if games else families(groups)
+    lines += [" · ".join(f"[{name} ({len(groups[name])})](#{link(name)})" for name in order), ""]
+    for name in order:
         lines += [f"## {name}", ""]
         items = groups[name]
         for start in range(0, len(items), 3):
@@ -93,6 +138,8 @@ def catalogue(cards, games=False):
                 pics.append(" ")
             lines += table(headings, pics) + [""]
         lines += [f"[Back to the top](#{link(title)})", ""]
+    if not games and any("Video Games" in c["tags"] for c in cards):
+        lines += ["For a themed selection, browse [Video Games by chapter](GAMES.md)."]
     return "\n".join(lines)
 
 
@@ -117,12 +164,14 @@ def main():
     # Keep the landing pages in step with the catalogue, even before JS runs.
     count = str(len(cards))
     front = (root / "README.md").read_text(encoding="utf-8")
-    front = re.sub(r"　·　\[Video Games \([0-9,]+\)\]\(GAMES.md\)", "", front)
-    if games:
-        front = front.replace("](CATALOG.md)　", f"](CATALOG.md)　·　[Video Games ({len(games)})](GAMES.md)　", 1)
+    buttons, tiles = covers(cards)
+    front = re.sub(r"<!-- family covers -->.*?<!-- end family covers -->",
+                   lambda _: "<!-- family covers -->\n" + tiles + "<!-- end family covers -->", front, flags=re.S)
     front = re.sub(r"Browse all [0-9,]+ styles", f"Browse all {count} styles", front)
     outputs["README.md"] = re.sub(r"[0-9,]+ art directions", f"{count} art directions", front)
     page = (root / "index.html").read_text(encoding="utf-8")
+    page = re.sub(r"<!-- family covers -->.*?<!-- end family covers -->",
+                  lambda _: "<!-- family covers -->\n" + buttons + "\n          <!-- end family covers -->", page, flags=re.S)
     page = re.sub(r'(?<=id="ways">)[0-9,]+', count, page)
     outputs["index.html"] = re.sub(r'(?<=id="size">)[0-9,]+', f"{len(cards) * len(scenes):,}", page)
     for name, body in outputs.items():

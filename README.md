@@ -1,13 +1,24 @@
 # Style Library
 
-**[Browse all 250 styles](CATALOG.md)　·　[Video Games (50)](GAMES.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
+**[Browse all 250 styles](CATALOG.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
 
-A white egret bends towards a red paper boat. What happens to the same brushstroke when the bird becomes a whale?
+## Style families
 
-| [Black and Bone](styles/black-and-bone/README.md) | [Painted Double](styles/painted-double/README.md) | [Pocket Lane](styles/pocket-lane/README.md) | [Enamel Stride](styles/enamel-stride/README.md) |
+Follow the same egret and red paper boat across the families. Select an image to browse the styles in that family. Each direction counts once under its primary look.
+
+<!-- family covers -->
+| [Paint & wash (21)](CATALOG.md#paint-and-wash) | [Ink & pencil (26)](CATALOG.md#ink-and-pencil) | [Cel & cartoon (22)](CATALOG.md#cel-and-cartoon) | [Graphic shapes (15)](CATALOG.md#graphic-shapes) |
 | --- | --- | --- | --- |
-| [![An egret cut from white ink](styles/black-and-bone/thumbs/egret.jpg)](styles/black-and-bone/README.md) | [![A patterned bird in photographed reeds](styles/painted-double/thumbs/egret.jpg)](styles/painted-double/README.md) | [![An egret on a miniature wooden pier](styles/pocket-lane/thumbs/egret.jpg)](styles/pocket-lane/README.md) | [![A spotted wing against orange](styles/enamel-stride/thumbs/egret.jpg)](styles/enamel-stride/README.md) |
-| [![A bone-white whale in a black sea](styles/black-and-bone/thumbs/whale.jpg)](styles/black-and-bone/README.md) | [![A blue patterned whale beside a fishing boat](styles/painted-double/thumbs/whale.jpg)](styles/painted-double/README.md) | [![A tiny lantern illuminates the whale](styles/pocket-lane/thumbs/whale.jpg)](styles/pocket-lane/README.md) | [![A spotted whale on an orange sea](styles/enamel-stride/thumbs/whale.jpg)](styles/enamel-stride/README.md) |
+| [![Ink & Air](styles/ink-and-air/thumbs/egret.jpg)](CATALOG.md#paint-and-wash) | [![Black and Bone](styles/black-and-bone/thumbs/egret.jpg)](CATALOG.md#ink-and-pencil) | [![Pepper Pop](styles/pepper-pop/thumbs/egret.jpg)](CATALOG.md#cel-and-cartoon) | [![Jazz Angles](styles/jazz-angles/thumbs/egret.jpg)](CATALOG.md#graphic-shapes) |
+
+| [Print & pattern (13)](CATALOG.md#print-and-pattern) | [Paper & collage (14)](CATALOG.md#paper-and-collage) | [Models & craft (36)](CATALOG.md#models-and-craft) | [Sculpted 3D (31)](CATALOG.md#sculpted-3d) |
+| --- | --- | --- | --- |
+| [![Illuminated Folklore](styles/illuminated-folklore/thumbs/egret.jpg)](CATALOG.md#print-and-pattern) | [![Paper Spring](styles/paper-spring/thumbs/egret.jpg)](CATALOG.md#paper-and-collage) | [![Patchwork Pulleys](styles/patchwork-pulleys/thumbs/egret.jpg)](CATALOG.md#models-and-craft) | [![Pocket Chorus](styles/pocket-chorus/thumbs/egret.jpg)](CATALOG.md#sculpted-3d) |
+
+| [Pixels & voxels (10)](CATALOG.md#pixels-and-voxels) | [Light & shadow (12)](CATALOG.md#light-and-shadow) | [Live action (38)](CATALOG.md#live-action) | [Optical effects (12)](CATALOG.md#optical-effects) |
+| --- | --- | --- | --- |
+| [![Tile Canopy](styles/tile-canopy/thumbs/egret.jpg)](CATALOG.md#pixels-and-voxels) | [![Shutterwell](styles/shutterwell/thumbs/egret.jpg)](CATALOG.md#light-and-shadow) | [![Salt Distance](styles/salt-distance/thumbs/egret.jpg)](CATALOG.md#live-action) | [![Quicksilver](styles/quicksilver/thumbs/egret.jpg)](CATALOG.md#optical-effects) |
+<!-- end family covers -->
 
 Five scenes recur across **250 art directions**. Start with the Egret for silhouette, the Traveller for expression, the Parade for crowds, the Whale for scale or Bread for a close study of touch. Each direction includes five original images, six colours, notes on drawing and movement, and a way to check the result.
 
@@ -17,7 +28,9 @@ Five scenes recur across **250 art directions**. Start with the Egret for silhou
 
 **On your computer**, choose **Code → Download ZIP** on the repository home page and unzip it, or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
 
-**To find a look**, try a collection first. Then combine a drawing treatment with a movement and a palette colour. For example, choose Video Games, then Pixels & voxels. Switch between Whale and Bread to see how the same marks describe scale and texture.
+**To find a look**, choose a family such as **Ink & pencil**. Switch between Whale and Bread to see how the same marks describe scale and texture. The offline gallery includes secondary matches, so a style that combines ink and paint can appear in both families.
+
+Choose **Filters** to narrow the results by movement, colour or theme. Choose **All families** to change the look while keeping those filters.
 
 ## Take it into a project
 
@@ -34,7 +47,7 @@ Each folder is self-contained. The [JSON card](styles/black-and-bone/style.json)
 With Python 3.9 or later, run these from the repository root. No packages or keys are required.
 
 ```sh
-python3 library.py list ink
+python3 library.py list --look ink --movement flow
 python3 library.py list miniature --json
 python3 library.py show black-and-bone@v002
 python3 library.py brief painted-double@v001 --motion wax-interval@v001

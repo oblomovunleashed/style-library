@@ -28,10 +28,13 @@
   const path = c => "styles/" + c.id + "/";
   const studyNames = Object.keys(catalogue[0].studies);
   const byID = new Map(catalogue.map(c => [c.id, c]));
-  const media = [...new Set(catalogue.map(c => c.medium))].sort();
-  const games = new Set(catalogue.filter(c => c.tags.includes("Video Games")));
-  $("games").hidden = games.size === 0;
-  let gamesOnly = false;
+  const covers = Array.from($("families").querySelectorAll("button"));
+  const families = covers.map(b => b.dataset.look);
+  const looks = c => c.browse.looks.length ? c.browse.looks : [c.medium];
+  const primary = c => looks(c)[0];
+  const displayName = name => name.replaceAll(" and ", " & ");
+  const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  let family = "";
   const panel = $("panel");
   let scene = "egret", selected = [], matches = [], active, timer;
 
@@ -43,17 +46,8 @@
     return img;
   }
 
-  // The opening spread shows the range. Interleave media through the rest.
-  const opening = [
-    "black-and-bone", "painted-double", "pocket-lane", "salt-distance",
-    "enamel-stride", "ink-and-air", "living-plaster", "seed-theatre",
-    "spring-loaded", "turn-of-the-nib", "rice-lattice", "honey-table"
-  ];
-  const arranged = opening.map(id => byID.get(id)).filter(Boolean);
-  const groups = media.map(m => catalogue.filter(c => c.medium === m && !arranged.includes(c)));
-  while (groups.some(group => group.length)) {
-    for (const group of groups) if (group.length) arranged.push(group.shift());
-  }
+  // Give every direction one home in the full grid, and match either family when filtering.
+  const arranged = families.flatMap(name => catalogue.filter(c => primary(c) === name));
   const words = s => s.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
     .replaceAll("colour", "color").split(/[^\p{N}\p{L}]+/u).filter(Boolean);
   const index = new Map(catalogue.map(c => [c, words([
@@ -81,13 +75,13 @@
     return card;
   }
 
-  const categories = ["collection","chapter","looks","movement","colours"];
+  const categories = ["movement", "colours", "collection", "chapter"];
   const reset = () => {
     $("query").value = "";
     for (const k of categories) $(k).value = "";
   };
   const labels = {
-    collection:"All collections",chapter:"All chapters",looks:"Any look",
+    collection:"Any theme",chapter:"All chapters",
     movement:"Any movement",colours:"Any colour"
   };
   const has = (c,k,v) => !v || (Array.isArray(c.browse[k]) ? c.browse[k].includes(v) : c.browse[k] === v);
@@ -96,20 +90,75 @@
   for (const key of categories) {
     for (const val of values[key]) $(key).add(new Option(val,val));
     $(key).onchange = () => {
-      if (key === "collection") {
-        $("chapter").value = "";
-        gamesOnly = $(key).value === "Video Games";
-        updateHash(gamesOnly ? "games/" + scene : "");
-      }
+      if (key === "collection") $("chapter").value = "";
       refresh();
     };
   }
-  function refresh() {
+  function refine(open) {
+    $("facets").hidden = !open;
+    $("refine").setAttribute("aria-expanded", open);
+    $("refine").querySelector("span").textContent = open ? "−" : "+";
+  }
+  $("refine").onclick = () => refine($("facets").hidden);
+  for (const b of covers) {
+    b.onclick = () => {
+      family = b.dataset.look;
+      refresh();
+      $("back").focus();
+    };
+  }
+  $("back").onclick = () => {
+    const previous = covers[families.indexOf(family)];
+    family = "";
+    $("index").open = true;
+    refresh();
+    if (previous.disabled) $("index").querySelector("summary").focus();
+    else previous.focus();
+  };
+  function renderFamilies(pool) {
+    $("index").hidden = !!family;
+    $("familyTitle").parentElement.hidden = !family;
+    $("familyTitle").textContent = displayName(family);
+    $("sort").options[0].textContent = family ? "Primary first" : "By style family";
+    if (family) return;
+    for (const b of covers) {
+      const items = pool.filter(c => looks(c).includes(b.dataset.look));
+      const preferred = byID.get(b.dataset.cover);
+      const cover = items.includes(preferred) ? preferred : items[0] || preferred;
+      const img = b.querySelector("img");
+      const src = path(cover) + "thumbs/" + cover.studies[scene].file;
+      if (img.getAttribute("src") !== src) img.src = src;
+      b.disabled = !items.length;
+      b.querySelector("small").textContent = items.length;
+    }
+  }
+  function renderGrid() {
+    const grouped = $("sort").value === "family";
+    const grid = $("grid");
+    grid.replaceChildren();
+    let previous;
+    for (const [i,c] of matches.entries()) {
+      const label = family ? (primary(c) === family ? "" : "Secondary matches") : primary(c);
+      if (grouped && label && label !== previous) {
+        const heading = el("h2", "division", displayName(label));
+        if (!family) {
+          const n = matches.filter(v => primary(v) === label).length;
+          heading.append(el("small", "", n + (n === 1 ? " primary style" : " primary styles")));
+        }
+        grid.append(heading);
+      }
+      previous = label;
+      grid.append(tile(c, i));
+    }
+  }
+  function refresh(writeLink = true) {
     const terms = words($("query").value);
     const order = $("sort").value === "az" ? catalogue : arranged;
-    const pool = order.filter(c => terms.every(t => index.get(c).some(word => word.startsWith(t))));
+    const found = order.filter(c => terms.every(t => index.get(c).some(word => word.startsWith(t))));
     const accepts = (c,skip) => categories.every(k => k === skip || (skip === "collection" && k === "chapter") ||
       has(c,k,$(k).value));
+    renderFamilies(found.filter(c => accepts(c)));
+    const pool = family ? found.filter(c => looks(c).includes(family)) : found;
     for (const k of categories) {
       const field = $(k), chosen = field.value;
       const available = pool.filter(c => accepts(c,k));
@@ -118,7 +167,7 @@
       for (const val of values[k]) {
         if (k === "chapter" && !catalogue.some(c => has(c,"collection",$("collection").value) && has(c,k,val))) continue;
         const n = available.filter(c => has(c,k,val)).length;
-        const opt = new Option(val.replaceAll(" and "," & ")+" · "+n, val, false, val === chosen);
+        const opt = new Option(displayName(val)+" · "+n, val, false, val === chosen);
         opt.disabled = !n && val !== chosen;
         options.push(opt);
       }
@@ -126,16 +175,21 @@
       field.classList.toggle("chosen",!!chosen);
     }
     matches = pool.filter(c => accepts(c));
+    if (family && $("sort").value === "family") {
+      matches.sort((a,b) => Number(primary(b) === family) - Number(primary(a) === family));
+    }
     const count = matches.length;
     const message = count ? count + (count === 1 ? " style" : " styles") : "No matching styles";
-    const context = [$("collection").value,$("chapter").value].filter(Boolean).join(" / ");
-    $("results").textContent = (context ? context + " · " : "") + message;
-    $("results").parentElement.hidden = !categories.some(k=>$(k).value) && !terms.length;
-    $("games").setAttribute("aria-pressed",gamesOnly);
-    $("announce").textContent = message;
-    $("grid").replaceChildren(...matches.map(tile));
+    const filters = categories.map(k => $(k).value).filter(Boolean);
+    $("refine").classList.toggle("chosen", filters.length > 0);
+    $("familyCount").textContent = message;
+    $("results").textContent = [...filters.map(displayName), ...(!family ? [message] : [])].join(" · ");
+    $("results").parentElement.hidden = !filters.length && !terms.length;
+    $("announce").textContent = [family, message].filter(Boolean).join(" · ");
+    renderGrid();
     for (const b of $("scenes").children) b.setAttribute("aria-pressed", b.dataset.key === scene);
     renderSelection();
+    if (writeLink) syncBrowseLink();
   }
   function toggle(c) {
     selected = selected.includes(c) ? selected.filter(x => x !== c) : [...selected.slice(-1), c];
@@ -237,7 +291,21 @@
     panel.scrollTop = 0;
   }
   function updateHash(value = "") {
-    history.replaceState(null, "", value ? "#" + value : location.href.split("#")[0]);
+    if (location.hash.slice(1) === value) return;
+    try { history.replaceState(null, "", value ? "#" + value : location.href.split("#")[0]); }
+    catch { /* Local viewers may disallow changes to file URLs. */ }
+  }
+  function syncBrowseLink() {
+    const params = new URLSearchParams();
+    const games = $("collection").value === "Video Games";
+    if (family) params.set("looks", slug(family));
+    for (const k of categories) {
+      if ($(k).value && !(k === "collection" && games)) params.set(k, slug($(k).value));
+    }
+    if ($("query").value.trim()) params.set("q", $("query").value.trim());
+    if ($("sort").value === "az") params.set("sort", "az");
+    const route = games ? "games/" + scene : scene === "egret" && !params.size ? "" : scene;
+    updateHash(route + (params.size ? "?" + params : ""));
   }
   function detail(c, key) {
     const layout = el("div", "detail");
@@ -323,7 +391,7 @@
     const body = el("div", "guide");
     body.append(el("h2", "", "Work with an agent"),
       el("h3", "", "1. Pick a direction"),
-      el("p", "", "Switch scenes to see how a style handles a face, a crowd or a change of scale. Use the + on two images to compare them."),
+      el("p", "", "Choose a style family, then switch scenes to see how it handles a face, a crowd or a change of scale. Filters can narrow the results by movement, colour or theme. Use the + on two images to compare them."),
       el("h3", "", "2. Give it a new subject"),
       el("p", "", "Open a style and choose Copy brief. Paste it into your agent with a description of the new scene. Attach two studies at different scales if it accepts images."),
       el("pre", "", "A conductor hears a wrong note. Show the instant she notices, first from the back row and then in close-up."),
@@ -342,37 +410,56 @@
     detail(matches[(i + delta + matches.length) % matches.length], panel.querySelector(".artwork").dataset.key);
   }
   function route() {
-    const [id, key] = location.hash.slice(1).split("/");
-    if (id === "games" && games.size) {
-      if (panel.open) panel.close();
-      if (!gamesOnly) reset();
-      gamesOnly = true;
-      $("collection").value = "Video Games";
-      scene = studyNames.includes(key) ? key : "egret";
-      refresh();
-    } else if (byID.has(id)) detail(byID.get(id), studyNames.includes(key) ? key : scene);
-    else if (panel.open) panel.close();
-    else if (!id && gamesOnly) { filterGames(false); }
+    const [path, query] = location.hash.slice(1).split("?");
+    const [id, key] = path.split("/");
+    if (byID.has(id)) {
+      detail(byID.get(id), studyNames.includes(key) ? key : scene);
+      return;
+    }
+    if (panel.open) panel.close();
+    if (id === "top") return;
+    const params = new URLSearchParams(query);
+    const study = id === "games" ? key : id;
+    scene = studyNames.includes(study) ? study : "egret";
+    family = families.find(name => slug(name) === params.get("looks")) || "";
+    $("query").value = params.get("q") || "";
+    $("sort").value = params.get("sort") === "az" ? "az" : "family";
+    for (const k of categories) {
+      const chosen = k === "collection" && id === "games" ? "video-games" : params.get(k);
+      const value = values[k].find(v => slug(v) === chosen) || "";
+      if (k === "chapter" && (!$("collection").value ||
+          !catalogue.some(c => c.browse.collection === $("collection").value && c.browse.chapter === value))) {
+        $("chapter").value = "";
+      } else {
+        if (value && !Array.from($(k).options).some(o => o.value === value)) $(k).add(new Option(value,value));
+        $(k).value = value;
+      }
+    }
+    const filtered = categories.some(k => $(k).value);
+    refine(filtered);
+    $("index").open = !filtered && !$("query").value;
+    refresh();
   }
 
   $("ways").textContent = catalogue.length + " ways.";
   $("size").textContent = (catalogue.length * studyNames.length).toLocaleString("en");
   $("summary").textContent = catalogue.length + " styles  ·  " + studyNames.length + " studies each";
   for (const key of studyNames) {
-    const b = button(cap(key), "", () => { scene = key; if (gamesOnly) updateHash("games/" + key); refresh(); });
+    const b = button(cap(key), "", () => { scene = key; refresh(); });
     b.dataset.key = key;
     $("scenes").append(b);
   }
-  $("query").oninput = $("sort").onchange = refresh;
-  function filterGames(enabled) {
-    gamesOnly = enabled;
-    reset();
-    if(enabled) $("collection").value = "Video Games";
-    updateHash(enabled ? "games/" + scene : "");
+  $("query").oninput = () => {
+    $("index").open = !$("query").value.trim();
     refresh();
-  }
-  $("games").onclick = () => filterGames(!gamesOnly);
-  $("clear").onclick = () => { filterGames(false); $("query").focus(); };
+  };
+  $("sort").onchange = () => refresh();
+  $("clear").onclick = () => {
+    reset();
+    $("index").open = true;
+    refresh();
+    $("query").focus();
+  };
   $("unpick").onclick = () => { selected = []; renderSelection(); };
   $("guide").onclick = guide;
   $("compare").onclick = $("review").onclick = () => compare();
@@ -387,10 +474,9 @@
   panel.onclick = event => { if (event.target === panel) panel.close(); };
   panel.onclose = () => {
     active = null;
-    if (gamesOnly) updateHash("games/" + scene);
-    else if (byID.has(location.hash.slice(1).split("/")[0])) updateHash();
+    if (!panel.open) syncBrowseLink();
   };
   window.addEventListener("hashchange", route);
-  refresh();
+  if (location.hash === "#top" || byID.has(location.hash.slice(1).split("/")[0])) refresh(false);
   route();
 })();

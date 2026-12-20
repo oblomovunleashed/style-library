@@ -1,14 +1,18 @@
 # Working with the Style Library
 
-The [gallery](index.html) and [catalogue](CATALOG.md) work without setup. If someone wants to browse, point them to the collection or a few relevant entries. If they name a direction, go straight to its folder.
+The [gallery](index.html) and [catalogue](CATALOG.md) work without setup. If someone wants to browse, point them to the [style families](README.md#style-families) or a few relevant entries. If they name a direction, go straight to its folder.
 
 ## Choose a direction
 
-Use [the browsing index](gallery/categories.json) to narrow a large collection. A style has a primary look and sometimes a second one. A movement label describes how to direct it. Colour matches an accent or a dominant hue among the six proposed swatches. The neutral range is called Monochrome. Look at the actual studies before choosing.
+Start with a visual family. In [the browsing index](gallery/categories.json), the first entry in `looks` is the primary family. A second entry means the direction shares traits with another family. The catalogue lists each direction once. The gallery and `--look` match both entries.
 
-Try `python3 library.py list --collection "Video Games" --look ink --movement flow --json` or `python3 library.py list --colour blue --movement "Quiet holds"`. The filters combine. Remove the least important constraint if nothing matches.
+Use movement and colour to narrow the selection. A movement label describes how to direct it. Colour matches an accent or a dominant hue among the six proposed swatches. The neutral range is called Monochrome. Look at the actual studies before choosing.
 
-For **Video Games**, select cards with the exact tag `Video Games`. Keep their usual medium too. Look for how the camera follows the action, which surfaces interrupt the path and how light or colour marks the next point of interest. Apply those choices to the new subject. Leave game interfaces, characters and level designs out of the brief.
+Try `python3 library.py list --look ink --movement flow --json` or `python3 library.py list --colour blue --movement "Quiet holds"`. The filters combine. Remove the least important constraint if nothing matches.
+
+Only apply a theme when the brief calls for it. The optional gallery filter **Theme** maps to `collection` in the browsing index and `--collection` on the command line. A chapter narrows a theme further.
+
+For example, use `--collection "Video Games"` for a game-themed selection. Look for how the camera follows the action, which surfaces interrupt the path and how light or colour marks the next point of interest. Apply those choices to the new subject. Leave game interfaces, characters and level designs out of the brief.
 
 Start with what the viewer should notice and feel. For an open brief, use `medium`, `family`, `tags` and `suitable` to find two or three candidates. Compare the **same study** in each. Recommend one and explain the choice in terms of the user's scene. For a moment of hesitation, would the audience notice a shifting eye or a pause in a repeated pattern?
 
