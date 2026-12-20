@@ -17,6 +17,8 @@ Five scenes recur across **220 art directions**. Start with the Egret for silhou
 
 **On your computer**, choose **Code → Download ZIP** on the repository home page and unzip it, or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
 
+**To find a look**, try a collection first. Then combine a drawing treatment with a movement and a palette colour. For example, choose Video Games, then Pixels & voxels. Switch between Whale and Bread to see how the same marks describe scale and texture.
+
 ## Take it into a project
 
 Open a style and choose **Copy brief**. Paste it into your agent with a new subject. If the agent accepts images, attach a wide shot and a detail from the same folder. **Copy combined brief** in the comparison view takes the look from one card and the movement from the other.
@@ -43,7 +45,7 @@ python3 library.py brief painted-double@v001 --motion wax-interval@v001
 <details>
 <summary>Maintaining the collection</summary>
 
-Edit a style’s `style.json` and update its version when changing direction. Keep the five full-size JPEGs beside the card and the smaller copies in `thumbs/`. Rebuild the catalogue, style pages and browser index, then check the result.
+Edit a style’s `style.json` and update its version when changing direction. Keep the five full-size JPEGs beside the card and the smaller copies in `thumbs/`. Use `gallery/categories.json` for browsing labels, separate from the art direction. Rebuild the catalogue, style pages and browser index, then check the result.
 
 ```sh
 python3 tools/build.py

@@ -37,6 +37,23 @@ class LibraryTests(unittest.TestCase):
                     self.assertTrue(study["alt"].strip())
                     self.assertTrue((folder / study["file"]).is_file())
 
+    def test_filters_can_be_combined(self):
+        labels = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
+        results = json.loads(self.cli("list", "--collection", "Video Games", "--look", "ink",
+                                      "--movement", "flow", "--json"))
+        expected = {k for k, v in labels.items() if v["collection"] == "Video Games"
+                    and "Ink and pencil" in v["looks"] and v["movement"] == "Flow and glide"}
+        self.assertIn("soot-eddy", expected)
+        self.assertEqual(expected, {r["id"] for r in results})
+        for result in results:
+            self.assertEqual(result["browse"], labels[result["id"]])
+        blue = json.loads(self.cli("list", "--colour", "blue", "--json"))
+        self.assertEqual({k for k, v in labels.items() if "Blue" in v["colours"]},
+                         {r["id"] for r in blue})
+        pixels = json.loads(self.cli("list", "--chapter", "Pixels", "--json"))
+        self.assertIn("lantern-depth", {r["id"] for r in pixels})
+        self.assertTrue(all(r["browse"]["chapter"] == "Pixels" for r in pixels))
+
     def test_search(self):
         matches = self.cli("list", "Ink", "MONOCHROME")
         self.assertIn("black-and-bone@", matches)

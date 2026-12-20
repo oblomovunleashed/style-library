@@ -150,3 +150,9 @@ dialog.narrow{width:min(94vw,670px)}
   .wordmark{font-size:.62rem}.wordmark img{width:25px}nav{gap:8px}
   #scenes{font-size:.86rem;gap:7px}.thumb{font-size:.6rem}#count{display:none}
 }
+
+.facets{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 25px}
+.facets select{font-size:.875rem;flex:0 1 auto;padding-block:9px;min-width:0;max-width:100%;text-overflow:ellipsis}
+.facets .chosen{background-color:#e6efe6;border-color:#96ae9a;color:var(--green)}
+@media(max-width:900px){.facets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.facets select{width:100%}}
+@media(max-width:510px){.facets select{font-size:.8rem;padding-inline:8px 20px}.facets{gap:6px}}

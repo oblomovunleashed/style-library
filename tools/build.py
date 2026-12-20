@@ -61,14 +61,17 @@ def details(c):
 def catalogue(cards, games=False):
     groups = defaultdict(list)
     for c in cards:
-        groups[c["medium"]].append(c)
+        labels = c["browse"]
+        family = (labels["looks"] or [c["medium"]])[0]
+        groups[(labels["chapter"] if games else "") or family].append(c)
     title = "Video Games" if games else "Style Library"
     lines = ["# " + title, "", f"{len(cards)} directions · {len(cards) * len(scenes):,} original studies",
              "", "Choose an image to see the full set and its art direction. [How to work with an agent](AGENTS.md)", ""]
     if games:
         lines += ["[All styles](CATALOG.md) · [Home](README.md)", "",
-                  "Follow the same five scenes through different ways of drawing a playable world. Try the parade for rhythm, the whale for distance and the bread for texture.", ""]
+                  "Browse by chapter or open the offline gallery to combine a look, a movement and a palette colour. Try the parade for rhythm, the whale for distance and the bread for texture.", ""]
     else:
+        lines += ["Each style appears under its primary look. The offline gallery also finds secondary looks and lets you filter by collection, movement and colour.", ""]
         count = sum("Video Games" in c["tags"] for c in cards)
         if count:
             lines += [f"**[Video Games ({count})](GAMES.md)**", ""]
@@ -100,6 +103,9 @@ def main():
     cards = sorted((read(p) for p in (root / "styles").glob("*/style.json")), key=lambda c: c["name"].casefold())
     if not cards:
         raise SystemExit("No cards found.")
+    categories = json.loads((root / "gallery/categories.json").read_text(encoding="utf-8"))
+    for card in cards:
+        card["browse"] = categories.get(card["id"], dict(looks=[], movement="", colours=[], collection="", chapter=""))
     outputs = {"styles/" + c["id"] + "/README.md": details(c) for c in cards}
     # A local script also works when the gallery is opened directly from disk.
     data = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")

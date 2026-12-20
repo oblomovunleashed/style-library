@@ -45,17 +45,42 @@ def normalize(text):
     return "".join(c for c in chars if not unicodedata.combining(c)).replace("colour", "color")
 
 
-def search(query):
+def add_filters(parser):
+    for field in ("look", "movement", "colour", "collection", "chapter"):
+        parser.add_argument("--" + field, help="Match a " + field + " label, e.g. a word in its name.")
+
+
+def matches_categories(data, args):
+    for key, field in (("looks", "look"), ("movement", "movement"), ("colours", "colour"),
+                       ("collection", "collection"), ("chapter", "chapter")):
+        value = getattr(args, field, None)
+        if value:
+            labels = data.get(key, [])
+            if isinstance(labels, str):
+                labels = [labels]
+            if not any(set(re.findall(r"\w+", value.casefold())) <= set(re.findall(r"\w+", s.casefold()))
+                       for s in labels):
+                return False
+    return True
+INDEX = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
+
+
+def search(query, args=None):
     # Match the start of each word so "ink" finds "inked" but skips "blink".
     terms = [re.compile(r"(?<!\w)" + re.escape(t)) for t in normalize(query).split()]
     for path in sorted(STYLES.glob("*/style.json")):
         card = read(path)
+        labels = INDEX.get(card["id"], {})
+        if not matches_categories(labels, args):
+            continue
         words = normalize(" ".join([
+            json.dumps(list(labels.values())),
             pin(card), card["name"], card["medium"], card["family"],
             *card["tags"], card["tagline"], card["suitable"],
         ]))
         if all(term.search(words) for term in terms):
-            yield {k: card[k] for k in ("id", "version", "name", "medium", "family", "tagline")}
+            summary = {k: card[k] for k in ("id", "version", "name", "medium", "family", "tagline")}
+            yield dict(summary, browse=labels)
 
 
 def show(card):
@@ -89,6 +114,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     listing = commands.add_parser("list", help="Find styles matching every search term.")
+    add_filters(listing)
     listing.add_argument("terms", nargs="*", help="Words in the name, tags, medium or direction.")
     listing.add_argument("--json", action="store_true", help="Return a JSON array of summaries.")
     for name, help_text in [("show", "Print a JSON card with repository-relative image paths."),
@@ -101,7 +127,7 @@ def main():
     args = parser.parse_args()
     try:
         if args.command == "list":
-            results = list(search(" ".join(args.terms)))
+            results = list(search(" ".join(args.terms), args))
             if args.json:
                 print(json.dumps(results, ensure_ascii=False, indent=2))
             else:

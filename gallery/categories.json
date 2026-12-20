@@ -1,0 +1,2984 @@
+{
+  "air-knots": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "amber-duet": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "amber-slipstream": {
+    "chapter": "Open horizons",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Sculpted 3D"
+    ],
+    "movement": "Flow and glide"
+  },
+  "apricot-margins": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "apricot-salt": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Pink"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "ashes-and-frost": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "autumn-miniatures": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "backstreet-banter": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "bauble-burst": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Yellow",
+      "Green",
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
+  },
+  "bitter-bloom": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "black-and-bone": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "blue-arcade": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "blue-compartment": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "blue-hush": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "blue-meridian": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "blue-pulse": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "blush-vault": {
+    "chapter": "Brushwork",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Violet",
+      "Pink"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Graphic shapes"
+    ],
+    "movement": "Flow and glide"
+  },
+  "bowstring-sky": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon"
+    ],
+    "movement": "Fast action"
+  },
+  "brass-afterdark": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "brick-ballet": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Sculpted 3D"
+    ],
+    "movement": "Stepped poses"
+  },
+  "brocade-mirror": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Print and pattern"
+    ],
+    "movement": "Flow and glide"
+  },
+  "button-bounce": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "candle-carousel": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Flow and glide"
+  },
+  "carbon-wake": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Transformation"
+  },
+  "cathedral-grove": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "cathedral-light": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "cedar-spark": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "chalk-aperture": {
+    "chapter": "Spatial puzzles",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "chalk-orbit": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "chalk-traces": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "checkered-passage": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "chisel-light": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "clear-passage": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "cloth-and-hinge": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "coal-light": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "cobalt-passing": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "copper-drift": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
+  },
+  "copper-timber": {
+    "chapter": "Brushwork",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Pink"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Graphic shapes"
+    ],
+    "movement": "Flow and glide"
+  },
+  "courtyard-measure": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "crooked-europe": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "crooked-wink": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "cubic-light": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Sculpted 3D"
+    ],
+    "movement": "Fast action"
+  },
+  "cut-and-paste": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Paper and collage"
+    ],
+    "movement": "Stepped poses"
+  },
+  "dithered-ink": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Print and pattern"
+    ],
+    "movement": "Quiet holds"
+  },
+  "downbeat-blue": {
+    "chapter": "Character",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "electric-grid": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
+  },
+  "electric-orchard": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Violet",
+      "Pink"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "ember-profile": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Print and pattern"
+    ],
+    "movement": "Flow and glide"
+  },
+  "embers-in-mist": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "enamel-league": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "enamel-stride": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Paint and wash"
+    ],
+    "movement": "Stepped poses"
+  },
+  "factory-teal": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "fan-and-tab": {
+    "chapter": "Paper and fibre",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Teal",
+      "Pink"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "feast-of-giants": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D"
+    ],
+    "movement": "Fast action"
+  },
+  "fired-profiles": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
+  "first-thaw": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "folded-room": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "folk-geometry": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Paint and wash"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "frost-and-ember": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Cel and cartoon"
+    ],
+    "movement": "Fast action"
+  },
+  "garden-steam": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Green"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "gaslight-etching": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "gingerbread-lace": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft",
+      "Print and pattern"
+    ],
+    "movement": "Flow and glide"
+  },
+  "gold-in-pieces": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "gothic-symphony": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "heat-trace": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Violet",
+      "Pink"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "holly-havoc": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Fast action"
+  },
+  "honey-revue": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "honey-table": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "hundred-yellows": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "illuminated-folklore": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "impossible-steps": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Transformation"
+  },
+  "indigo-drift": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "ink-and-air": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "ion-bloom": {
+    "chapter": "Open horizons",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Optical effects"
+    ],
+    "movement": "Transformation"
+  },
+  "iron-gust": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Fast action"
+  },
+  "jazz-angles": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "jelly-orchard": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "kaleidoscope-pop": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Yellow",
+      "Teal",
+      "Pink"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Print and pattern"
+    ],
+    "movement": "Flow and glide"
+  },
+  "lacquer-orchard": {
+    "chapter": "Model worlds",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "lagoon-choir": {
+    "chapter": "Open horizons",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Sculpted 3D"
+    ],
+    "movement": "Flow and glide"
+  },
+  "lantern-depth": {
+    "chapter": "Pixels",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Light and shadow"
+    ],
+    "movement": "Stepped poses"
+  },
+  "leaf-shadow": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "light-tide": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "limewash-hop": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Pink"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "linen-procession": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "living-lanterns": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Green",
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Sculpted 3D"
+    ],
+    "movement": "Flow and glide"
+  },
+  "living-oils": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "living-plaster": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "long-mirage": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "loop-and-purl": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "magenta-ford": {
+    "chapter": "Pixels",
+    "collection": "Video Games",
+    "colours": [
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "mango-shadow": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Violet"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "margin-walk": {
+    "chapter": "Linework",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "marker-pulse": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "midnight-marionette": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Light and shadow"
+    ],
+    "movement": "Stepped poses"
+  },
+  "midnight-neon": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
+  },
+  "midwinter-orbit": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Graphic shapes"
+    ],
+    "movement": "Transformation"
+  },
+  "mineral-echo": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "mint-compartments": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "mist-and-memory": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "moving-pigment": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "mulberry-square": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "narrow-exit": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "needle-shade": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Print and pattern"
+    ],
+    "movement": "Quiet holds"
+  },
+  "night-stitch": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "object-play": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Transformation"
+  },
+  "one-stroke": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Graphic shapes"
+    ],
+    "movement": "Transformation"
+  },
+  "optical-suspense": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Teal",
+      "Pink"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Optical effects"
+    ],
+    "movement": "Transformation"
+  },
+  "painted-double": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "painted-volume": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "paper-dreams": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Models and craft"
+    ],
+    "movement": "Quiet holds"
+  },
+  "paper-spring": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "parol-night": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "passing-verge": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "pastel-memory": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "patchwork-pulleys": {
+    "chapter": "Paper and fibre",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "peach-meridian": {
+    "chapter": "Open horizons",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Graphic shapes"
+    ],
+    "movement": "Flow and glide"
+  },
+  "peach-volley": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "pearl-and-pinstripe": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "pencil-reality": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "pepper-pop": {
+    "chapter": "Character",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Paint and wash"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "peppermint-curl": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "petal-pivot": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal",
+      "Violet"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Paper and collage"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "petal-prism": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "petal-rail": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "phosphor-watch": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Green"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "pierced-amber": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green"
+    ],
+    "looks": [
+      "Models and craft",
+      "Light and shadow"
+    ],
+    "movement": "Stepped poses"
+  },
+  "pinched-stage": {
+    "chapter": "Model worlds",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "pith-and-peel": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Transformation"
+  },
+  "pixel-dusk": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Violet",
+      "Pink"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Light and shadow"
+    ],
+    "movement": "Stepped poses"
+  },
+  "plaster-noon": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Models and craft",
+      "Sculpted 3D"
+    ],
+    "movement": "Flow and glide"
+  },
+  "plaster-wink": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Models and craft",
+      "Light and shadow"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "platform-pressure": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "pleated-flame": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "pocket-chorus": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Sculpted 3D"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "pocket-crayon": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "pocket-lane": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Quiet holds"
+  },
+  "polar-satin": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "printed-motion": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
+  "prism-current": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "prism-cut": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "prism-impact": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "pulled-tight": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Print and pattern"
+    ],
+    "movement": "Transformation"
+  },
+  "quicksilver": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Blue"
+    ],
+    "looks": [
+      "Optical effects",
+      "Sculpted 3D"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "quiet-distance": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "rain-on-glass": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "rainlit-canopy": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Cel and cartoon"
+    ],
+    "movement": "Quiet holds"
+  },
+  "red-threshold": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "reed-and-dot": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Flow and glide"
+  },
+  "restless-nib": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "restless-trace": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "restless-woodland": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paint and wash"
+    ],
+    "movement": "Fast action"
+  },
+  "reverse-fold": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Teal",
+      "Blue",
+      "Violet"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Models and craft"
+    ],
+    "movement": "Transformation"
+  },
+  "ribbon-rush": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D"
+    ],
+    "movement": "Fast action"
+  },
+  "rice-lattice": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Print and pattern"
+    ],
+    "movement": "Stepped poses"
+  },
+  "ring-by-ring": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Models and craft",
+      "Pixels and voxels"
+    ],
+    "movement": "Stepped poses"
+  },
+  "river-ink": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Flow and glide"
+  },
+  "rose-latitude": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Teal",
+      "Pink"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "rough-cut": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "rubber-rhythm": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "saffron-step": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "salt-distance": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "salt-silver": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "saltwater-noel": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Live action",
+      "Optical effects"
+    ],
+    "movement": "Fast action"
+  },
+  "satin-finale": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "satin-pencil": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Flow and glide"
+  },
+  "scattered-signal": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Optical effects",
+      "Pixels and voxels"
+    ],
+    "movement": "Transformation"
+  },
+  "scratch-beat": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Optical effects",
+      "Graphic shapes"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "scribble-and-plush": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "seed-theatre": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Paint and wash"
+    ],
+    "movement": "Quiet holds"
+  },
+  "shaded-seam": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "shadow-theatre": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Light and shadow"
+    ],
+    "movement": "Stepped poses"
+  },
+  "shifting-sand": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Transformation"
+  },
+  "shutterwell": {
+    "chapter": "After dark",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Light and shadow",
+      "Graphic shapes"
+    ],
+    "movement": "Quiet holds"
+  },
+  "signal-run": {
+    "chapter": "Spatial puzzles",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Fast action"
+  },
+  "silt-line": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "silver-bells": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "silver-crossing": {
+    "chapter": "Latin America",
+    "collection": "World collection",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "silver-pause": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action",
+      "Optical effects"
+    ],
+    "movement": "Stepped poses"
+  },
+  "silver-relief": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Models and craft",
+      "Light and shadow"
+    ],
+    "movement": "Transformation"
+  },
+  "silver-squall": {
+    "chapter": "India",
+    "collection": "World collection",
+    "colours": [
+      "Monochrome"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Flow and glide"
+  },
+  "silvered-orchard": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Models and craft",
+      "Optical effects"
+    ],
+    "movement": "Flow and glide"
+  },
+  "small-wonders": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Live action"
+    ],
+    "movement": "Fast action"
+  },
+  "snowberry-down": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Models and craft"
+    ],
+    "movement": "Quiet holds"
+  },
+  "snowbound-wool": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Teal"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Models and craft"
+    ],
+    "movement": "Quiet holds"
+  },
+  "snowline-stage": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Cel and cartoon",
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "soap-moons": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "soda-parade": {
+    "chapter": "Japan",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Live action"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "soft-graphite": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "soot-eddy": {
+    "chapter": "Brushwork",
+    "collection": "Video Games",
+    "colours": [
+      "Orange",
+      "Green",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Paint and wash"
+    ],
+    "movement": "Flow and glide"
+  },
+  "split-depth": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Teal"
+    ],
+    "looks": [
+      "Optical effects"
+    ],
+    "movement": "Flow and glide"
+  },
+  "spring-loaded": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Cel and cartoon"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "steel-at-sundown": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Blue"
+    ],
+    "looks": [
+      "Graphic shapes",
+      "Light and shadow"
+    ],
+    "movement": "Fast action"
+  },
+  "still-earth": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Yellow",
+      "Teal"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "storylight": {
+    "chapter": "3D animation",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "strange-botany": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Ink and pencil"
+    ],
+    "movement": "Quiet holds"
+  },
+  "summer-vault": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Sculpted 3D"
+    ],
+    "movement": "Fast action"
+  },
+  "sun-ghosts": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Optical effects"
+    ],
+    "movement": "Stepped poses"
+  },
+  "sunlit-facets": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Sculpted 3D",
+      "Graphic shapes"
+    ],
+    "movement": "Flow and glide"
+  },
+  "sunlit-storybook": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "tape-slip": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Yellow",
+      "Pink"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Stepped poses"
+  },
+  "terminal-tide": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Teal"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
+  "thumbprint-clay": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "tidal-comb": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Blue"
+    ],
+    "looks": [
+      "Paint and wash"
+    ],
+    "movement": "Transformation"
+  },
+  "tile-canopy": {
+    "chapter": "Pixels",
+    "collection": "Video Games",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Pixels and voxels",
+      "Sculpted 3D"
+    ],
+    "movement": "Stepped poses"
+  },
+  "tinsel-tape": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action",
+      "Optical effects"
+    ],
+    "movement": "Flow and glide"
+  },
+  "toy-hour": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Optical effects",
+      "Live action"
+    ],
+    "movement": "Stepped poses"
+  },
+  "toyshop-snow": {
+    "chapter": "Originals",
+    "collection": "Christmas",
+    "colours": [
+      "Red",
+      "Orange",
+      "Green",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  },
+  "turn-of-the-nib": {
+    "chapter": "Middle East",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal",
+      "Pink"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Graphic shapes"
+    ],
+    "movement": "Flow and glide"
+  },
+  "type-in-flight": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Graphic shapes"
+    ],
+    "movement": "Transformation"
+  },
+  "velvet-shadow": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Teal",
+      "Blue"
+    ],
+    "looks": [
+      "Ink and pencil",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "velvet-specimens": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Paper and collage",
+      "Ink and pencil"
+    ],
+    "movement": "Stepped poses"
+  },
+  "vermilion-gale": {
+    "chapter": "China",
+    "collection": "East Asia",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Flow and glide"
+  },
+  "violet-glass": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Orange",
+      "Blue",
+      "Pink"
+    ],
+    "looks": [
+      "Live action",
+      "Light and shadow"
+    ],
+    "movement": "Quiet holds"
+  },
+  "wall-echo": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Graphic shapes"
+    ],
+    "movement": "Stepped poses"
+  },
+  "wax-interval": {
+    "chapter": "Africa",
+    "collection": "World collection",
+    "colours": [
+      "Red",
+      "Orange",
+      "Pink"
+    ],
+    "looks": [
+      "Print and pattern",
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "wild-brush": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red"
+    ],
+    "looks": [
+      "Paint and wash",
+      "Ink and pencil"
+    ],
+    "movement": "Fast action"
+  },
+  "winter-linen": {
+    "chapter": "Live action",
+    "collection": "Christmas",
+    "colours": [
+      "Orange",
+      "Blue"
+    ],
+    "looks": [
+      "Live action"
+    ],
+    "movement": "Quiet holds"
+  },
+  "wire-and-whim": {
+    "chapter": "",
+    "collection": "",
+    "colours": [
+      "Red",
+      "Orange",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Beat and bounce"
+  },
+  "wool-and-tin": {
+    "chapter": "Korea",
+    "collection": "East Asia",
+    "colours": [
+      "Orange",
+      "Green",
+      "Teal"
+    ],
+    "looks": [
+      "Models and craft"
+    ],
+    "movement": "Stepped poses"
+  }
+}

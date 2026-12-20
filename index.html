@@ -31,9 +31,16 @@
         <div id="scenes" role="group" aria-label="Study"></div>
         <div class="filters">
           <button type="button" id="games" aria-pressed="false" hidden>Video Games</button>
-          <select id="medium" aria-label="Filter by medium"><option value="">All media</option></select>
+
           <select id="sort" aria-label="Order"><option value="curated">Curated</option><option value="az">A to Z</option></select>
         </div>
+      </div>
+      <div class="facets" role="group" aria-label="Refine styles">
+        <select id="collection" aria-label="Collection"><option value="">All collections</option></select>
+        <select id="chapter" aria-label="Chapter" hidden><option value="">All chapters</option></select>
+        <select id="looks" aria-label="Look"><option value="">Any look</option></select>
+        <select id="movement" aria-label="Movement"><option value="">Any movement</option></select>
+        <select id="colours" aria-label="Colour" title="Hue in the six suggested swatches"><option value="">Any colour</option></select>
       </div>
       <div class="results" hidden><span id="results"></span><button id="clear" class="link">Clear filters</button></div>
       <div id="grid" aria-label="Styles"></div>
