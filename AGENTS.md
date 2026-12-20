@@ -4,7 +4,11 @@ The [gallery](index.html) and [catalogue](CATALOG.md) work without setup. If som
 
 ## Choose a direction
 
-Start with a visual family. In [the browsing index](gallery/categories.json), the first entry in `looks` is the primary family. A second entry means the direction shares traits with another family. The catalogue lists each direction once. The gallery and `--look` match both entries.
+Start with a visual family, then choose a technique. For example, open [Paint & wash](families/paint-and-wash.md) and compare Watercolour, Gouache and Oils. Look for light passing through the paint, an opaque matte edge or a ridge of pigment that catches light. Open a specific style before drafting the brief.
+
+In [the browsing index](gallery/categories.json), the first entry in `looks` is the primary family. A second entry means the direction shares traits with another family. The catalogue lists each direction once. Family pages, the gallery and `--look` include both entries.
+
+Read `techniques` by family. A style can have a different technique in each family. Use the [technique index](gallery/techniques.json) for the visual cue and representative style ID. If a family has no technique assigned for a style, inspect the studies before narrowing the selection.
 
 Use movement and colour to narrow the selection. A movement label describes how to direct it. Colour matches an accent or a dominant hue among the six proposed swatches. The neutral range is called Monochrome. Look at the actual studies before choosing.
 
@@ -49,6 +53,7 @@ Check the result against `avoid` and `test`. Here, the wide view and the close-u
 From the repository root with Python 3.9 or later, try these read-only commands.
 
 ```sh
+python3 library.py list --look "Paint and wash" --technique Watercolour --json
 python3 library.py list ink
 python3 library.py show black-and-bone@v002
 python3 library.py brief black-and-bone@v002

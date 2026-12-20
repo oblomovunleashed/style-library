@@ -60,11 +60,23 @@
         </div>
       </details>
       <div class="familyBar" hidden>
-        <button id="back" class="link">← All families</button>
+        <div class="trail">
+          <button id="back" class="link">← All families</button>
+          <button id="backToFamily" class="link" hidden></button>
+        </div>
         <h2 id="familyTitle"></h2>
         <span id="familyCount"></span>
       </div>
+      <p id="techniqueNote" hidden></p>
+      <section id="techniqueShelf" aria-label="Techniques" hidden>
+        <div class="techniqueHeading">
+          <h3>Techniques</h3>
+          <button id="browseAll" class="link">See all styles ↓</button>
+        </div>
+        <div id="techniques" role="group" aria-label="Choose a technique"></div>
+      </section>
       <div class="results" hidden><span id="results"></span><button id="clear" class="link">Clear filters</button></div>
+      <h2 id="allInFamily" tabindex="-1" hidden></h2>
       <div id="grid" aria-label="Styles"></div>
       <noscript>Open <a href="CATALOG.md">the illustrated catalogue</a> or enable JavaScript to use the interactive gallery.</noscript>
     </main>

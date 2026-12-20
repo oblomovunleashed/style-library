@@ -55,16 +55,31 @@ h1 em{color:var(--accent);font-weight:400}
 #index summary::after{content:"";width:8px;height:8px;border:solid var(--accent);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 5px 5px auto;flex-shrink:0}
 #index[open] summary::after{transform:rotate(225deg);margin-block:5px 0}
 #index summary span,#familyCount,.division small{color:var(--muted);font:400 .85rem/1.35 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:normal}
-#families{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,1.65vw,24px) clamp(10px,1.25vw,23px);margin-top:20px}
-#families button{display:flex;flex-direction:column;text-align:left;gap:8px;min-width:0}
-#families img{aspect-ratio:16/9;object-fit:cover;border-radius:3px;background-color:#e7e5df}
-#families button:hover:not(:disabled) img{outline:2px solid var(--accent);outline-offset:2px}
-#families button:disabled{opacity:.42;cursor:default;color:var(--ink)}
-#families span{display:flex;justify-content:space-between;align-items:baseline;gap:5px;width:100%;font:400 clamp(1rem,1.35vw,1.45rem)/1.1 var(--title);letter-spacing:-.028em;overflow-wrap:anywhere}
-#families small{font:400 .77rem/1.2 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+#families,#techniques{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,1.65vw,24px) clamp(10px,1.25vw,23px);margin-top:20px}
+:is(#families,#techniques) button{display:flex;flex-direction:column;text-align:left;gap:8px;min-width:0}
+:is(#families,#techniques) img{aspect-ratio:16/9;object-fit:cover;border-radius:3px;background-color:#e7e5df}
+:is(#families,#techniques) button:hover:not(:disabled) img{outline:2px solid var(--accent);outline-offset:2px}
+:is(#families,#techniques) button:disabled{opacity:.42;cursor:default;color:var(--ink)}
+:is(#families,#techniques) span{display:flex;justify-content:space-between;align-items:baseline;gap:5px;width:100%;font:400 clamp(1rem,1.35vw,1.45rem)/1.1 var(--title);letter-spacing:-.028em;overflow-wrap:anywhere}
+:is(#families,#techniques) small{font:400 .77rem/1.2 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:normal;color:var(--muted);font-variant-numeric:tabular-nums}
 .familyBar{flex-wrap:wrap;margin-bottom:24px}
 .familyBar h2{font-size:clamp(2rem,3.8vw,4rem)}
-#back{font:400 .9rem/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;padding:7px 0}
+.trail{display:flex;gap:0 16px;flex-wrap:wrap;align-items:center}
+.trail button{font:400 .9rem/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;padding:7px 0}
+.trail button+button{border-left:1px solid var(--rule);padding-left:16px}
+#techniques{grid-template-columns:repeat(4,minmax(0,1fr))}
+#techniques .cue,#techniqueNote{font-style:normal;color:var(--muted);font-size:.875rem;line-height:1.35}
+#techniqueNote{margin:-12px 0 25px;font-size:1rem}
+#techniqueShelf{margin-bottom:30px}
+.techniqueHeading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.techniqueHeading h3,#allInFamily{font-size:clamp(1.45rem,1.8vw,2rem)}
+#browseAll{font-size:.9rem}
+#allInFamily{border-top:1px solid var(--rule);padding-top:22px;margin-bottom:23px;scroll-margin-top:12px}
+@media(min-width:901px){
+  #techniques:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(5,minmax(0,1fr))}
+  #techniques:has(>:nth-child(6)):not(:has(>:nth-child(7))),
+  #techniques:has(>:nth-child(9)):not(:has(>:nth-child(10))){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 .division{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:22px;margin-bottom:-13px}
 .division:not(:first-child){margin-top:16px}
 .division small{white-space:nowrap}
@@ -140,6 +155,7 @@ dialog.narrow{width:min(94vw,670px)}
   .meta{flex-wrap:wrap;align-items:start}.swatches{margin-top:5px}
 }
 @media(max-width:900px){
+  #techniques{grid-template-columns:repeat(3,minmax(0,1fr))}
   .intro{display:block;padding-bottom:22px}.search{margin:16px 0 0;width:100%}
   #grid{grid-template-columns:repeat(2,minmax(0,1fr))}.meta h2{font-size:1.65rem}
   .detail{display:block}.artwork{position:static;margin-bottom:25px}
@@ -150,7 +166,7 @@ dialog.narrow{width:min(94vw,670px)}
   #index summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
   #index summary span{grid-row:2;grid-column:1/-1;font-size:.8rem}
   #index summary::after{grid-column:2;grid-row:1}
-  #back{width:100%;text-align:left}
+  .trail{width:100%;text-align:left}
   .toolbar{padding-bottom:15px}#scenes{width:100%;justify-content:space-between}
   #scenes button[aria-pressed=true]::after{bottom:0}
   .filters select{padding-block:7px}.filters{width:100%}.filters select{flex:1}
@@ -166,7 +182,8 @@ dialog.narrow{width:min(94vw,670px)}
   footer{letter-spacing:.06em;font-size:.63rem}
 }
 @media(max-width:590px){
-  #families{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+  #families,#techniques{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  #techniques .cue{font-size:.8rem}
   .division{padding-top:15px}
   #grid{grid-template-columns:minmax(0,1fr);gap:29px}.toolbar{margin-bottom:20px}
   h1{font-size:clamp(2.15rem,9.1vw,3.3rem)}.intro{padding-top:29px}.intro p{margin-top:10px;font-size:.94rem}

@@ -36,6 +36,10 @@ def link(name):
     return name.lower().replace(" ", "-")
 
 
+def family_path(name):
+    return f"families/{link(name)}.md"
+
+
 def covers(cards):
     """The catalogue lists each direction once. A gallery filter matches either family."""
     buttons, tiles = [], []
@@ -47,14 +51,10 @@ def covers(cards):
         title = name.replace(" and ", " & ")
         buttons.append(f'          <button data-look="{escape(name)}" data-cover="{cover["id"]}">'
                        f'<img src="{image}" alt=""><span>{escape(title)} <small>{len(matching)}</small></span></button>')
-        if primary:
-            target = "CATALOG.md#" + link(name)
-            tiles.append((f"[{title} ({len(primary)})]({target})", f'[![{cover["name"]}]({image})]({target})'))
-    blocks = []
-    for start in range(0, len(tiles), 4):
-        row = tiles[start:start + 4]
-        blocks.extend(table(*zip(*row)) + [""])
-    return "\n".join(buttons), "\n".join(blocks)
+        if name in family_covers or primary:
+            target = family_path(name) if name in family_covers else "CATALOG.md#" + link(name)
+            tiles.append((f"[{title} ({len(matching)})]({target})", f'[![{cover["name"]}]({image})]({target})'))
+    return "\n".join(buttons), "\n".join(grid(tiles, 4))
 
 
 def read(path):
@@ -80,6 +80,76 @@ def read(path):
 
 def table(heads, values):
     return ["| " + " | ".join(row) + " |" for row in (heads, ["---"] * len(heads), values)]
+
+
+def grid(tiles, columns):
+    lines = []
+    for start in range(0, len(tiles), columns):
+        row = tiles[start:start + columns]
+        row += [(" ", " ")] * (columns - len(row))
+        lines += table(*zip(*row)) + [""]
+    return lines
+
+
+def style_grid(cards, prefix="", columns=3):
+    tiles = []
+    for c in cards:
+        folder = prefix + "styles/" + c["id"]
+        page = folder + "/README.md"
+        alt = c["studies"]["egret"]["alt"].replace("|", "·")
+        tiles.append((f"[{c['name']}]({page})", f"[![{alt}]({folder}/thumbs/egret.jpg)]({page})"))
+    return grid(tiles, columns)
+
+
+def technique_pages(cards, index):
+    """Keep the complete family visible as new styles await a technique label."""
+    if set(index) != set(family_covers):
+        raise ValueError("Check families in gallery/techniques.json")
+    groups = defaultdict(list)
+    for c in cards:
+        labels = c["browse"].get("techniques", {})
+        for family, label in labels.items():
+            if family not in looks(c) or not any(t["name"] == label for t in index.get(family, [])):
+                raise ValueError(f"Unknown technique {label!r} in {family} for {c['id']}")
+        for family in looks(c):
+            groups[family, labels.get(family)].append(c)
+
+    pages = {}
+    for family, entries in index.items():
+        tiles, sections = [], []
+        anchors = {link(family), "more-styles"}
+        for entry in entries:
+            name, cover = entry["name"], entry["cover"]
+            members = groups[family, name]
+            anchor = link(name)
+            if anchor in anchors or not re.fullmatch(r"[\w-]+", anchor):
+                raise ValueError(f"Check technique heading {name!r} in {family}")
+            anchors.add(anchor)
+            example = next((c for c in members if c["id"] == cover), None)
+            if not example:
+                raise ValueError(f"Check cover {cover} for {family} / {name}")
+            image = f"../styles/{cover}/thumbs/egret.jpg"
+            tiles.append((f"[{name} ({len(members)})](#{anchor})",
+                          f'[![{example["name"]}]({image})](#{anchor})'))
+            sections.append((name, entry["note"], members))
+        if groups[family, None]:
+            sections.append(("More styles", "", groups[family, None]))
+        count = sum(len(members) for _, _, members in sections)
+        home = "[All families](../README.md#style-families)"
+        lines = [f"# {family}", "", f"{home} · [All styles](../CATALOG.md) · [Use with an agent](../AGENTS.md)", "",
+                 f"**{len(tiles)} techniques** · **{count} styles**", "",
+                 "Choose a technique to compare the egret studies. Open any style to see all five scenes.", ""]
+        lines += grid(tiles, 4 if len(tiles) in (4, 7, 8) else 3)
+        if groups[family, None]:
+            lines += [f"[More styles ({len(groups[family, None])})](#more-styles)", ""]
+        for name, note, members in sections:
+            lines += [f"## {name}", ""]
+            if note:
+                lines += [f"*{note.rstrip('.')}.*", ""]
+            lines += style_grid(members, "../", columns=2 if len(members) in (2, 4) else 3)
+            lines += [f"[Back to techniques](#{link(family)}) · {home}", ""]
+        pages[family_path(family)] = "\n".join(lines)
+    return pages
 
 
 def details(c):
@@ -119,24 +189,14 @@ def catalogue(cards, games=False):
         lines += ["[All styles](CATALOG.md) · [Home](README.md)", "",
                   "Browse by chapter or open the offline gallery to combine a look, a movement and a palette colour. Try the parade for rhythm, the whale for distance and the bread for texture.", ""]
     else:
-        lines += ["Each style appears once in its primary family. The offline gallery includes secondary matches and optional filters for movement, colour and theme.", ""]
+        lines += ["Each style appears once in its primary family. Browse the [family pages](README.md#style-families) for techniques and secondary matches.", ""]
     order = sorted(groups) if games else families(groups)
     lines += [" · ".join(f"[{name} ({len(groups[name])})](#{link(name)})" for name in order), ""]
     for name in order:
         lines += [f"## {name}", ""]
-        items = groups[name]
-        for start in range(0, len(items), 3):
-            headings, pics = [], []
-            for c in items[start:start + 3]:
-                folder = "styles/" + c["id"]
-                page = folder + "/README.md"
-                headings.append(f"[{c['name']}]({page})")
-                alt = c["studies"]["egret"]["alt"].replace("|", "·")
-                pics.append(f"[![{alt}]({folder}/thumbs/egret.jpg)]({page})")
-            while len(headings) < 3:
-                headings.append(" ")
-                pics.append(" ")
-            lines += table(headings, pics) + [""]
+        if not games and name in family_covers:
+            lines += [f"[Browse {name} by technique]({family_path(name)})", ""]
+        lines += style_grid(groups[name])
         lines += [f"[Back to the top](#{link(title)})", ""]
     if not games and any("Video Games" in c["tags"] for c in cards):
         lines += ["For a themed selection, browse [Video Games by chapter](GAMES.md)."]
@@ -151,12 +211,15 @@ def main():
     if not cards:
         raise SystemExit("No cards found.")
     categories = json.loads((root / "gallery/categories.json").read_text(encoding="utf-8"))
+    techniques = json.loads((root / "gallery/techniques.json").read_text(encoding="utf-8"))
     for card in cards:
-        card["browse"] = categories.get(card["id"], dict(looks=[], movement="", colours=[], collection="", chapter=""))
+        card["browse"] = categories.get(card["id"], dict(looks=[], techniques={}, movement="", colours=[], collection="", chapter=""))
     outputs = {"styles/" + c["id"] + "/README.md": details(c) for c in cards}
+    outputs.update(technique_pages(cards, techniques))
     # A local script also works when the gallery is opened directly from disk.
-    data = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    outputs["gallery/data.js"] = "const catalogue = " + data + ";"
+    def script_data(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    outputs["gallery/data.js"] = f"const catalogue = {script_data(cards)};\nconst techniqueIndex = {script_data(techniques)};"
     outputs["CATALOG.md"] = catalogue(cards)
     games = [c for c in cards if "Video Games" in c["tags"]]
     if games:
@@ -181,6 +244,7 @@ def main():
             if not dest.is_file() or dest.read_text(encoding="utf-8") != content:
                 raise SystemExit(f"Regenerate {name} with python3 tools/build.py")
         else:
+            dest.parent.mkdir(exist_ok=True)
             dest.write_text(content, encoding="utf-8")
     print(f"{len(cards)} styles, {len(scenes) * len(cards)} studies.")
 

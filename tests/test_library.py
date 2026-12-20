@@ -1,7 +1,8 @@
-"""Exercise the CLI from outside the repository root using the shipped cards."""
+"""Exercise the CLI, browser index and illustrated catalogue using the shipped cards."""
 
 import json
 import re
+import runpy
 import subprocess
 import sys
 import unittest
@@ -9,6 +10,12 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def browser_data():
+    lines = (ROOT / "gallery/data.js").read_text(encoding="utf-8").splitlines()
+    return [json.loads(line.removeprefix(f"const {name} = ").removesuffix(";"))
+            for line, name in zip(lines, ("catalogue", "techniqueIndex"))]
 
 
 class LibraryTests(unittest.TestCase):
@@ -55,6 +62,16 @@ class LibraryTests(unittest.TestCase):
         self.assertIn("lantern-depth", {r["id"] for r in pixels})
         self.assertTrue(all(r["browse"]["chapter"] == "Pixels" for r in pixels))
 
+    def test_technique_matches_within_the_requested_family(self):
+        labels = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
+        expected = {slug for slug, record in labels.items()
+                    if record.get("techniques", {}).get("Paint and wash") == "Watercolour"}
+        self.assertIn("sunlit-storybook", expected)
+        for spelling in ("Watercolour", "watercolor"):
+            matches = json.loads(self.cli("list", "--look", "paint", "--technique", spelling, "--json"))
+            self.assertEqual({c["id"] for c in matches}, expected)
+        self.assertEqual(json.loads(self.cli("list", "--look", "ink", "--technique", "Watercolour", "--json")), [])
+
     def test_family_index(self):
         labels = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
         html = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -71,10 +88,56 @@ class LibraryTests(unittest.TestCase):
                 primary = {k for k in matches if labels[k]["looks"][0] == name}
                 self.assertIn(cover, matches)
                 self.assertEqual(int(count), len(matches))
+                page = "families/" + name.lower().replace(" ", "-") + ".md"
+                if (ROOT / page).exists():
+                    self.assertIn(f"({count})]({page})", home)
+                    self.assertIn(f"styles/{cover}/thumbs/egret.jpg)]({page})", home)
                 if primary:
                     section = catalogue.split("## " + name + "\n", 1)[1].split("\n## ", 1)[0]
                     self.assertEqual(set(re.findall(r"styles/([\w-]+)/README\.md", section)), primary)
-                    self.assertIn("CATALOG.md#" + name.lower().replace(" ", "-"), home)
+                    if (ROOT / page).exists():
+                        self.assertIn(f"]({page})", section)
+                    else:
+                        self.assertIn("CATALOG.md#" + name.lower().replace(" ", "-"), home)
+
+    def test_technique_pages_and_browser_agree(self):
+        cards, index = browser_data()
+        labels = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))
+        self.assertEqual(index, json.loads((ROOT / "gallery/techniques.json").read_text(encoding="utf-8")))
+        self.assertEqual({c["id"]: c["browse"] for c in cards}, labels)
+        for family, entries in index.items():
+            slug = family.lower().replace(" ", "-")
+            page = (ROOT / "families" / f"{slug}.md").read_text(encoding="utf-8")
+            members = {k for k, card in labels.items() if family in card["looks"]}
+            self.assertIn(f"**{len(entries)} techniques** · **{len(members)} styles**", page)
+            self.assertIn("(../README.md#style-families)", page)
+            self.assertIn(f"[Back to techniques](#{slug})", page)
+            covers, body = page.split("\n## ", 1)
+            thumbs = re.findall(r"\(\.\./styles/([\w-]+)/thumbs/egret\.jpg\)", body)
+            self.assertCountEqual(thumbs, members)
+            for entry in entries:
+                name = entry["name"]
+                with self.subTest(family=family, technique=name):
+                    expected = {k for k in members if labels[k].get("techniques", {}).get(family) == name}
+                    anchor = "#" + name.lower().replace(" ", "-")
+                    self.assertIn(entry["cover"], expected)
+                    self.assertIn(f"[{name} ({len(expected)})]({anchor})", covers)
+                    self.assertIn(f"../styles/{entry['cover']}/thumbs/egret.jpg)]({anchor})", covers)
+                    section = page.split("## " + name + "\n", 1)[1].split("\n## ", 1)[0]
+                    self.assertIn(entry["note"], section)
+                    for style in expected:
+                        path = f"../styles/{style}"
+                        self.assertIn(f"({path}/thumbs/egret.jpg)]({path}/README.md)", section)
+
+    def test_unassigned_and_unknown_techniques(self):
+        cards, index = browser_data()
+        pages = runpy.run_path(str(ROOT / "tools/build.py"))["technique_pages"]
+        pending = dict(cards[0], id="pending", browse={"looks": ["Paint and wash"]})
+        page = pages(cards + [pending], index)["families/paint-and-wash.md"]
+        self.assertIn("../styles/pending/README.md", page.split("## More styles\n")[1])
+        pending["browse"]["techniques"] = {"Paint and wash": "Pencil drawing"}
+        with self.assertRaisesRegex(ValueError, "Unknown technique"):
+            pages(cards + [pending], index)
 
     def test_search(self):
         matches = self.cli("list", "Ink", "MONOCHROME")

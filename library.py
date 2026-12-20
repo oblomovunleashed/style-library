@@ -46,11 +46,21 @@ def normalize(text):
 
 
 def add_filters(parser):
-    for field in ("look", "movement", "colour", "collection", "chapter"):
+    for field in ("look", "technique", "movement", "colour", "collection", "chapter"):
         parser.add_argument("--" + field, help="Match a " + field + " label, e.g. a word in its name.")
 
 
 def matches_categories(data, args):
+    def contains(needle, label):
+        def tokens(value):
+            return set(re.findall(r"\w+", value.casefold().replace("watercolor", "watercolour")))
+        return tokens(needle) <= tokens(label)
+    technique = getattr(args, "technique", None)
+    if technique:
+        family = getattr(args, "look", None)
+        if not any((not family or contains(family, parent)) and contains(technique, name)
+                   for parent, name in data.get("techniques", {}).items()):
+            return False
     for key, field in (("looks", "look"), ("movement", "movement"), ("colours", "colour"),
                        ("collection", "collection"), ("chapter", "chapter")):
         value = getattr(args, field, None)
@@ -58,8 +68,7 @@ def matches_categories(data, args):
             labels = data.get(key, [])
             if isinstance(labels, str):
                 labels = [labels]
-            if not any(set(re.findall(r"\w+", value.casefold())) <= set(re.findall(r"\w+", s.casefold()))
-                       for s in labels):
+            if not any(contains(value, label) for label in labels):
                 return False
     return True
 INDEX = json.loads((ROOT / "gallery/categories.json").read_text(encoding="utf-8"))

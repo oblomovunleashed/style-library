@@ -4,31 +4,31 @@
 
 ## Style families
 
-Follow the same egret and red paper boat across the families. Select an image to browse the styles in that family. Each direction counts once under its primary look.
+Follow the same egret and red paper boat across the families. Choose a family, then a technique, then a style. A style can belong to two families and counts in both. The [full catalogue](CATALOG.md) lists each style once.
 
 <!-- family covers -->
-| [Paint & wash (21)](CATALOG.md#paint-and-wash) | [Ink & pencil (26)](CATALOG.md#ink-and-pencil) | [Cel & cartoon (22)](CATALOG.md#cel-and-cartoon) | [Graphic shapes (15)](CATALOG.md#graphic-shapes) |
+| [Paint & wash (39)](families/paint-and-wash.md) | [Ink & pencil (45)](families/ink-and-pencil.md) | [Cel & cartoon (31)](families/cel-and-cartoon.md) | [Graphic shapes (46)](families/graphic-shapes.md) |
 | --- | --- | --- | --- |
-| [![Ink & Air](styles/ink-and-air/thumbs/egret.jpg)](CATALOG.md#paint-and-wash) | [![Black and Bone](styles/black-and-bone/thumbs/egret.jpg)](CATALOG.md#ink-and-pencil) | [![Pepper Pop](styles/pepper-pop/thumbs/egret.jpg)](CATALOG.md#cel-and-cartoon) | [![Jazz Angles](styles/jazz-angles/thumbs/egret.jpg)](CATALOG.md#graphic-shapes) |
+| [![Ink & Air](styles/ink-and-air/thumbs/egret.jpg)](families/paint-and-wash.md) | [![Black and Bone](styles/black-and-bone/thumbs/egret.jpg)](families/ink-and-pencil.md) | [![Pepper Pop](styles/pepper-pop/thumbs/egret.jpg)](families/cel-and-cartoon.md) | [![Jazz Angles](styles/jazz-angles/thumbs/egret.jpg)](families/graphic-shapes.md) |
 
-| [Print & pattern (13)](CATALOG.md#print-and-pattern) | [Paper & collage (14)](CATALOG.md#paper-and-collage) | [Models & craft (36)](CATALOG.md#models-and-craft) | [Sculpted 3D (31)](CATALOG.md#sculpted-3d) |
+| [Print & pattern (27)](families/print-and-pattern.md) | [Paper & collage (18)](families/paper-and-collage.md) | [Models & craft (50)](families/models-and-craft.md) | [Sculpted 3D (43)](families/sculpted-3d.md) |
 | --- | --- | --- | --- |
-| [![Illuminated Folklore](styles/illuminated-folklore/thumbs/egret.jpg)](CATALOG.md#print-and-pattern) | [![Paper Spring](styles/paper-spring/thumbs/egret.jpg)](CATALOG.md#paper-and-collage) | [![Patchwork Pulleys](styles/patchwork-pulleys/thumbs/egret.jpg)](CATALOG.md#models-and-craft) | [![Pocket Chorus](styles/pocket-chorus/thumbs/egret.jpg)](CATALOG.md#sculpted-3d) |
+| [![Illuminated Folklore](styles/illuminated-folklore/thumbs/egret.jpg)](families/print-and-pattern.md) | [![Paper Spring](styles/paper-spring/thumbs/egret.jpg)](families/paper-and-collage.md) | [![Patchwork Pulleys](styles/patchwork-pulleys/thumbs/egret.jpg)](families/models-and-craft.md) | [![Pocket Chorus](styles/pocket-chorus/thumbs/egret.jpg)](families/sculpted-3d.md) |
 
-| [Pixels & voxels (10)](CATALOG.md#pixels-and-voxels) | [Light & shadow (12)](CATALOG.md#light-and-shadow) | [Live action (38)](CATALOG.md#live-action) | [Optical effects (12)](CATALOG.md#optical-effects) |
+| [Pixels & voxels (12)](families/pixels-and-voxels.md) | [Light & shadow (54)](families/light-and-shadow.md) | [Live action (49)](families/live-action.md) | [Optical effects (19)](families/optical-effects.md) |
 | --- | --- | --- | --- |
-| [![Tile Canopy](styles/tile-canopy/thumbs/egret.jpg)](CATALOG.md#pixels-and-voxels) | [![Shutterwell](styles/shutterwell/thumbs/egret.jpg)](CATALOG.md#light-and-shadow) | [![Salt Distance](styles/salt-distance/thumbs/egret.jpg)](CATALOG.md#live-action) | [![Quicksilver](styles/quicksilver/thumbs/egret.jpg)](CATALOG.md#optical-effects) |
+| [![Tile Canopy](styles/tile-canopy/thumbs/egret.jpg)](families/pixels-and-voxels.md) | [![Shutterwell](styles/shutterwell/thumbs/egret.jpg)](families/light-and-shadow.md) | [![Salt Distance](styles/salt-distance/thumbs/egret.jpg)](families/live-action.md) | [![Quicksilver](styles/quicksilver/thumbs/egret.jpg)](families/optical-effects.md) |
 <!-- end family covers -->
 
 Five scenes recur across **250 art directions**. Start with the Egret for silhouette, the Traveller for expression, the Parade for crowds, the Whale for scale or Bread for a close study of touch. Each direction includes five original images, six colours, notes on drawing and movement, and a way to check the result.
 
 ## Find a look
 
-**On GitHub**, open the [illustrated catalogue](CATALOG.md). Choose an image to see the five studies together. Select any study for the full-size image.
+**On GitHub**, try [Paint & wash](families/paint-and-wash.md). Compare the light shining through [Watercolour](families/paint-and-wash.md#watercolour) with the matte edges of [Gouache](families/paint-and-wash.md#gouache). Open a style to see the five studies together. Select any study for the full-size image.
 
 **On your computer**, choose **Code → Download ZIP** on the repository home page and unzip it, or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
 
-**To find a look**, choose a family such as **Ink & pencil**. Switch between Whale and Bread to see how the same marks describe scale and texture. The offline gallery includes secondary matches, so a style that combines ink and paint can appear in both families.
+**To find a look**, choose a family such as **Ink & pencil** and a technique such as **Hatching**. Switch between Whale and Bread to see how the same marks describe scale and texture.
 
 Choose **Filters** to narrow the results by movement, colour or theme. Choose **All families** to change the look while keeping those filters.
 
@@ -47,6 +47,7 @@ Each folder is self-contained. The [JSON card](styles/black-and-bone/style.json)
 With Python 3.9 or later, run these from the repository root. No packages or keys are required.
 
 ```sh
+python3 library.py list --look "Paint and wash" --technique Watercolour
 python3 library.py list --look ink --movement flow
 python3 library.py list miniature --json
 python3 library.py show black-and-bone@v002
@@ -58,7 +59,11 @@ python3 library.py brief painted-double@v001 --motion wax-interval@v001
 <details>
 <summary>Maintaining the collection</summary>
 
-Edit a style’s `style.json` and update its version when changing direction. Keep the five full-size JPEGs beside the card and the smaller copies in `thumbs/`. Use `gallery/categories.json` for browsing labels, separate from the art direction. Rebuild the catalogue, style pages and browser index, then check the result.
+Edit a style’s `style.json` and update its version when changing direction. Keep the five full-size JPEGs beside the card and the smaller copies in `thumbs/`.
+
+In [categories.json](gallery/categories.json), list the primary family first in `looks`. Under `techniques`, map each family to a technique from [techniques.json](gallery/techniques.json). Each technique has a short visual cue and a cover chosen from its members. Styles awaiting a technique appear under **More styles** on the family page.
+
+Rebuild the catalogue, family pages, style pages and browser index, then check the result.
 
 ```sh
 python3 tools/build.py

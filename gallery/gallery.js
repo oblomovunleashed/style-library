@@ -33,8 +33,11 @@
   const looks = c => c.browse.looks.length ? c.browse.looks : [c.medium];
   const primary = c => looks(c)[0];
   const displayName = name => name.replaceAll(" and ", " & ");
-  const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  let family = "";
+  const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
+  const techniques = typeof techniqueIndex === "undefined" ? {} : techniqueIndex;
+  const techniquesFor = name => techniques[name] || [];
+  let family = "", technique = "";
+  const assigned = c => c.browse.techniques?.[family] || "";
   const panel = $("panel");
   let scene = "egret", selected = [], matches = [], active, timer;
 
@@ -51,7 +54,9 @@
   const words = s => s.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
     .replaceAll("colour", "color").split(/[^\p{N}\p{L}]+/u).filter(Boolean);
   const index = new Map(catalogue.map(c => [c, words([
-    pin(c), c.name, c.medium, ...Object.values(c.browse).flat(), c.family, ...c.tags, c.tagline, c.suitable
+    pin(c), c.name, c.medium, ...looks(c), ...Object.values(c.browse.techniques || {}),
+    c.browse.collection, c.browse.chapter, c.browse.movement, ...c.browse.colours,
+    c.family, ...c.tags, c.tagline, c.suitable
   ].join(" "))]));
 
   function tile(c, position) {
@@ -103,6 +108,7 @@
   for (const b of covers) {
     b.onclick = () => {
       family = b.dataset.look;
+      technique = "";
       refresh();
       $("back").focus();
     };
@@ -110,16 +116,68 @@
   $("back").onclick = () => {
     const previous = covers[families.indexOf(family)];
     family = "";
+    technique = "";
     $("index").open = true;
     refresh();
     if (previous.disabled) $("index").querySelector("summary").focus();
     else previous.focus();
   };
+  $("backToFamily").onclick = () => {
+    const previous = technique;
+    technique = "";
+    refresh();
+    const b = Array.from($("techniques").children).find(tile => tile.dataset.technique === previous);
+    (b && !b.disabled ? b : $("back")).focus();
+  };
+  $("browseAll").onclick = () => {
+    $("allInFamily").focus({preventScroll:true});
+    $("allInFamily").scrollIntoView({block:"start"});
+  };
+  function renderTechniques(pool) {
+    const list = techniquesFor(family);
+    const chosen = list.find(entry => entry.name === technique);
+    $("backToFamily").hidden = !chosen;
+    $("backToFamily").textContent = displayName(family);
+    $("techniqueNote").hidden = !chosen;
+    $("techniqueNote").textContent = chosen?.note || "";
+    const board = $("techniques");
+    board.replaceChildren();
+    const members = family ? pool.filter(c => looks(c).includes(family)) : [];
+    if (!chosen && members.length) {
+      for (const entry of list) {
+        const items = members.filter(c => assigned(c) === entry.name);
+        const cover = items.find(c => c.id === entry.cover) || items[0] || byID.get(entry.cover);
+        if (!cover) continue;
+        const b = button("", "", () => {
+          technique = entry.name;
+          refresh();
+          $("backToFamily").focus();
+        });
+        b.dataset.technique = entry.name;
+        b.disabled = !items.length;
+        const img = picture(cover, scene);
+        img.alt = "";
+        const name = el("span", "", displayName(entry.name));
+        name.append(el("small", "", String(items.length)));
+        b.append(img, name, el("em", "cue", entry.note));
+        board.append(b);
+      }
+    }
+    const show = board.children.length > 0;
+    $("techniqueShelf").hidden = !show;
+    $("allInFamily").hidden = !show;
+    if (show) {
+      const count = members.length + (members.length === 1 ? " style" : " styles");
+      $("browseAll").textContent = "See all " + count + " ↓";
+      $("allInFamily").textContent = displayName(family) + " · " + count;
+    }
+  }
   function renderFamilies(pool) {
     $("index").hidden = !!family;
     $("familyTitle").parentElement.hidden = !family;
-    $("familyTitle").textContent = displayName(family);
+    $("familyTitle").textContent = displayName(technique || family);
     $("sort").options[0].textContent = family ? "Primary first" : "By style family";
+    renderTechniques(pool);
     if (family) return;
     for (const b of covers) {
       const items = pool.filter(c => looks(c).includes(b.dataset.look));
@@ -158,7 +216,8 @@
     const accepts = (c,skip) => categories.every(k => k === skip || (skip === "collection" && k === "chapter") ||
       has(c,k,$(k).value));
     renderFamilies(found.filter(c => accepts(c)));
-    const pool = family ? found.filter(c => looks(c).includes(family)) : found;
+    const pool = family ? found.filter(c =>
+      looks(c).includes(family) && (!technique || assigned(c) === technique)) : found;
     for (const k of categories) {
       const field = $(k), chosen = field.value;
       const available = pool.filter(c => accepts(c,k));
@@ -185,7 +244,7 @@
     $("familyCount").textContent = message;
     $("results").textContent = [...filters.map(displayName), ...(!family ? [message] : [])].join(" · ");
     $("results").parentElement.hidden = !filters.length && !terms.length;
-    $("announce").textContent = [family, message].filter(Boolean).join(" · ");
+    $("announce").textContent = [family, technique, message].filter(Boolean).join(" · ");
     renderGrid();
     for (const b of $("scenes").children) b.setAttribute("aria-pressed", b.dataset.key === scene);
     renderSelection();
@@ -299,6 +358,7 @@
     const params = new URLSearchParams();
     const games = $("collection").value === "Video Games";
     if (family) params.set("looks", slug(family));
+    if (technique) params.set("technique", slug(technique));
     for (const k of categories) {
       if ($(k).value && !(k === "collection" && games)) params.set(k, slug($(k).value));
     }
@@ -337,7 +397,8 @@
     info.append(el("div", "kicker", pin(c)), el("h2", "", c.name), el("p", "lead", c.tagline), actions);
     directions(c, info);
     layout.append(artwork, info);
-    show((c.browse.looks[0] || c.medium) + "  /  " + c.family, layout, c);
+    const context = looks(c).includes(family) ? family : primary(c);
+    show([context, c.browse.techniques?.[context], c.family].filter(Boolean).join("  /  "), layout, c);
   }
 
   function compare(first = selected[0] || matches[0] || arranged[0], key = scene) {
@@ -391,7 +452,7 @@
     const body = el("div", "guide");
     body.append(el("h2", "", "Work with an agent"),
       el("h3", "", "1. Pick a direction"),
-      el("p", "", "Choose a style family, then switch scenes to see how it handles a face, a crowd or a change of scale. Filters can narrow the results by movement, colour or theme. Use the + on two images to compare them."),
+      el("p", "", "Choose a style family, then a technique, or scroll down to see the whole family. Switch scenes to compare how each handles a face, a crowd or a change of scale. Filters narrow the selection by movement, colour or theme. Use the + on two images to compare them."),
       el("h3", "", "2. Give it a new subject"),
       el("p", "", "Open a style and choose Copy brief. Paste it into your agent with a description of the new scene. Attach two studies at different scales if it accepts images."),
       el("pre", "", "A conductor hears a wrong note. Show the instant she notices, first from the back row and then in close-up."),
@@ -422,6 +483,7 @@
     const study = id === "games" ? key : id;
     scene = studyNames.includes(study) ? study : "egret";
     family = families.find(name => slug(name) === params.get("looks")) || "";
+    technique = techniquesFor(family).find(entry => slug(entry.name) === params.get("technique"))?.name || "";
     $("query").value = params.get("q") || "";
     $("sort").value = params.get("sort") === "az" ? "az" : "family";
     for (const k of categories) {

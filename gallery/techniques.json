@@ -1,0 +1,456 @@
+{
+  "Paint and wash": [
+    {
+      "name": "Watercolour",
+      "note": "Translucent washes let the paper shine through",
+      "cover": "sunlit-storybook"
+    },
+    {
+      "name": "Gouache",
+      "note": "Opaque colours meet at soft, matte edges",
+      "cover": "apricot-salt"
+    },
+    {
+      "name": "Oils",
+      "note": "Thick strokes catch light on raised edges",
+      "cover": "living-oils"
+    },
+    {
+      "name": "Ink wash",
+      "note": "A dark line anchors pools of diluted colour",
+      "cover": "river-ink"
+    },
+    {
+      "name": "Dry media and wash",
+      "note": "Soft washes meet the grain of dry marks",
+      "cover": "wild-brush"
+    },
+    {
+      "name": "Painted backgrounds",
+      "note": "Layers of brushwork separate near and distant planes",
+      "cover": "copper-timber"
+    },
+    {
+      "name": "Decorative painting",
+      "note": "Repeated marks follow the curves of a form",
+      "cover": "petal-rail"
+    },
+    {
+      "name": "Fluid paint",
+      "note": "Pigments swirl into ribbons and feathered edges",
+      "cover": "tidal-comb"
+    },
+    {
+      "name": "Painted surfaces",
+      "note": "Brush marks follow a textured or modelled surface",
+      "cover": "wall-echo"
+    }
+  ],
+  "Ink and pencil": [
+    {
+      "name": "Pencil drawing",
+      "note": "Fine strokes follow the curve of each surface",
+      "cover": "graphite-valves"
+    },
+    {
+      "name": "Charcoal and pastel",
+      "note": "Grain shows through broad smudges of dry colour",
+      "cover": "carbon-wake"
+    },
+    {
+      "name": "Brush and nib",
+      "note": "A loaded stroke tapers to a hairline",
+      "cover": "turn-of-the-nib"
+    },
+    {
+      "name": "Fine pen",
+      "note": "Thin even outlines pick out tiny details",
+      "cover": "strange-botany"
+    },
+    {
+      "name": "Hatching",
+      "note": "Closely spaced marks deepen the shadows",
+      "cover": "needle-shade"
+    },
+    {
+      "name": "Loose sketching",
+      "note": "Overlapping strokes slip past corners and joints",
+      "cover": "thorn-wire"
+    },
+    {
+      "name": "Minimal line",
+      "note": "A few strokes carry the whole gesture",
+      "cover": "one-stroke"
+    }
+  ],
+  "Cel and cartoon": [
+    {
+      "name": "Clear line",
+      "note": "Even outlines enclose flat patches of colour",
+      "cover": "clear-passage"
+    },
+    {
+      "name": "Elastic poses",
+      "note": "Long, springy curves bend through the joints",
+      "cover": "rubber-rhythm"
+    },
+    {
+      "name": "Caricature",
+      "note": "One exaggerated feature tips the pose off balance",
+      "cover": "crooked-wink"
+    },
+    {
+      "name": "Painted settings",
+      "note": "Simple figures stand clear of richly worked backgrounds",
+      "cover": "leaf-shadow"
+    },
+    {
+      "name": "Angular shading",
+      "note": "Sharp wedges of shadow cut across the figure",
+      "cover": "ember-cut"
+    },
+    {
+      "name": "Rim light",
+      "note": "Thin highlights trace the edge of a pose",
+      "cover": "gothic-symphony"
+    }
+  ],
+  "Graphic shapes": [
+    {
+      "name": "Pictograms",
+      "note": "Simple signs stand in for whole figures",
+      "cover": "marker-pulse"
+    },
+    {
+      "name": "Colour blocking",
+      "note": "Large fields of flat colour divide the frame",
+      "cover": "ember-profile"
+    },
+    {
+      "name": "Silhouettes",
+      "note": "Thin gaps of light separate dark masses",
+      "cover": "steel-at-sundown"
+    },
+    {
+      "name": "Decorative geometry",
+      "note": "Repeating shapes echo across figures and scenery",
+      "cover": "kaleidoscope-pop"
+    },
+    {
+      "name": "Line graphics",
+      "note": "Open curves leave the background visible inside",
+      "cover": "optical-suspense"
+    },
+    {
+      "name": "Perspective drawing",
+      "note": "Straight edges guide the eye into depth",
+      "cover": "electric-grid"
+    },
+    {
+      "name": "Faceted forms",
+      "note": "Flat planes meet in sharply angled edges",
+      "cover": "ruby-fracture"
+    },
+    {
+      "name": "Comic accents",
+      "note": "Bold streaks and splashes punctuate the action",
+      "cover": "scissor-strike"
+    }
+  ],
+  "Print and pattern": [
+    {
+      "name": "Woodcut and linocut",
+      "note": "Cut marks break up broad areas of ink",
+      "cover": "rough-cut"
+    },
+    {
+      "name": "Halftone and hatching",
+      "note": "Dots and fine lines gather into shadow",
+      "cover": "printed-motion"
+    },
+    {
+      "name": "Mosaic and glass",
+      "note": "Narrow seams divide the surface into coloured pieces",
+      "cover": "cathedral-light"
+    },
+    {
+      "name": "Painted ornament",
+      "note": "Small repeated motifs fill the larger shapes",
+      "cover": "illuminated-folklore"
+    },
+    {
+      "name": "Painted profiles",
+      "note": "Flat profiles stand out against an earthy ground",
+      "cover": "fired-profiles"
+    },
+    {
+      "name": "Contact and resist",
+      "note": "Pale impressions reveal flecks of untouched ground",
+      "cover": "sun-ghosts"
+    },
+    {
+      "name": "Thread and relief",
+      "note": "Raised lines cast tiny shadows across a surface",
+      "cover": "night-stitch"
+    }
+  ],
+  "Paper and collage": [
+    {
+      "name": "Paper sculpture",
+      "note": "Folds and curls give paper volume",
+      "cover": "paper-spring"
+    },
+    {
+      "name": "Paper theatre",
+      "note": "Flat performers stand on tiny built stages",
+      "cover": "paper-promenade"
+    },
+    {
+      "name": "Layered cutouts",
+      "note": "Overlapping planes reveal glimpses of deeper scenes",
+      "cover": "brocade-mirror"
+    },
+    {
+      "name": "Cut silhouettes",
+      "note": "Sharp profiles frame gaps of bright colour",
+      "cover": "shadow-theatre"
+    },
+    {
+      "name": "Print collage",
+      "note": "Engraved fragments meet at surprising scales",
+      "cover": "cut-and-paste"
+    },
+    {
+      "name": "Photomontage",
+      "note": "Glossy photographic cutouts crowd the frame",
+      "cover": "electric-orchard"
+    }
+  ],
+  "Models and craft": [
+    {
+      "name": "Clay and plaster",
+      "note": "Soft forms carry fingerprints and tool marks",
+      "cover": "thumbprint-clay"
+    },
+    {
+      "name": "Jointed puppets",
+      "note": "Rigid pieces pivot at the joints",
+      "cover": "chisel-light"
+    },
+    {
+      "name": "Felt and wool",
+      "note": "Soft fibres catch light along rounded edges",
+      "cover": "loop-and-purl"
+    },
+    {
+      "name": "Thread and cloth",
+      "note": "Flat shapes follow the grain of cloth",
+      "cover": "cord-and-cloth"
+    },
+    {
+      "name": "Miniature sets",
+      "note": "Tiny foreground details give away the scale",
+      "cover": "autumn-miniatures"
+    },
+    {
+      "name": "Object animation",
+      "note": "Simple parts assemble into unexpected silhouettes",
+      "cover": "object-play"
+    },
+    {
+      "name": "Surface animation",
+      "note": "Marks and ridges build pictures on flat ground",
+      "cover": "shifting-sand"
+    },
+    {
+      "name": "Glass and enamel",
+      "note": "Bright glints trace coloured, glassy surfaces",
+      "cover": "silvered-orchard"
+    }
+  ],
+  "Sculpted 3D": [
+    {
+      "name": "3D caricature",
+      "note": "Expressive faces lead exaggerated poses",
+      "cover": "pocket-chorus"
+    },
+    {
+      "name": "Painterly 3D",
+      "note": "Brush marks and colour trails wrap solid forms",
+      "cover": "prism-current"
+    },
+    {
+      "name": "Low poly",
+      "note": "Flat faces meet along angular edges",
+      "cover": "sunlit-facets"
+    },
+    {
+      "name": "Architectural 3D",
+      "note": "Crisp planes and openings frame the action",
+      "cover": "sunken-stairs"
+    },
+    {
+      "name": "Macro and miniature",
+      "note": "A narrow focus makes small objects monumental",
+      "cover": "small-wonders"
+    },
+    {
+      "name": "Polished surfaces",
+      "note": "Curved surfaces bend or mirror the scene",
+      "cover": "jelly-orchard"
+    },
+    {
+      "name": "Cinematic realism",
+      "note": "Weathered surfaces recede into deep, detailed spaces",
+      "cover": "verdigris-vault"
+    },
+    {
+      "name": "Atmospheric lighting",
+      "note": "Coloured light traces forms through luminous air",
+      "cover": "polar-satin"
+    }
+  ],
+  "Pixels and voxels": [
+    {
+      "name": "Cinematic pixel art",
+      "note": "Layered scenery recedes in fine pixel steps",
+      "cover": "pixel-dusk"
+    },
+    {
+      "name": "Sprites",
+      "note": "Compact silhouettes use just a few colours",
+      "cover": "magenta-ford"
+    },
+    {
+      "name": "Pixels in 3D",
+      "note": "Square marks sit on surfaces with depth",
+      "cover": "lantern-depth"
+    },
+    {
+      "name": "Voxels",
+      "note": "Cubes build staircases along every diagonal",
+      "cover": "tile-canopy"
+    },
+    {
+      "name": "Dots and symbols",
+      "note": "Clusters of tiny marks create tonal gradients",
+      "cover": "terminal-tide"
+    }
+  ],
+  "Light and shadow": [
+    {
+      "name": "Diffused light",
+      "note": "Soft shadows fade into pale, distant layers",
+      "cover": "alabaster-haze"
+    },
+    {
+      "name": "Backlighting",
+      "note": "A bright background picks out the silhouette",
+      "cover": "amber-slipstream"
+    },
+    {
+      "name": "Pools of light",
+      "note": "An isolated patch of light holds the action",
+      "cover": "shutterwell"
+    },
+    {
+      "name": "Edge lighting",
+      "note": "Narrow highlights reveal contours and fine texture",
+      "cover": "silver-relief"
+    },
+    {
+      "name": "Twilight",
+      "note": "Cool shadows gather beneath a fading sky",
+      "cover": "sidelight-stage"
+    },
+    {
+      "name": "Warm and cool light",
+      "note": "Warm highlights meet cool shadows on one surface",
+      "cover": "frost-and-ember"
+    },
+    {
+      "name": "Coloured spill",
+      "note": "Nearby surfaces take on the light’s colour",
+      "cover": "lagoon-choir"
+    },
+    {
+      "name": "Luminous outlines",
+      "note": "Bright points and lines trace forms against black",
+      "cover": "ion-bloom"
+    }
+  ],
+  "Live action": [
+    {
+      "name": "Wide shots",
+      "note": "Open space around the subject establishes scale",
+      "cover": "salt-distance"
+    },
+    {
+      "name": "Close-ups",
+      "note": "A tightly cropped gesture fills the frame",
+      "cover": "cobalt-passing"
+    },
+    {
+      "name": "Frontal staging",
+      "note": "The camera faces the set squarely",
+      "cover": "peach-volley"
+    },
+    {
+      "name": "Frame within a frame",
+      "note": "Near edges create an opening around the subject",
+      "cover": "narrow-exit"
+    },
+    {
+      "name": "Tracking shots",
+      "note": "Nearby details slide past as the camera travels",
+      "cover": "blue-arcade"
+    },
+    {
+      "name": "Shallow focus",
+      "note": "A narrow plane stays sharp between soft layers",
+      "cover": "shaded-seam"
+    },
+    {
+      "name": "Black and white",
+      "note": "Silver greys separate textures and shapes",
+      "cover": "salt-silver"
+    },
+    {
+      "name": "Stylised colour",
+      "note": "A dominant hue transforms a familiar setting",
+      "cover": "vermilion-gale"
+    }
+  ],
+  "Optical effects": [
+    {
+      "name": "Reflections",
+      "note": "Highlights bend and repeat across curved surfaces",
+      "cover": "quicksilver"
+    },
+    {
+      "name": "False colour",
+      "note": "Unexpected hues reveal differences in heat or light",
+      "cover": "rose-latitude"
+    },
+    {
+      "name": "Depth illusions",
+      "note": "Shifting outlines and perspective change the apparent distance",
+      "cover": "paper-threshold"
+    },
+    {
+      "name": "Point clouds",
+      "note": "Tiny points describe a three-dimensional surface",
+      "cover": "scattered-signal"
+    },
+    {
+      "name": "Analogue textures",
+      "note": "Grain, scratches and scan lines mark the image",
+      "cover": "tape-slip"
+    },
+    {
+      "name": "Lens and shutter effects",
+      "note": "Flares, narrow bands of focus and motion streaks",
+      "cover": "blue-meridian"
+    }
+  ]
+}

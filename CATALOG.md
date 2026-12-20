@@ -4,11 +4,13 @@
 
 Choose an image to see the full set and its art direction. [How to work with an agent](AGENTS.md)
 
-Each style appears once in its primary family. The offline gallery includes secondary matches and optional filters for movement, colour and theme.
+Each style appears once in its primary family. Browse the [family pages](README.md#style-families) for techniques and secondary matches.
 
 [Paint and wash (21)](#paint-and-wash) · [Ink and pencil (26)](#ink-and-pencil) · [Cel and cartoon (22)](#cel-and-cartoon) · [Graphic shapes (15)](#graphic-shapes) · [Print and pattern (13)](#print-and-pattern) · [Paper and collage (14)](#paper-and-collage) · [Models and craft (36)](#models-and-craft) · [Sculpted 3D (31)](#sculpted-3d) · [Pixels and voxels (10)](#pixels-and-voxels) · [Light and shadow (12)](#light-and-shadow) · [Live action (38)](#live-action) · [Optical effects (12)](#optical-effects)
 
 ## Paint and wash
+
+[Browse Paint and wash by technique](families/paint-and-wash.md)
 
 | [Apricot Salt](styles/apricot-salt/README.md) | [Bitter Bloom](styles/bitter-bloom/README.md) | [Bloom Tide](styles/bloom-tide/README.md) |
 | --- | --- | --- |
@@ -41,6 +43,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 [Back to the top](#style-library)
 
 ## Ink and pencil
+
+[Browse Ink and pencil by technique](families/ink-and-pencil.md)
 
 | [Apricot Margins](styles/apricot-margins/README.md) | [Black and Bone](styles/black-and-bone/README.md) | [Carbon Wake](styles/carbon-wake/README.md) |
 | --- | --- | --- |
@@ -82,6 +86,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Cel and cartoon
 
+[Browse Cel and cartoon by technique](families/cel-and-cartoon.md)
+
 | [Backstreet Banter](styles/backstreet-banter/README.md) | [Bowstring Sky](styles/bowstring-sky/README.md) | [Brass Afterdark](styles/brass-afterdark/README.md) |
 | --- | --- | --- |
 | [![An egret eyes a red paper boat as neighbours lean in from the left to watch.](styles/backstreet-banter/thumbs/egret.jpg)](styles/backstreet-banter/README.md) | [![Angular slate shadows run along an ivory egret as it reaches towards a red paper boat below a turquoise sky.](styles/bowstring-sky/thumbs/egret.jpg)](styles/bowstring-sky/README.md) | [![A faceted white egret bends above a red boat as brass reflections break beneath it.](styles/brass-afterdark/thumbs/egret.jpg)](styles/brass-afterdark/README.md) |
@@ -118,6 +124,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Graphic shapes
 
+[Browse Graphic shapes by technique](families/graphic-shapes.md)
+
 | [Chalk Orbit](styles/chalk-orbit/README.md) | [Deadpan Dots](styles/deadpan-dots/README.md) | [Electric Grid](styles/electric-grid/README.md) |
 | --- | --- | --- |
 | [![A white egret outlined in coral investigates a red paper boat as a ribbon of coloured fish narrows into white space.](styles/chalk-orbit/thumbs/egret.jpg)](styles/chalk-orbit/README.md) | [![A small white egret stretches its long neck off a flat green bank towards a red paper boat. A single round tree stands at the left.](styles/deadpan-dots/thumbs/egret.jpg)](styles/deadpan-dots/README.md) | [![A luminous white egret inclines towards a red paper boat above a deep blue grid. Two fine ellipses glow around its legs.](styles/electric-grid/thumbs/egret.jpg)](styles/electric-grid/README.md) |
@@ -141,6 +149,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 [Back to the top](#style-library)
 
 ## Print and pattern
+
+[Browse Print and pattern by technique](families/print-and-pattern.md)
 
 | [Cathedral Light](styles/cathedral-light/README.md) | [Checkered Passage](styles/checkered-passage/README.md) | [Enamel Stride](styles/enamel-stride/README.md) |
 | --- | --- | --- |
@@ -166,6 +176,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Paper and collage
 
+[Browse Paper and collage by technique](families/paper-and-collage.md)
+
 | [Brocade Mirror](styles/brocade-mirror/README.md) | [Cut and Paste](styles/cut-and-paste/README.md) | [Electric Orchard](styles/electric-orchard/README.md) |
 | --- | --- | --- |
 | [![An ivory egret leans towards a red paper boat surrounded by golden ripples and bands of turquoise and lilac flowers.](styles/brocade-mirror/thumbs/egret.jpg)](styles/brocade-mirror/README.md) | [![An engraved egret bends over a red paper boat on waves inside a huge blue and white teacup. A cutout moon floats above the rim.](styles/cut-and-paste/thumbs/egret.jpg)](styles/cut-and-paste/README.md) | [![A white egret and a red paper boat meet on electric blue water between glossy spirals and giant slices of citrus.](styles/electric-orchard/thumbs/egret.jpg)](styles/electric-orchard/README.md) |
@@ -189,6 +201,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 [Back to the top](#style-library)
 
 ## Models and craft
+
+[Browse Models and craft by technique](families/models-and-craft.md)
 
 | [Air Knots](styles/air-knots/README.md) | [Autumn Miniatures](styles/autumn-miniatures/README.md) | [Brick Ballet](styles/brick-ballet/README.md) |
 | --- | --- | --- |
@@ -242,6 +256,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Sculpted 3D
 
+[Browse Sculpted 3D by technique](families/sculpted-3d.md)
+
 | [Bauble Burst](styles/bauble-burst/README.md) | [Blue Hush](styles/blue-hush/README.md) | [Chalk Aperture](styles/chalk-aperture/README.md) |
 | --- | --- | --- |
 | [![A wide-eyed white egret touches a tiny red paper boat with its beak, pink and turquoise lights reflected in the water around it.](styles/bauble-burst/thumbs/egret.jpg)](styles/bauble-burst/README.md) | [![A white egret bends over a tiny red paper boat in blue mist, the underside of its neck lit by a candle among sprigs of fir.](styles/blue-hush/thumbs/egret.jpg)](styles/blue-hush/README.md) | [![A smooth white egret lowers its bill to the red point of a folded paper boat in a white waterway beneath delicate black rails.](styles/chalk-aperture/thumbs/egret.jpg)](styles/chalk-aperture/README.md) |
@@ -290,6 +306,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Pixels and voxels
 
+[Browse Pixels and voxels by technique](families/pixels-and-voxels.md)
+
 | [Bayou Static](styles/bayou-static/README.md) | [Circuit Rust](styles/circuit-rust/README.md) | [Cubic Light](styles/cubic-light/README.md) |
 | --- | --- | --- |
 | [![Under a dark tree beside a road bridge, a white egret lowers its bill to a red paper boat in the sunset reflections.](styles/bayou-static/thumbs/egret.jpg)](styles/bayou-static/README.md) | [![A white egret investigates a red paper boat on a flooded industrial dock between red floodlights and cyan strips.](styles/circuit-rust/thumbs/egret.jpg)](styles/circuit-rust/README.md) | [![A white egret with a stepped neck watches a red paper boat in a golden canal. Tiny cubes shape the rushes and the distant trees.](styles/cubic-light/thumbs/egret.jpg)](styles/cubic-light/README.md) |
@@ -310,6 +328,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 
 ## Light and shadow
 
+[Browse Light and shadow by technique](families/light-and-shadow.md)
+
 | [Alabaster Haze](styles/alabaster-haze/README.md) | [Amber Slipstream](styles/amber-slipstream/README.md) | [Frost and Ember](styles/frost-and-ember/README.md) |
 | --- | --- | --- |
 | [![A white egret touches the point of a red paper boat as pale cliffs rise from a misty gorge.](styles/alabaster-haze/thumbs/egret.jpg)](styles/alabaster-haze/README.md) | [![A gold-edged white egret touches a drop of water to the tip of a red paper boat. Smooth amber dunes ripple behind the pair.](styles/amber-slipstream/thumbs/egret.jpg)](styles/amber-slipstream/README.md) | [![A white egret tips forward on one foot to touch a red paper boat in a shaft of amber light beneath snowy houses on stilts.](styles/frost-and-ember/thumbs/egret.jpg)](styles/frost-and-ember/README.md) |
@@ -329,6 +349,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 [Back to the top](#style-library)
 
 ## Live action
+
+[Browse Live action by technique](families/live-action.md)
 
 | [Amber Duet](styles/amber-duet/README.md) | [Ashes and Frost](styles/ashes-and-frost/README.md) | [Blue Arcade](styles/blue-arcade/README.md) |
 | --- | --- | --- |
@@ -385,6 +407,8 @@ Each style appears once in its primary family. The offline gallery includes seco
 [Back to the top](#style-library)
 
 ## Optical effects
+
+[Browse Optical effects by technique](families/optical-effects.md)
 
 | [Blue Meridian](styles/blue-meridian/README.md) | [Heat Trace](styles/heat-trace/README.md) | [Paper Threshold](styles/paper-threshold/README.md) |
 | --- | --- | --- |
