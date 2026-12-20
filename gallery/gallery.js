@@ -29,6 +29,9 @@
   const studyNames = Object.keys(catalogue[0].studies);
   const byID = new Map(catalogue.map(c => [c.id, c]));
   const media = [...new Set(catalogue.map(c => c.medium))].sort();
+  const games = new Set(catalogue.filter(c => c.tags.includes("Video Games")));
+  $("games").hidden = games.size === 0;
+  let gamesOnly = false;
   const panel = $("panel");
   let scene = "egret", selected = [], matches = [], active, timer;
 
@@ -82,12 +85,13 @@
     const terms = words($("query").value);
     const filter = $("medium").value;
     const source = $("sort").value === "az" ? catalogue : arranged;
-    matches = source.filter(c => (!filter || filter === c.medium) &&
+    matches = source.filter(c => (!gamesOnly || games.has(c)) && (!filter || filter === c.medium) &&
       terms.every(term => index.get(c).some(word => word.startsWith(term))));
     const count = matches.length;
     const message = count ? count + (count === 1 ? " style" : " styles") : "No matching styles";
-    $("results").textContent = message;
-    $("results").parentElement.hidden = !filter && !terms.length;
+    $("results").textContent = (gamesOnly ? "Video Games · " : "") + message;
+    $("results").parentElement.hidden = !gamesOnly && !filter && !terms.length;
+    $("games").setAttribute("aria-pressed", gamesOnly);
     $("announce").textContent = message;
     $("grid").replaceChildren(...matches.map(tile));
     for (const b of $("scenes").children) b.setAttribute("aria-pressed", b.dataset.key === scene);
@@ -300,21 +304,34 @@
   }
   function route() {
     const [id, key] = location.hash.slice(1).split("/");
-    if (byID.has(id)) detail(byID.get(id), studyNames.includes(key) ? key : scene);
+    if (id === "games" && games.size) {
+      if (panel.open) panel.close();
+      gamesOnly = true;
+      scene = studyNames.includes(key) ? key : "egret";
+      refresh();
+    } else if (byID.has(id)) detail(byID.get(id), studyNames.includes(key) ? key : scene);
     else if (panel.open) panel.close();
+    else if (!id && gamesOnly) { gamesOnly = false; refresh(); }
   }
 
   $("ways").textContent = catalogue.length + " ways.";
   $("size").textContent = (catalogue.length * studyNames.length).toLocaleString("en");
   $("summary").textContent = catalogue.length + " styles  ·  " + studyNames.length + " studies each";
   for (const key of studyNames) {
-    const b = button(cap(key), "", () => { scene = key; refresh(); });
+    const b = button(cap(key), "", () => { scene = key; if (gamesOnly) updateHash("games/" + key); refresh(); });
     b.dataset.key = key;
     $("scenes").append(b);
   }
   for (const m of media) $("medium").add(new Option(m, m));
   $("query").oninput = $("medium").onchange = $("sort").onchange = refresh;
-  $("clear").onclick = () => { $("medium").value = $("query").value = ""; refresh(); $("query").focus(); };
+  function filterGames(enabled) {
+    gamesOnly = enabled;
+    $("medium").value = $("query").value = "";
+    updateHash(enabled ? "games/" + scene : "");
+    refresh();
+  }
+  $("games").onclick = () => filterGames(!gamesOnly);
+  $("clear").onclick = () => { filterGames(false); $("query").focus(); };
   $("unpick").onclick = () => { selected = []; renderSelection(); };
   $("guide").onclick = guide;
   $("compare").onclick = $("review").onclick = () => compare();
@@ -327,7 +344,11 @@
     if (event.key === "ArrowRight") step(1);
   };
   panel.onclick = event => { if (event.target === panel) panel.close(); };
-  panel.onclose = () => { active = null; if (byID.has(location.hash.slice(1).split("/")[0])) updateHash(); };
+  panel.onclose = () => {
+    active = null;
+    if (gamesOnly) updateHash("games/" + scene);
+    else if (byID.has(location.hash.slice(1).split("/")[0])) updateHash();
+  };
   window.addEventListener("hashchange", route);
   refresh();
   route();

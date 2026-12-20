@@ -4,6 +4,8 @@ The [gallery](index.html) and [catalogue](CATALOG.md) work without setup. If som
 
 ## Choose a direction
 
+For **Video Games**, select cards with the exact tag `Video Games`. Keep their usual medium too. Look for how the camera follows the action, which surfaces interrupt the path and how light or colour marks the next point of interest. Apply those choices to the new subject. Leave game interfaces, characters and level designs out of the brief.
+
 Start with what the viewer should notice and feel. For an open brief, use `medium`, `family`, `tags` and `suitable` to find two or three candidates. Compare the **same study** in each. Recommend one and explain the choice in terms of the user's scene. For a moment of hesitation, would the audience notice a shifting eye or a pause in a repeated pattern?
 
 ## Read the five studies

@@ -7,7 +7,6 @@ from collections import defaultdict
 
 root = Path(__file__).resolve().parents[1]
 scenes = ("egret", "traveller", "parade", "whale", "bread")
-groups = defaultdict(list)
 
 
 def read(path):
@@ -59,11 +58,20 @@ def details(c):
     return "\n".join(lines)
 
 
-def catalogue(cards):
+def catalogue(cards, games=False):
+    groups = defaultdict(list)
     for c in cards:
         groups[c["medium"]].append(c)
-    lines = ["# Style Library", "", f"{len(cards)} directions · {len(cards) * len(scenes):,} original studies",
+    title = "Video Games" if games else "Style Library"
+    lines = ["# " + title, "", f"{len(cards)} directions · {len(cards) * len(scenes):,} original studies",
              "", "Choose an image to see the full set and its art direction. [How to work with an agent](AGENTS.md)", ""]
+    if games:
+        lines += ["[All styles](CATALOG.md) · [Home](README.md)", "",
+                  "Follow the same five scenes through different ways of drawing a playable world. Try the parade for rhythm, the whale for distance and the bread for texture.", ""]
+    else:
+        count = sum("Video Games" in c["tags"] for c in cards)
+        if count:
+            lines += [f"**[Video Games ({count})](GAMES.md)**", ""]
     link = lambda name: name.lower().replace(" ", "-")
     lines += [" · ".join(f"[{name} ({len(groups[name])})](#{link(name)})" for name in sorted(groups)), ""]
     for name in sorted(groups):
@@ -81,7 +89,7 @@ def catalogue(cards):
                 headings.append(" ")
                 pics.append(" ")
             lines += table(headings, pics) + [""]
-        lines += ["[Back to the top](#style-library)", ""]
+        lines += [f"[Back to the top](#{link(title)})", ""]
     return "\n".join(lines)
 
 
@@ -97,9 +105,15 @@ def main():
     data = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     outputs["gallery/data.js"] = "const catalogue = " + data + ";"
     outputs["CATALOG.md"] = catalogue(cards)
+    games = [c for c in cards if "Video Games" in c["tags"]]
+    if games:
+        outputs["GAMES.md"] = catalogue(games, games=True)
     # Keep the landing pages in step with the catalogue, even before JS runs.
     count = str(len(cards))
     front = (root / "README.md").read_text(encoding="utf-8")
+    front = re.sub(r"　·　\[Video Games \([0-9,]+\)\]\(GAMES.md\)", "", front)
+    if games:
+        front = front.replace("](CATALOG.md)　", f"](CATALOG.md)　·　[Video Games ({len(games)})](GAMES.md)　", 1)
     front = re.sub(r"Browse all [0-9,]+ styles", f"Browse all {count} styles", front)
     outputs["README.md"] = re.sub(r"[0-9,]+ art directions", f"{count} art directions", front)
     page = (root / "index.html").read_text(encoding="utf-8")
