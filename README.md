@@ -2,19 +2,19 @@
 
 **[Browse all 250 styles](CATALOG.md)　·　[Style families](#style-families)　·　[Offline gallery](#find-a-look)　·　[Use with an agent](AGENTS.md)**
 
-[![A whale rises above a single lantern at the bow of a wooden boat. Gold tiles scatter from its back into the midnight blue sky.](styles/gold-in-pieces/whale.jpg)](styles/gold-in-pieces/README.md)
+[![An ivory egret bends towards a red paper boat. Fine rings spread across an indigo pond framed by lotus leaves.](styles/indigo-drift/egret.jpg)](styles/indigo-drift/README.md)
 
-*[Gold in Pieces](styles/gold-in-pieces/README.md) · Follow the light from the lantern to the whale’s skin. What changes when the gold becomes ink, glass or thread?*
+*[Indigo Drift](styles/indigo-drift/README.md) · A white egret, a red paper boat and the instant before they touch. See how the curve of the neck changes from woodblock to folded paper to thread.*
 
-| [Indigo Drift](styles/indigo-drift/README.md) | [Cathedral Light](styles/cathedral-light/README.md) | [Night Stitch](styles/night-stitch/README.md) |
-| :---: | :---: | :---: |
-| [![Cream flecks of spray scatter across an indigo woodblock whale.](styles/indigo-drift/thumbs/whale.jpg)](styles/indigo-drift/README.md) | [![Moonlight shines through the blue and pearl panes of a stained glass whale.](styles/cathedral-light/thumbs/whale.jpg)](styles/cathedral-light/README.md) | [![Blue stitches curve round the whale and circle a fishing boat on dark cloth.](styles/night-stitch/thumbs/whale.jpg)](styles/night-stitch/README.md) |
+| [Reverse Fold](styles/reverse-fold/README.md) | [Night Stitch](styles/night-stitch/README.md) |
+| :---: | :---: |
+| [![A folded white egret reaches towards a red origami boat on turquoise paper.](styles/reverse-fold/thumbs/egret.jpg)](styles/reverse-fold/README.md) | [![White thread traces the egret’s neck above a red boat embroidered on black cloth.](styles/night-stitch/thumbs/egret.jpg)](styles/night-stitch/README.md) |
 
 Five scenes, **250 art directions**. Each style includes five original illustrations, a six-colour palette, notes on drawing and movement, and a way to check your own work against the examples.
 
 ## Style families
 
-Follow the egret and the red paper boat. Choose a picture to explore its techniques, then open a style. Mixed styles appear in both families. The [full catalogue](CATALOG.md) lists each style once.
+Choose an egret to explore a family’s techniques, then open a style. Mixed styles appear in both families. The [full catalogue](CATALOG.md) lists each style once.
 
 <!-- family covers -->
 | [Paint & wash (39)](families/paint-and-wash.md) | [Ink & pencil (45)](families/ink-and-pencil.md) | [Cel & cartoon (31)](families/cel-and-cartoon.md) | [Graphic shapes (46)](families/graphic-shapes.md) |
@@ -32,12 +32,13 @@ Follow the egret and the red paper boat. Choose a picture to explore its techniq
 
 ## What stays the same?
 
-Read across to compare the same moment. Read down to follow one material from a raincoat to a drum to the crust of a loaf.
+Read across to compare the same moment. Read down to see how one material describes everything from a whale’s back to the crust of a loaf.
 
 | [Black and Bone](styles/black-and-bone/README.md) | [Reverse Fold](styles/reverse-fold/README.md) | [Chisel Light](styles/chisel-light/README.md) |
 | :---: | :---: | :---: |
 | [![A windswept yellow coat cuts across a black street.](styles/black-and-bone/thumbs/traveller.jpg)](styles/black-and-bone/traveller.jpg) | [![A folded yellow coat billows past a paper lamp.](styles/reverse-fold/thumbs/traveller.jpg)](styles/reverse-fold/traveller.jpg) | [![A wooden traveller glances back, a knot in the grain of her cheek.](styles/chisel-light/thumbs/traveller.jpg)](styles/chisel-light/traveller.jpg) |
 | [![A single red mallet rises above a white drum and black silhouettes.](styles/black-and-bone/thumbs/parade.jpg)](styles/black-and-bone/parade.jpg) | [![Folded paper musicians march under a string of lanterns.](styles/reverse-fold/thumbs/parade.jpg)](styles/reverse-fold/parade.jpg) | [![A jointed wooden drummer leads a brass band over cobbles.](styles/chisel-light/thumbs/parade.jpg)](styles/chisel-light/parade.jpg) |
+| [![A white whale dwarfs a fishing boat with a red lantern.](styles/black-and-bone/thumbs/whale.jpg)](styles/black-and-bone/whale.jpg) | [![A violet paper whale surfaces in a turquoise sea of folded waves.](styles/reverse-fold/thumbs/whale.jpg)](styles/reverse-fold/whale.jpg) | [![A carved whale rises beside a lantern boat, its eye framed in wood grain.](styles/chisel-light/thumbs/whale.jpg)](styles/chisel-light/whale.jpg) |
 | [![Two white hands break a black loaf over three gold crumbs.](styles/black-and-bone/thumbs/bread.jpg)](styles/black-and-bone/bread.jpg) | [![Orange paper hands open a loaf along a sharp crease.](styles/reverse-fold/thumbs/bread.jpg)](styles/reverse-fold/bread.jpg) | [![Wooden fingers pull apart a warm loaf by the oven.](styles/chisel-light/thumbs/bread.jpg)](styles/chisel-light/bread.jpg) |
 
 Look at the red tip of the drumstick in **Black and Bone**. A few gold crumbs do the same job in the last frame. Both tell your eye where to land.
