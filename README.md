@@ -1,10 +1,20 @@
 # Style Library
 
-**[Browse all 250 styles](CATALOG.md)　·　[Use with an agent](AGENTS.md)　·　[Open the offline gallery](#find-a-look)**
+**[Browse all 250 styles](CATALOG.md)　·　[Style families](#style-families)　·　[Offline gallery](#find-a-look)　·　[Use with an agent](AGENTS.md)**
+
+[![A whale rises above a single lantern at the bow of a wooden boat. Gold tiles scatter from its back into the midnight blue sky.](styles/gold-in-pieces/whale.jpg)](styles/gold-in-pieces/README.md)
+
+*[Gold in Pieces](styles/gold-in-pieces/README.md) · Follow the light from the lantern to the whale’s skin. What changes when the gold becomes ink, glass or thread?*
+
+| [Indigo Drift](styles/indigo-drift/README.md) | [Cathedral Light](styles/cathedral-light/README.md) | [Night Stitch](styles/night-stitch/README.md) |
+| :---: | :---: | :---: |
+| [![Cream flecks of spray scatter across an indigo woodblock whale.](styles/indigo-drift/thumbs/whale.jpg)](styles/indigo-drift/README.md) | [![Moonlight shines through the blue and pearl panes of a stained glass whale.](styles/cathedral-light/thumbs/whale.jpg)](styles/cathedral-light/README.md) | [![Blue stitches curve round the whale and circle a fishing boat on dark cloth.](styles/night-stitch/thumbs/whale.jpg)](styles/night-stitch/README.md) |
+
+Five scenes, **250 art directions**. Each style includes five original illustrations, a six-colour palette, notes on drawing and movement, and a way to check your own work against the examples.
 
 ## Style families
 
-Follow the same egret and red paper boat across the families. Choose a family, then a technique, then a style. A style can belong to two families and counts in both. The [full catalogue](CATALOG.md) lists each style once.
+Follow the egret and the red paper boat. Choose a picture to explore its techniques, then open a style. Mixed styles appear in both families. The [full catalogue](CATALOG.md) lists each style once.
 
 <!-- family covers -->
 | [Paint & wash (39)](families/paint-and-wash.md) | [Ink & pencil (45)](families/ink-and-pencil.md) | [Cel & cartoon (31)](families/cel-and-cartoon.md) | [Graphic shapes (46)](families/graphic-shapes.md) |
@@ -20,7 +30,17 @@ Follow the same egret and red paper boat across the families. Choose a family, t
 | [![Tile Canopy](styles/tile-canopy/thumbs/egret.jpg)](families/pixels-and-voxels.md) | [![Shutterwell](styles/shutterwell/thumbs/egret.jpg)](families/light-and-shadow.md) | [![Salt Distance](styles/salt-distance/thumbs/egret.jpg)](families/live-action.md) | [![Quicksilver](styles/quicksilver/thumbs/egret.jpg)](families/optical-effects.md) |
 <!-- end family covers -->
 
-Five scenes recur across **250 art directions**. Start with the Egret for silhouette, the Traveller for expression, the Parade for crowds, the Whale for scale or Bread for a close study of touch. Each direction includes five original images, six colours, notes on drawing and movement, and a way to check the result.
+## What stays the same?
+
+Read across to compare the same moment. Read down to follow one material from a raincoat to a drum to the crust of a loaf.
+
+| [Black and Bone](styles/black-and-bone/README.md) | [Reverse Fold](styles/reverse-fold/README.md) | [Chisel Light](styles/chisel-light/README.md) |
+| :---: | :---: | :---: |
+| [![A windswept yellow coat cuts across a black street.](styles/black-and-bone/thumbs/traveller.jpg)](styles/black-and-bone/traveller.jpg) | [![A folded yellow coat billows past a paper lamp.](styles/reverse-fold/thumbs/traveller.jpg)](styles/reverse-fold/traveller.jpg) | [![A wooden traveller glances back, a knot in the grain of her cheek.](styles/chisel-light/thumbs/traveller.jpg)](styles/chisel-light/traveller.jpg) |
+| [![A single red mallet rises above a white drum and black silhouettes.](styles/black-and-bone/thumbs/parade.jpg)](styles/black-and-bone/parade.jpg) | [![Folded paper musicians march under a string of lanterns.](styles/reverse-fold/thumbs/parade.jpg)](styles/reverse-fold/parade.jpg) | [![A jointed wooden drummer leads a brass band over cobbles.](styles/chisel-light/thumbs/parade.jpg)](styles/chisel-light/parade.jpg) |
+| [![Two white hands break a black loaf over three gold crumbs.](styles/black-and-bone/thumbs/bread.jpg)](styles/black-and-bone/bread.jpg) | [![Orange paper hands open a loaf along a sharp crease.](styles/reverse-fold/thumbs/bread.jpg)](styles/reverse-fold/bread.jpg) | [![Wooden fingers pull apart a warm loaf by the oven.](styles/chisel-light/thumbs/bread.jpg)](styles/chisel-light/bread.jpg) |
+
+Look at the red tip of the drumstick in **Black and Bone**. A few gold crumbs do the same job in the last frame. Both tell your eye where to land.
 
 ## Find a look
 
@@ -28,9 +48,7 @@ Five scenes recur across **250 art directions**. Start with the Egret for silhou
 
 **On your computer**, choose **Code → Download ZIP** on the repository home page and unzip it, or clone the repository. Open `index.html` in a browser. The gallery runs offline without a server or any installation. Switch scenes, search by material or mood, and use **+** on two images to compare them side by side.
 
-**To find a look**, choose a family such as **Ink & pencil** and a technique such as **Hatching**. Switch between Whale and Bread to see how the same marks describe scale and texture.
-
-Choose **Filters** to narrow the results by movement, colour or theme. Choose **All families** to change the look while keeping those filters.
+Try [Hatching](families/ink-and-pencil.md#hatching). Switch between Whale and Bread to see how the same marks describe scale and texture. Use **Filters** to narrow the results by movement, colour or theme. Choose **All families** to keep those filters while you explore other techniques.
 
 ## Take it into a project
 
